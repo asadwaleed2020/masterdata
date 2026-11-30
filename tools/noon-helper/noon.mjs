@@ -7,6 +7,10 @@ import {validateLink} from './validation.mjs';
 import {fillNoonForm,submitNoonForm} from './form.mjs';
 import {copyMatchingLink} from './copy.mjs';
 import {readClipboard,inspectLinkView} from './diagnose.mjs';
+import {parseBatch,productKey} from './batch.mjs';
+const batch=process.argv[2]?parseBatch(await readFile(process.argv[2],'utf8')):null;
+let index=0;
+const sameProduct=(a,b)=>{try{return productKey(a)===productKey(b);}catch{return false;}};
 const dir=join(homedir(),'.ionicride-noon');
 await mkdir(dir,{recursive:true,mode:0o700});
 const output=join(dir,'links.json');
@@ -22,11 +26,14 @@ try{
  await rl.question('Press Enter when the Links tab is ready: ');
  console.log('For each product, enter name and public Noon product URL. The helper fills the official form and asks before creating the link. Enter a blank product name to finish.');
  while(true){
-  const name=(await rl.question('Product name and exact variant: ')).trim();if(!name)break;
+  if(batch&&index>=batch.length)break;
+  const item=batch?batch[index++]:null;
+  const name=item?item.name:(await rl.question('Product name and exact variant: ')).trim();if(!name)break;
+  if(item)console.log('Batch '+index+'/'+batch.length+': '+name+'\n'+item.destination);
   try{
    if(/^npm\s|^git\s|^cd\s/i.test(name))throw Error('Enter a product name, not a terminal command.');
-   const destination=validateLink(await rl.question('Noon UAE product URL: '),'product');
-   if(rows.some(r=>r.destination===destination)){console.log('Already exported; skipped.');continue;}
+   const destination=validateLink(item?item.destination:await rl.question('Noon UAE product URL: '),'product');
+   if(rows.some(r=>sameProduct(r.destination,destination))){console.log('Already exported; skipped.');continue;}
    const candidates=context.pages().filter(p=>{try{return new URL(p.url()).hostname==='affiliates.noon.partners';}catch{return false;}});
    let active;
    for(const p of candidates){if(await p.getByPlaceholder('Enter Link Name',{exact:true}).isVisible()||await p.getByRole('button',{name:'Generate Custom Link',exact:true}).isVisible()){if(active)throw Error('Multiple Links tabs open. Close extra tabs.');active=p;}}
@@ -50,15 +57,15 @@ try{
     }
    }
    if(!copied)copied=(await rl.question('Copy the generated link from the matching Noon row and paste here (blank to skip): ')).trim();
-   if(!copied)continue;
+   if(!copied){if(batch){console.log('Batch paused: unresolved link. Check dashboard before restarting to avoid duplicate submissions.');break;}continue;}
    const affiliateUrl=validateLink(copied,'affiliate');
    if(destination===affiliateUrl)throw Error('Destination and affiliate link are identical; inspect tracking.');
    const ok=(await rl.question('Did you confirm the official link points to this exact variant? [y/N] ')).toLowerCase()==='y';
    if(!ok){console.log('Skipped.');continue;}
-   if(rows.some(r=>r.destination===destination||r.affiliateUrl===affiliateUrl)){console.log('Duplicate skipped.');continue;}
+   if(rows.some(r=>sameProduct(r.destination,destination)||r.affiliateUrl===affiliateUrl)){console.log('Duplicate skipped.');continue;}
    rows.push({merchant:'noon',name,destination,affiliateUrl,recordedAt:new Date().toISOString(),variantConfirmedByOperator:true,trackingTested:false});
    await writeFile(output,JSON.stringify(rows,null,2)+'\n',{mode:0o600});console.log('Saved '+rows.length+' links to '+output);
   }catch(e){console.log('Not saved: '+e.message);}
  }
  console.log('Export: '+output+' (contains product URLs only; no cookies or credentials).');
-}finally{rl.close();if(context)await context.close();}
+}catch(e){if(e.code==='ERR_USE_AFTER_CLOSE')console.log('Input closed; saved links retained.');else throw e;}finally{rl.close();if(context)await context.close();}
