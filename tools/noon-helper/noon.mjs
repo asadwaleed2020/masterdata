@@ -6,6 +6,7 @@ import {createInterface} from 'node:readline/promises';
 import {validateLink} from './validation.mjs';
 import {fillNoonForm,submitNoonForm} from './form.mjs';
 import {copyMatchingLink} from './copy.mjs';
+import {readClipboard,inspectLinkView} from './diagnose.mjs';
 const dir=join(homedir(),'.ionicride-noon');
 await mkdir(dir,{recursive:true,mode:0o700});
 const output=join(dir,'links.json');
@@ -43,7 +44,10 @@ try{
    let copied='';
    if(submitted){
     try{copied=await copyMatchingLink(active,name);console.log('Automatically copied: '+copied);}
-    catch(e){console.log('Automatic copy unavailable: '+e.message);}
+    catch(e){console.log('Automatic copy unavailable: '+e.message);
+     try{console.log('Dashboard diagnostic (review before sharing): '+JSON.stringify(await inspectLinkView(active,name),null,2));}catch(d){console.log('Diagnostic unavailable: '+d.message);}
+     try{const before=await readClipboard();const action=await rl.question('In Noon click Copy link for THIS product, then press Enter here (or type skip): ');if(action.trim().toLowerCase()!=='skip'){const after=await readClipboard();if(after!==before&&after){copied=validateLink(after,'affiliate');console.log('Clipboard captured: '+copied);}else console.log('Clipboard unchanged; paste manually below.');}}catch(d){console.log('Clipboard capture unavailable: '+d.message);}
+    }
    }
    if(!copied)copied=(await rl.question('Copy the generated link from the matching Noon row and paste here (blank to skip): ')).trim();
    if(!copied)continue;
