@@ -18,6 +18,15 @@
       "checkedAt": "2026-11-30T12:41:43.586Z",
       "redirectVerified": true,
       "commissionVerified": false
+    },
+    {
+      "name": "Xiaomi Robot Vacuum S40 White OV81",
+      "destination": "https://www.noon.com/uae-en/xiaomi-robot-vacuum-s40-smart-laser-navigation-robot-mop-powerful-10000-pa-suction-for-pet-hair-carpets-hard-floors-70-w-ov81-white/N70214303V/p/?o=c80ba576ec7cb6eb",
+      "merchant": "noon",
+      "affiliateUrl": "https://s.noon.com/vnS5S4-w3sk",
+      "checkedAt": "2026-11-30T12:59:44.084Z",
+      "redirectVerified": true,
+      "commissionVerified": false
     }
   ],
   "pending": [
@@ -25,11 +34,6 @@
       "name": "Xiaomi Robot Vacuum S20 White D106",
       "destination": "https://www.noon.com/uae-en/robot-vacuum-s20-3200mah-nominal-battery-capacity-5000pa-suction-fan-400ml-dustbin-and-270ml-water-tankl-supports-mi-home-alexa-google-app-270-ml-45-w-bhr8629eu-bhr8645gb-bhr8647us-d106-white/N70098159V/p/?o=abc38508dfc7cfba",
       "reason": "Redirect verification failed; inspect actual destination before replacing link"
-    },
-    {
-      "name": "Xiaomi Robot Vacuum S40 White OV81",
-      "destination": "https://www.noon.com/uae-en/xiaomi-robot-vacuum-s40-smart-laser-navigation-robot-mop-powerful-10000-pa-suction-for-pet-hair-carpets-hard-floors-70-w-ov81-white/N70214303V/p/?o=c80ba576ec7cb6eb",
-      "reason": "Not in uploaded verification report"
     },
     {
       "name": "Dreame D20 Ultra White RLD31SE",
