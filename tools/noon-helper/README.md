@@ -1,5 +1,5 @@
-# IonicRide Noon helper — phase 2
-
-Local Playwright, no TinyFish. Requires Node 22+.
+# IonicRide Noon helper — phase 3
+Local macOS Playwright helper; no TinyFish. Node 22+.
 Run npm install, npx playwright install chromium, npm test, npm start.
-Sign in at affiliates.noon.partners, open Campaigns > Everyday Campaign > Links. Enter product name and original UAE product URL in Terminal. The script fills Enter Link Name and Enter Page URL, asks you to review and confirm, then clicks Generate Link once. Confirm success in the browser and manually copy the link from the matching row into Terminal. No automatic clipboard extraction yet. Do not retry ambiguous submissions; check existing links first. Export remains ~/.ionicride-noon/links.json. Never share browser profile/cookies. URL format validation is not proof of attribution. Screenshot-derived selectors require a real browser test. Follow Noon terms and use manual workflow if automation is restricted.
+Open Campaigns > Everyday Campaign > Links. Enter a unique precise product name and UAE product URL. Confirm before submission. The helper tries to locate exactly one matching table/ARIA row and its Copy link control, then reads the changed macOS clipboard. If row/control is ambiguous or clipboard unchanged, manually copy the correct link. Always confirm the link resolves to the correct variant before exporting. Do not resubmit ambiguous submissions. Export: ~/.ionicride-noon/links.json. Never share browser profile or cookies.
+Automatic copy selectors are based on dashboard screenshot, not a live DOM inspection; test locally. Short URLs do not prove attribution. The tool does not bypass restrictions. Follow Noon terms.

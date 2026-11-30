@@ -5,6 +5,7 @@ import {join} from 'node:path';
 import {createInterface} from 'node:readline/promises';
 import {validateLink} from './validation.mjs';
 import {fillNoonForm,submitNoonForm} from './form.mjs';
+import {copyMatchingLink} from './copy.mjs';
 const dir=join(homedir(),'.ionicride-noon');
 await mkdir(dir,{recursive:true,mode:0o700});
 const output=join(dir,'links.json');
@@ -22,17 +23,25 @@ try{
  while(true){
   const name=(await rl.question('Product name and exact variant: ')).trim();if(!name)break;
   try{
+   if(/^npm\s|^git\s|^cd\s/i.test(name))throw Error('Enter a product name, not a terminal command.');
    const destination=validateLink(await rl.question('Noon UAE product URL: '),'product');
    if(rows.some(r=>r.destination===destination)){console.log('Already exported; skipped.');continue;}
    const active=context.pages().find(p=>{try{return new URL(p.url()).hostname==='affiliates.noon.partners';}catch{return false;}})||page;
+   let submitted=false;
    try{
     await fillNoonForm(active,name,destination);
     const confirm=(await rl.question('Review the filled browser form. Generate link now? [y/N] ')).trim().toLowerCase();
     if(confirm!=='y'){console.log('Not submitted. Close or clear the form before continuing.');continue;}
     await submitNoonForm(active);
+    submitted=true;
     console.log('Submission clicked once. Check the dashboard for success and the matching row. Do not resubmit if uncertain.');
    }catch(e){console.log('Browser step incomplete: '+e.message);console.log('Inspect the dashboard before any retry. If the link exists, copy it; otherwise leave the prompt blank.');}
-   const copied=(await rl.question('Copy the generated link from the matching Noon row and paste here (blank to skip): ')).trim();
+   let copied='';
+   if(submitted){
+    try{copied=await copyMatchingLink(active,name);console.log('Automatically copied: '+copied);}
+    catch(e){console.log('Automatic copy unavailable: '+e.message);}
+   }
+   if(!copied)copied=(await rl.question('Copy the generated link from the matching Noon row and paste here (blank to skip): ')).trim();
    if(!copied)continue;
    const affiliateUrl=validateLink(copied,'affiliate');
    if(destination===affiliateUrl)throw Error('Destination and affiliate link are identical; inspect tracking.');
