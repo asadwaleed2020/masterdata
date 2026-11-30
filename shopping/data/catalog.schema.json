@@ -1,0 +1,227 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IonicRide shopping product catalog",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "currency",
+    "market",
+    "categories",
+    "products",
+    "guides"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "currency": {
+      "const": "AED"
+    },
+    "market": {
+      "const": "AE"
+    },
+    "categories": {
+      "type": "array"
+    },
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "brand",
+          "model",
+          "variant",
+          "category",
+          "specifications",
+          "sources",
+          "offers"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^IR-[0-9]+$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "brand": {
+            "type": "string"
+          },
+          "model": {
+            "type": "string"
+          },
+          "variant": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "specifications": {
+            "type": "object"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "url",
+                "checkedAt"
+              ]
+            }
+          },
+          "image": {
+            "type": "object",
+            "required": [
+              "src",
+              "alt",
+              "rights",
+              "credit"
+            ],
+            "properties": {
+              "src": {
+                "type": "string"
+              },
+              "alt": {
+                "type": "string"
+              },
+              "rights": {
+                "enum": [
+                  "manufacturer-permitted",
+                  "original-photo",
+                  "licensed-independent"
+                ]
+              },
+              "credit": {
+                "type": "string"
+              }
+            }
+          },
+          "offers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "merchant",
+                "productId",
+                "affiliateUrl",
+                "verifiedAt",
+                "variantMatched",
+                "linkVerified"
+              ],
+              "properties": {
+                "merchant": {
+                  "enum": [
+                    "amazon",
+                    "noon"
+                  ]
+                },
+                "productId": {
+                  "type": "string"
+                },
+                "affiliateUrl": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "verifiedAt": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "variantMatched": {
+                  "const": true
+                },
+                "linkVerified": {
+                  "const": true
+                },
+                "sellerNote": {
+                  "type": "string"
+                },
+                "warrantyNote": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "guides": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "title",
+          "description",
+          "category",
+          "status",
+          "updatedAt",
+          "picks",
+          "intro",
+          "buyingAdvice"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "pattern": "^/shopping/[a-z0-9-]+/[a-z0-9-]+/$"
+          },
+          "title": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "draft",
+              "review",
+              "published"
+            ]
+          },
+          "updatedAt": {
+            "type": "string",
+            "format": "date"
+          },
+          "picks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "productId",
+                "award",
+                "analysis",
+                "pros",
+                "cons",
+                "audience"
+              ]
+            }
+          },
+          "intro": {
+            "type": "string"
+          },
+          "buyingAdvice": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "hero": {
+            "type": "object",
+            "required": [
+              "src",
+              "alt",
+              "credit"
+            ]
+          },
+          "faqs": {
+            "type": "array"
+          }
+        }
+      }
+    }
+  }
+}

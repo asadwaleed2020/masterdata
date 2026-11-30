@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "currency": "AED",
+  "market": "AE",
+  "categories": [
+    {
+      "id": "electronics",
+      "name": "Electronics & gadgets",
+      "description": "Phones, laptops, audio and charging",
+      "icon": "▣"
+    },
+    {
+      "id": "home-kitchen",
+      "name": "Home & kitchen",
+      "description": "Appliances, cooking and cleaning",
+      "icon": "⌂"
+    },
+    {
+      "id": "automotive",
+      "name": "Automotive",
+      "description": "Driving essentials and car accessories",
+      "icon": "↔"
+    },
+    {
+      "id": "sports-fitness",
+      "name": "Sports & fitness",
+      "description": "Exercise, outdoor gear and recovery",
+      "icon": "◆"
+    },
+    {
+      "id": "beauty-personal-care",
+      "name": "Beauty & personal care",
+      "description": "Grooming, skincare and fragrances",
+      "icon": "✧"
+    },
+    {
+      "id": "travel",
+      "name": "Travel & luggage",
+      "description": "Suitcases, backpacks and travel accessories",
+      "icon": "▤"
+    },
+    {
+      "id": "fashion",
+      "name": "Fashion & accessories",
+      "description": "Clothing, footwear and everyday accessories",
+      "icon": "◇"
+    },
+    {
+      "id": "smart-home",
+      "name": "Smart home & security",
+      "description": "Lighting, cameras and connected devices",
+      "icon": "◉"
+    },
+    {
+      "id": "office-gaming",
+      "name": "Office & gaming",
+      "description": "Desks, seating and gaming accessories",
+      "icon": "▦"
+    },
+    {
+      "id": "baby-kids",
+      "name": "Baby & kids",
+      "description": "Parenting essentials and play",
+      "icon": "✿"
+    },
+    {
+      "id": "pet-supplies",
+      "name": "Pet supplies",
+      "description": "Pet care and home essentials",
+      "icon": "♡"
+    },
+    {
+      "id": "tools-diy",
+      "name": "Tools & DIY",
+      "description": "Practical tools and home improvements",
+      "icon": "⚒"
+    }
+  ],
+  "products": [],
+  "guides": []
+}
