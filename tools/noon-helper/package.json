@@ -1,0 +1,15 @@
+{
+  "name": "ionicride-noon-helper",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node noon.mjs",
+    "test": "node --test validation.test.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.58.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
