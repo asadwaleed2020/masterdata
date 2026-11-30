@@ -4,9 +4,10 @@
   "type": "module",
   "scripts": {
     "start": "node noon.mjs",
-    "test": "node --test validation.test.mjs batch.test.mjs",
+    "test": "node --test validation.test.mjs batch.test.mjs exchange.test.mjs",
     "batch": "node noon.mjs",
-    "verify": "node verify.mjs"
+    "verify": "node verify.mjs",
+    "bridge": "node bridge.mjs"
   },
   "dependencies": {
     "playwright": "^1.58.0"
