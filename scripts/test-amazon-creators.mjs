@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {amazonCatalog,AmazonError} from '../lib/amazon-creators.js';
+const env={AMAZON_CLIENT_ID:'test-id',AMAZON_CLIENT_SECRET:'test-secret',AMAZON_MARKETPLACE:'www.amazon.ae',AMAZON_PARTNER_TAG:'test-21'};
+let calls=0;
+const mock=async(url,opts)=>{calls++;const body=JSON.parse(opts.body);if(url.includes('/auth/')){assert.equal(body.scope,'creatorsapi::default');return Response.json({access_token:'mock',expires_in:3600})}assert.equal(opts.headers.Authorization,'Bearer mock');assert.equal(body.marketplace,'www.amazon.ae');assert.equal(body.partnerTag,'test-21');return Response.json({searchResult:{items:[{}]}})};
+await assert.rejects(()=>amazonCatalog({},'searchItems',{},mock),AmazonError);
+await assert.rejects(()=>amazonCatalog(env,'invalid',{},mock),AmazonError);
+assert.equal((await amazonCatalog(env,'searchItems',{},mock)).searchResult.items.length,1);
+await amazonCatalog(env,'searchItems',{},mock);assert.equal(calls,3);
+await assert.rejects(()=>amazonCatalog(env,'getItems',{},async()=>new Response('',{status:403})),e=>e.stage==='catalog'&&e.status===403);
+console.log('Amazon mock checks passed');
