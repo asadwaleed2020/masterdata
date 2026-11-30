@@ -26,9 +26,13 @@ try{
    if(/^npm\s|^git\s|^cd\s/i.test(name))throw Error('Enter a product name, not a terminal command.');
    const destination=validateLink(await rl.question('Noon UAE product URL: '),'product');
    if(rows.some(r=>r.destination===destination)){console.log('Already exported; skipped.');continue;}
-   const active=context.pages().find(p=>{try{return new URL(p.url()).hostname==='affiliates.noon.partners';}catch{return false;}})||page;
+   const candidates=context.pages().filter(p=>{try{return new URL(p.url()).hostname==='affiliates.noon.partners';}catch{return false;}});
+   let active;
+   for(const p of candidates){if(await p.getByPlaceholder('Enter Link Name',{exact:true}).isVisible()||await p.getByRole('button',{name:'Generate Custom Link',exact:true}).isVisible()){if(active)throw Error('Multiple Links tabs open. Close extra tabs.');active=p;}}
+   if(!active)throw Error('Open Everyday Campaign > Links in the helper browser first.');
    let submitted=false;
    try{
+    if(await active.getByText(name,{exact:true}).count())throw Error('This link name already exists on the page; use a unique descriptive name or copy existing link manually.');
     await fillNoonForm(active,name,destination);
     const confirm=(await rl.question('Review the filled browser form. Generate link now? [y/N] ')).trim().toLowerCase();
     if(confirm!=='y'){console.log('Not submitted. Close or clear the form before continuing.');continue;}
