@@ -36,18 +36,23 @@ async function store(link){
  const reports=await load('verification.json');await save('verification.json',[...reports.filter(r=>key(r)!==key(item)),report]);
  await save('hub-pending.json',null);active=null;candidate='';message='Verified link saved. Continuing batch.';
 }
+let recoveryIssues=[];
 async function runRecovery(){
- if(busy||active)return;busy=true;recoveryOnly=true;
+ if(busy)return;busy=true;recoveryOnly=true;recoveryIssues=[];
  try{
   const page=await dashboardPage();
+  active=null;candidate='';await save('hub-pending.json',null);
   for(const item of batch){
    const rows=await load('links.json'),reports=await load('verification.json');
    if(rows.some(r=>key(r)===key(item)&&reports.some(v=>v.destination===r.destination&&v.affiliateUrl===r.affiliateUrl&&v.redirectVerified===true)))continue;
-   active=item;await save('hub-pending.json',item);message='Recovering '+item.name;
-   const found=await recoverCandidates(page,item,async link=>{try{await store(link);return true;}catch{return false;}});
-   if(!found){clipboardBefore=await readClipboard();message='Find this existing product in Noon and click Copy link. Then capture or paste here. No new link will be created.';return;}
+   active=item;candidate='';await save('hub-pending.json',item);message='Recovering '+item.name;
+   let lastError='No matching copy control found',found=false;
+   try{found=await recoverCandidates(page,item,async link=>{try{await store(link);return true;}catch(e){lastError=e.message;return false;}});}catch(e){lastError=e.message;}
+   if(!found){recoveryIssues.push({name:item.name,error:lastError});active=null;candidate='';await save('hub-pending.json',null);}
   }
-  message='Recovery complete. Download verification report.';
+  const remaining=batch.filter(p=>recoveryIssues.some(i=>i.name===p.name));
+  if(remaining.length){active=remaining[0];await save('hub-pending.json',active);clipboardBefore=await readClipboard();message='Scan finished. '+remaining.length+' need review. Select any unresolved product below; copy its existing Noon link and confirm.';}
+  else message='Recovery complete. Download verification report.';
  }catch(e){message=e.message;}finally{busy=false;}
 }
 async function runBatch(){if(busy||active)return;busy=true;paused=false;try{const page=await dashboardPage();for(const p of batch){if(paused)break;const rows=await load('links.json');if(rows.some(r=>key(r)===key(p)))continue;
@@ -67,18 +72,19 @@ const server=http.createServer(async(req,res)=>{try{
  const path=new URL(req.url,origin).pathname;
  if(req.method==='GET'&&path==='/'){res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','Content-Security-Policy':"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'"});return res.end(pageHtml.replace('__TOKEN__',token));}
  if(req.headers['x-hub-token']!==token|| (req.method==='POST'&&req.headers.origin!==origin))return json(res,{error:'Unauthorized'},403);
- if(req.method==='GET'&&path==='/state'){const rows=await load('links.json'),report=await load('verification.json');return json(res,{batch,active,busy,message,candidate,recoveryOnly,saved:rows.length,report:report.map(r=>({destination:r.destination,affiliateUrl:r.affiliateUrl,redirectVerified:r.redirectVerified,error:r.error})),savedKeys:rows.map(key)});}
+ if(req.method==='GET'&&path==='/state'){const rows=await load('links.json'),report=await load('verification.json');return json(res,{batch,active,busy,message,candidate,recoveryOnly,recoveryIssues,saved:rows.length,report:report.map(r=>({destination:r.destination,affiliateUrl:r.affiliateUrl,redirectVerified:r.redirectVerified,error:r.error})),savedKeys:rows.map(key)});}
  if(req.method==='GET'&&path==='/export'){const report=await load('verification.json');res.writeHead(200,{'Content-Type':'application/json','Content-Disposition':'attachment; filename="verification.json"','Cache-Control':'no-store'});return res.end(JSON.stringify(report,null,2));}
  if(req.method!=='POST')return json(res,{error:'Not found'},404);
  const input=await body(req);
  if(path==='/import'){if(busy||active)throw Error('Resolve active product first');batch=parseBatch(JSON.stringify(input));await save('hub-batch.json',batch);message='Batch loaded. Review before approving.';}
  else if(path==='/robot'){if(busy||active)throw Error('Resolve active product first');batch=parseBatch(await readFile(join(cwd,'robot-vacuums-uae.json'),'utf8'));await save('hub-batch.json',batch);message='Robot vacuum batch loaded.';}
- else if(path==='/recover'){if(busy||!batch.length)throw Error('Load a batch first');recoveryOnly=true;if(active){message='Recover existing link for current product; no new submission.';}else void runRecovery();}
+ else if(path==='/recover'){if(busy||!batch.length)throw Error('Load a batch first');recoveryOnly=true;void runRecovery();}
+ else if(path==='/select'){if(busy||!recoveryOnly)throw Error('Recovery must be idle');const item=batch.find(p=>p.name===input.name);if(!item)throw Error('Unknown product');active=item;candidate='';clipboardBefore=await readClipboard();await save('hub-pending.json',item);message='Copy the existing Noon link for '+item.name+' then confirm.';}
  else if(path==='/run'){if(busy||active||!batch.length)throw Error('Resolve active item or import batch first');recoveryOnly=false;void runBatch();}
  else if(path==='/capture'){if(busy||!active)throw Error('No active product');const link=await readClipboard();if(link===clipboardBefore)throw Error('Clipboard unchanged. Copy again or paste link manually.');candidate=validateLink(link,'affiliate');message='Review candidate against exact product before saving.';}
- else if(path==='/confirm'){if(busy||!active)throw Error('No active item');busy=true;try{await store(input.link||candidate);}finally{busy=false;}if(recoveryOnly)void runRecovery();else void runBatch();}
+ else if(path==='/confirm'){if(busy||!active)throw Error('No active item');busy=true;try{await store(input.link||candidate);}finally{busy=false;}if(recoveryOnly){message='Verified link saved. Select another unresolved item or import existing links again.';}else void runBatch();}
  else if(path==='/hold'){if(busy)throw Error('Wait for current browser operation');paused=true;message='Paused. Unresolved item retained; recover by copying its link.';}
- else if(path==='/verify'){if(busy||active)throw Error('Resolve active item before verification');busy=true;message='Verifying saved links…';const child=spawn(process.execPath,[join(cwd,'verify.mjs')],{stdio:'ignore'});child.on('error',e=>{busy=false;message=e.message;});child.on('exit',code=>{busy=false;message=code===0?'Verification complete. Download results.':'Verification failed; existing report may be stale.';});}
+ else if(path==='/verify'){if(busy||(!recoveryOnly&&active))throw Error('Resolve active item before verification');busy=true;message='Verifying saved links…';const child=spawn(process.execPath,[join(cwd,'verify.mjs')],{stdio:'ignore'});child.on('error',e=>{busy=false;message=e.message;});child.on('exit',code=>{busy=false;message=code===0?'Verification complete. Download results.':'Verification failed; existing report may be stale.';});}
  else return json(res,{error:'Not found'},404);
  return json(res,{ok:true});
  }catch(e){return json(res,{error:e.message},400);}});
