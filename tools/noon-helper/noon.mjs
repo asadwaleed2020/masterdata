@@ -4,6 +4,7 @@ import {homedir} from 'node:os';
 import {join} from 'node:path';
 import {createInterface} from 'node:readline/promises';
 import {validateLink} from './validation.mjs';
+import {fillNoonForm,submitNoonForm} from './form.mjs';
 const dir=join(homedir(),'.ionicride-noon');
 await mkdir(dir,{recursive:true,mode:0o700});
 const output=join(dir,'links.json');
@@ -14,15 +15,26 @@ let context;
 try{
  context=await chromium.launchPersistentContext(join(dir,'browser'),{headless:false});
  const page=context.pages()[0]||await context.newPage();
- await page.goto('https://affiliates.noon.com/en',{waitUntil:'domcontentloaded'});
+ await page.goto('https://affiliates.noon.partners/',{waitUntil:'domcontentloaded'});
  console.log('Sign in in the browser. Open Campaigns > Everyday Campaign > Links. Do not share your password or OTP.');
  await rl.question('Press Enter when the Links tab is ready: ');
- console.log('For each product, use the official Noon form in the browser. Paste only public destination and generated link into Terminal. Enter a blank product name to finish.');
+ console.log('For each product, enter name and public Noon product URL. The helper fills the official form and asks before creating the link. Enter a blank product name to finish.');
  while(true){
   const name=(await rl.question('Product name and exact variant: ')).trim();if(!name)break;
   try{
    const destination=validateLink(await rl.question('Noon UAE product URL: '),'product');
-   const affiliateUrl=validateLink(await rl.question('Generated Noon affiliate URL: '),'affiliate');
+   if(rows.some(r=>r.destination===destination)){console.log('Already exported; skipped.');continue;}
+   const active=context.pages().find(p=>{try{return new URL(p.url()).hostname==='affiliates.noon.partners';}catch{return false;}})||page;
+   try{
+    await fillNoonForm(active,name,destination);
+    const confirm=(await rl.question('Review the filled browser form. Generate link now? [y/N] ')).trim().toLowerCase();
+    if(confirm!=='y'){console.log('Not submitted. Close or clear the form before continuing.');continue;}
+    await submitNoonForm(active);
+    console.log('Submission clicked once. Check the dashboard for success and the matching row. Do not resubmit if uncertain.');
+   }catch(e){console.log('Browser step incomplete: '+e.message);console.log('Inspect the dashboard before any retry. If the link exists, copy it; otherwise leave the prompt blank.');}
+   const copied=(await rl.question('Copy the generated link from the matching Noon row and paste here (blank to skip): ')).trim();
+   if(!copied)continue;
+   const affiliateUrl=validateLink(copied,'affiliate');
    if(destination===affiliateUrl)throw Error('Destination and affiliate link are identical; inspect tracking.');
    const ok=(await rl.question('Did you confirm the official link points to this exact variant? [y/N] ')).toLowerCase()==='y';
    if(!ok){console.log('Skipped.');continue;}

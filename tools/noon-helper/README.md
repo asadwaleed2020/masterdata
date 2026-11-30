@@ -1,13 +1,5 @@
-# IonicRide Noon helper — phase 1 (local, human-assisted)
+# IonicRide Noon helper — phase 2
 
-Requires Node.js 22+ on your Mac. From the repository root on the shopping branch:
-```sh
-cd tools/noon-helper
-npm install
-npx playwright install chromium
-npm test
-npm start
-```
-Sign in manually, open Campaigns > Everyday Campaign > Links, generate a link using Noon's own form and paste the product name, exact destination and generated public affiliate link into the terminal prompts. The helper validates URL shape and exports ~/.ionicride-noon/links.json. It does not automatically submit forms, scrape listings, or verify commission attribution. If Noon returns a different legitimate URL format, stop and review validation rather than bypass it. Cookies remain in ~/.ionicride-noon/browser; never upload that directory. Only share links.json after reviewing it.
-
-Next phase: after confirming portal form labels, and that Noon permits the intended automated use, add assisted form filling with explicit confirmation, then optional MCP integration. No public deployment or external service required for this helper. No TinyFish usage.
+Local Playwright, no TinyFish. Requires Node 22+.
+Run npm install, npx playwright install chromium, npm test, npm start.
+Sign in at affiliates.noon.partners, open Campaigns > Everyday Campaign > Links. Enter product name and original UAE product URL in Terminal. The script fills Enter Link Name and Enter Page URL, asks you to review and confirm, then clicks Generate Link once. Confirm success in the browser and manually copy the link from the matching row into Terminal. No automatic clipboard extraction yet. Do not retry ambiguous submissions; check existing links first. Export remains ~/.ionicride-noon/links.json. Never share browser profile/cookies. URL format validation is not proof of attribution. Screenshot-derived selectors require a real browser test. Follow Noon terms and use manual workflow if automation is restricted.
