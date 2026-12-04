@@ -39,3 +39,9 @@ node --check lib/uae-traffic-api.mjs
 `scripts/build-traffic-pages.py` reproduces the eight HTML pages from checked-in data, templates and reviewed content. `scripts/refresh-traffic-data.py` refreshes reference-rate snapshots or imports a reviewed normalized charger export; source dates are preserved. No scheduled task or recurring external write is created.
 
 The pages are linked from the tools directory. The sitemap includes marine and removes the ten redirected currency pair URLs; existing currency and parking canonical routes are retained. This branch is ready for review; the production branch is not assumed and no production merge is performed.
+
+## Next production deployment: Search Console parsing issue
+
+The user reported `Parsing error: Missing ',' or '}'`. Include the affected page/template repair with the next new-post deployment; do not publish a separate production change now. The exact affected Search Console URL is still required to confirm the source. The checked-out HTML currently passes JSON-LD syntax validation; this does not establish that the reported live-page error is fixed.
+
+Run `python scripts/validate-structured-data.py --require-complete` in the full production checkout before deployment. It validates every JSON-LD block with strict JSON parsing and rejects an incomplete checkout. Then check the affected public URL in Google's Rich Results Test and use Search Console's Validate Fix once the corrected page is deployed and publicly accessible. A successful syntax check does not guarantee rich-result eligibility.
