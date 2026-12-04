@@ -1,0 +1,2627 @@
+{
+  "checkedOn": "2026-12-04",
+  "mallCount": 50,
+  "locations": [
+    {
+      "id": "dubai-mall",
+      "name": "Dubai Mall",
+      "emirate": "Dubai",
+      "area": "Downtown Dubai",
+      "type": "Mall",
+      "parkingSummary": "Grand, Cinema and Fashion parking are paid through Salik after the free period. Zabeel and Fountain Views remain complimentary.",
+      "parkingHours": null,
+      "venueHours": "Retail: daily 10:00–00:00, as currently displayed on the official opening-hours page.",
+      "freeAllowance": "Monday–Thursday: first 4 hours; Friday–Sunday: first 6 hours. Zabeel and Fountain Views parking complimentary.",
+      "tariffs": [
+        {
+          "label": "Mon–Thu: 4–5 hours",
+          "price": "AED 20"
+        },
+        {
+          "label": "Mon–Thu: 5–6 hours",
+          "price": "AED 60"
+        },
+        {
+          "label": "All days: 6–7 hours",
+          "price": "AED 80"
+        },
+        {
+          "label": "All days: 7–8 hours",
+          "price": "AED 100"
+        },
+        {
+          "label": "All days: over 8 hours",
+          "price": "AED 200"
+        },
+        {
+          "label": "All days: over 12 hours",
+          "price": "AED 500"
+        },
+        {
+          "label": "All days: 24 hours",
+          "price": "AED 1,000"
+        }
+      ],
+      "lostCarHelp": "Use the official parking page's vehicle-number search. If no result appears, the page offers telephone assistance; coverage may be incomplete.",
+      "helpPoint": null,
+      "phone": "800 38224 6255",
+      "contactLabel": "Dubai Mall guest enquiries (UAE only)",
+      "officialUrl": "https://thedubaimall.com/en/plan-your-visit/parking",
+      "mapQuery": "Dubai Mall Dubai",
+      "sources": [
+        {
+          "url": "https://thedubaimall.com/en/pages/paid-parking",
+          "title": "Paid Parking – tariffs"
+        },
+        {
+          "url": "https://thedubaimall.com/en/pages/parking-faq",
+          "title": "Parking FAQs – zones, free hours and contact"
+        },
+        {
+          "url": "https://www.thedubaimall.com/en/plan-your-visit/parking",
+          "title": "Parking – vehicle locator"
+        },
+        {
+          "url": "https://thedubaimall.com/en/plan-your-visit/opening-hours",
+          "title": "Opening Hours – current retail hours"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Tariffs are flat, not incremental. Parking opening/closing hours and a physical locator-kiosk location were not retrieved.",
+      "fieldSources": {
+        "tariffs": "https://thedubaimall.com/en/pages/paid-parking",
+        "freeAllowance": "https://thedubaimall.com/en/pages/parking-faq",
+        "lostCarHelp": "https://www.thedubaimall.com/en/plan-your-visit/parking",
+        "phone": "https://thedubaimall.com/en/pages/parking-faq",
+        "venueHours": "https://thedubaimall.com/en/plan-your-visit/opening-hours"
+      },
+      "accessibleParking": null
+    },
+    {
+      "id": "mall-of-the-emirates",
+      "name": "Mall of the Emirates",
+      "emirate": "Dubai",
+      "area": "Al Barsha",
+      "type": "Mall",
+      "parkingSummary": "Ticketless, barrierless parking. The mall publishes 4 free hours and day-long validation with AED 150 spend; Parkin publishes the charged-period tariffs.",
+      "parkingHours": null,
+      "venueHours": "Shopping: official homepage displays today 10:00–00:00; full weekly schedule not retrieved.",
+      "freeAllowance": "First 4 hours; spend AED 150+ and validate at a Customer Service Desk for free parking for the day.",
+      "tariffs": [
+        {
+          "label": "Mon–Fri: 4–5 hours",
+          "price": "AED 20"
+        },
+        {
+          "label": "Mon–Fri: 5–6 hours",
+          "price": "AED 40"
+        },
+        {
+          "label": "Mon–Fri: 6–7 hours",
+          "price": "AED 60"
+        },
+        {
+          "label": "Mon–Fri: 7–8 hours",
+          "price": "AED 100"
+        },
+        {
+          "label": "Mon–Fri: 8 hours and above",
+          "price": "AED 150"
+        },
+        {
+          "label": "Overnight 04:00–06:00, all days",
+          "price": "AED 200"
+        },
+        {
+          "label": "Passing through parking",
+          "price": "AED 3"
+        }
+      ],
+      "lostCarHelp": "The mall's Plan Your Visit page advertises finding your car through its app. Contact mall guest services for assistance; ticketless-system technical support is 800 PARK (7275).",
+      "helpPoint": "Customer Service Desk (parking validation; exact desk location not retrieved)",
+      "phone": "800 6636255",
+      "contactLabel": "Mall guest services",
+      "officialUrl": "https://www.malloftheemirates.com/en/parking",
+      "mapQuery": "Mall of the Emirates Dubai",
+      "sources": [
+        {
+          "url": "https://www.malloftheemirates.com/en/parking",
+          "title": "Parking – free hours and validation"
+        },
+        {
+          "url": "https://cms.parkin.ae/en/general-parking-information",
+          "title": "Parkin – Mall of the Emirates tariff table"
+        },
+        {
+          "url": "https://www.malloftheemirates.com/en/contact-us",
+          "title": "Contact Us"
+        },
+        {
+          "url": "https://www.malloftheemirates.com/en/plan-your-visit",
+          "title": "Plan Your Visit – app car finding"
+        },
+        {
+          "url": "https://www.malloftheemirates.com/en/services/ticketless-and-barrierless-parking",
+          "title": "Ticketless parking – technical support"
+        },
+        {
+          "url": "https://www.malloftheemirates.com/en",
+          "title": "Official homepage – current day opening hours"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Parkin lists the charged period as Monday–Friday 06:00–04:00; this is a tariff period, not verified parking access hours. Homepage shopping hours describe the current day, not a full weekly schedule.",
+      "fieldSources": {
+        "phone": "https://www.malloftheemirates.com/en/contact-us",
+        "tariffs": "https://cms.parkin.ae/en/general-parking-information",
+        "freeAllowance": "https://www.malloftheemirates.com/en/parking",
+        "lostCarHelp": "https://www.malloftheemirates.com/en/plan-your-visit",
+        "venueHours": "https://www.malloftheemirates.com/en"
+      },
+      "accessibleParking": null
+    },
+    {
+      "id": "city-centre-deira",
+      "name": "City Centre Deira",
+      "emirate": "Dubai",
+      "area": "Port Saeed, Deira",
+      "type": "Mall",
+      "parkingSummary": "Barrierless multi-level parking; charges apply Monday–Saturday. AED 150+ spend can be validated at Mall or VOX Customer Service for parking for the day.",
+      "parkingHours": null,
+      "venueHours": "Shopping: daily 10:00–00:00.",
+      "freeAllowance": "First 3 hours; Sunday free.",
+      "tariffs": [
+        {
+          "label": "3–4 hours",
+          "price": "AED 20"
+        },
+        {
+          "label": "4–5 hours",
+          "price": "AED 40"
+        },
+        {
+          "label": "5–6 hours",
+          "price": "AED 60"
+        },
+        {
+          "label": "6–7 hours",
+          "price": "AED 100"
+        },
+        {
+          "label": "7 hours and above",
+          "price": "AED 150"
+        },
+        {
+          "label": "Overnight 04:00–06:00",
+          "price": "AED 200"
+        }
+      ],
+      "lostCarHelp": "The official site lists a Find My Car / Park Assist Machines service page, but its instructions and machine locations were not retrievable. Ask Customer Service for assistance.",
+      "helpPoint": "Mall Customer Service Desk or VOX Customer Service Desk (published for parking validation; exact location not retrieved)",
+      "phone": "800 226255",
+      "contactLabel": "City Centre Customer Service (official WhatsApp contact)",
+      "officialUrl": "https://www.citycentremalls.com/en-ae/city-centre-deira/plan-your-visit",
+      "mapQuery": "City Centre Deira Dubai",
+      "sources": [
+        {
+          "url": "https://www.citycentremalls.com/en-ae/city-centre-deira/services/car-parking",
+          "title": "Car Parking – tariffs and validation"
+        },
+        {
+          "url": "https://www.citycentremalls.com/en-ae/city-centre-deira/plan-your-visit",
+          "title": "Plan Your Visit – shopping hours and address"
+        },
+        {
+          "url": "https://www.citycentremalls.com/en-ae/city-centre-deira/services/find-my-car-park-assist-machines",
+          "title": "Find My Car / Park Assist Machines"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Phone number was not visible in the retrieved official contact page; use the official contact form or on-site Customer Service. Shopping hours are not parking access hours. Customer-service WhatsApp destination was verified from the official website on 4 December 2026; this is not a direct security hotline.",
+      "fieldSources": {
+        "tariffs": "https://www.citycentremalls.com/en-ae/city-centre-deira/services/car-parking",
+        "venueHours": "https://www.citycentremalls.com/en-ae/city-centre-deira/plan-your-visit"
+      },
+      "accessibleParking": null,
+      "contactUrl": "https://api.whatsapp.com/send/?phone=971800226255"
+    },
+    {
+      "id": "city-centre-mirdif",
+      "name": "City Centre Mirdif",
+      "emirate": "Dubai",
+      "area": "Mirdif",
+      "type": "Mall",
+      "parkingSummary": "Official facilities list parking, accessible parking, valet and a Find My Car service. A general parking tariff or free allowance was not retrievable.",
+      "parkingHours": null,
+      "venueHours": "Shopping: 10:00–00:00 during the site's stated National Day celebration / DSF period; confirm regular hours.",
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "The official facilities listing advertises Find My Car (Park Assist Machines). Machine locations and operating instructions were not retrievable; ask Customer Service.",
+      "helpPoint": null,
+      "phone": "800 226255",
+      "contactLabel": "City Centre customer service",
+      "officialUrl": "https://www.citycentremalls.com/en-ae/city-centre-mirdif/plan-your-visit",
+      "mapQuery": "City Centre Mirdif Dubai",
+      "sources": [
+        {
+          "url": "https://www.citycentremalls.com/en-ae/city-centre-mirdif/facilities-and-services",
+          "title": "Facilities and Services"
+        },
+        {
+          "url": "https://www.citycentremalls.com/en-ae/city-centre-mirdif/services/share-vip-parking",
+          "title": "SHARE VIP Parking – customer service phone"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "The retrieved shopping-hours notice is seasonal. No parking access schedule or standard tariff was retrieved.",
+      "fieldSources": {
+        "phone": "https://www.citycentremalls.com/en-ae/city-centre-mirdif/services/share-vip-parking",
+        "venueHours": "https://www.citycentremalls.com/en-ae/city-centre-mirdif/facilities-and-services",
+        "lostCarHelp": "https://www.citycentremalls.com/en-ae/city-centre-mirdif/facilities-and-services"
+      },
+      "accessibleParking": "Official facilities list Parking for People of Determination; bay locations were not retrievable."
+    },
+    {
+      "id": "dubai-hills-mall",
+      "name": "Dubai Hills Mall",
+      "emirate": "Dubai",
+      "area": "Dubai Hills Estate",
+      "type": "Mall",
+      "parkingSummary": "Emaar states visitor parking is currently complimentary. The mall publishes parking availability by level.",
+      "parkingHours": null,
+      "venueHours": "Shops: Sunday–Thursday 10:00–23:00; Friday–Saturday 10:00–00:00.",
+      "freeAllowance": "Complimentary visitor parking; no time limit stated in the retrieved Emaar page.",
+      "tariffs": [],
+      "lostCarHelp": "For assistance, approach Guest Services. The published Lost & Found service is at Lower Ground, Storm Coaster Lobby; a dedicated car locator was not documented.",
+      "helpPoint": "Guest Services Desk; Lost & Found at Lower Ground, Storm Coaster Lobby",
+      "phone": "+971 4 438 4757",
+      "contactLabel": "Published Lost & Found / guest assistance number",
+      "officialUrl": "https://www.dubaihillsmall.ae/plan-your-visit/",
+      "mapQuery": "Dubai Hills Mall Dubai",
+      "sources": [
+        {
+          "url": "https://uae.emaar.com/en/dubai-hills-mall",
+          "title": "Emaar – complimentary parking"
+        },
+        {
+          "url": "https://www.dubaihillsmall.ae/plan-your-visit/",
+          "title": "Plan Your Visit – shop hours and parking levels"
+        },
+        {
+          "url": "https://www.dubaihillsmall.ae/services/",
+          "title": "Services – Lost & Found and contact"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Restaurant hours differ from shop hours. Complimentary parking policy is described as current by Emaar; parking access hours were not published separately.",
+      "fieldSources": {
+        "freeAllowance": "https://uae.emaar.com/en/dubai-hills-mall",
+        "phone": "https://www.dubaihillsmall.ae/services/",
+        "helpPoint": "https://www.dubaihillsmall.ae/services/",
+        "venueHours": "https://www.dubaihillsmall.ae/plan-your-visit/"
+      },
+      "accessibleParking": null
+    },
+    {
+      "id": "dubai-festival-city-mall",
+      "name": "Dubai Festival City Mall",
+      "emirate": "Dubai",
+      "area": "Dubai Festival City",
+      "type": "Mall",
+      "parkingSummary": "The mall's official Festival Bay FAQ states free guest parking. Valet is also advertised separately.",
+      "parkingHours": null,
+      "venueHours": "Shopping: Monday–Thursday 10:00–22:00; Friday–Sunday 10:00–00:00.",
+      "freeAllowance": "Free guest parking; no time limit stated in the retrieved mall FAQ.",
+      "tariffs": [],
+      "lostCarHelp": "A dedicated Find My Car service was not documented in the retrieved pages. Ask guest services for parking assistance.",
+      "helpPoint": null,
+      "phone": "800 332",
+      "contactLabel": "Mall information / customer service",
+      "officialUrl": "https://www.dubaifestivalcitymall.com/home/contactus",
+      "mapQuery": "Dubai Festival City Mall Dubai",
+      "sources": [
+        {
+          "url": "https://www.dubaifestivalcitymall.com/home/contactus",
+          "title": "Contact Us – phone and mall hours"
+        },
+        {
+          "url": "https://www.dubaifestivalcitymall.com/home/blogs/the-festival-bay-experience-after-sunset",
+          "title": "Official Festival Bay FAQ – free guest parking"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Valet prices and general parking access hours were not retrieved. Shopping and valet operating hours do not establish general parking access hours.",
+      "fieldSources": {
+        "phone": "https://www.dubaifestivalcitymall.com/home/contactus",
+        "venueHours": "https://www.dubaifestivalcitymall.com/home/contactus",
+        "freeAllowance": "https://www.dubaifestivalcitymall.com/home/blogs/the-festival-bay-experience-after-sunset"
+      },
+      "accessibleParking": null
+    },
+    {
+      "id": "ibn-battuta-mall",
+      "name": "Ibn Battuta Mall",
+      "emirate": "Dubai",
+      "area": "Jebel Ali / Discovery Gardens",
+      "type": "Mall",
+      "parkingSummary": "Free visitor parking with dedicated spaces for People of Determination.",
+      "parkingHours": null,
+      "venueHours": "Shopping: Sunday–Thursday 10:00–22:00; Friday–Saturday 10:00–00:00.",
+      "freeAllowance": "Free parking for everyone; no time limit stated.",
+      "tariffs": [],
+      "lostCarHelp": "Customer Service, Lost & Found and Emergency Assistance are published amenities. A dedicated car locator or locator-kiosk location was not documented; contact customer service.",
+      "helpPoint": "Customer Service (exact location not published in retrieved text)",
+      "phone": "800 738245",
+      "contactLabel": "Dubai Retail customer care",
+      "officialUrl": "https://www.ibnbattutamall.com/about-us",
+      "mapQuery": "Ibn Battuta Mall Dubai",
+      "sources": [
+        {
+          "url": "https://www.ibnbattutamall.com/about-us",
+          "title": "About Us – parking and mall hours"
+        },
+        {
+          "url": "https://www.ibnbattutamall.com/contact-us",
+          "title": "Contact Us – 800 RETAIL"
+        },
+        {
+          "url": "https://www.ibnbattutamall.com/mall-amenities",
+          "title": "Mall Amenities"
+        },
+        {
+          "url": "https://dubairetail.ae/en/contact",
+          "title": "Dubai Retail contact – numeric 800 RETAIL number"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Parking access hours were not published separately. Free-parking statement does not specify overnight permission.",
+      "fieldSources": {
+        "phone": "https://dubairetail.ae/en/contact",
+        "parkingSummary": "https://www.ibnbattutamall.com/about-us",
+        "venueHours": "https://www.ibnbattutamall.com/about-us"
+      },
+      "accessibleParking": "Dedicated spaces for People of Determination."
+    },
+    {
+      "id": "palm-jumeirah-mall",
+      "name": "Palm Jumeirah Mall (formerly Nakheel Mall)",
+      "emirate": "Dubai",
+      "area": "Palm Jumeirah",
+      "type": "Mall",
+      "parkingSummary": "The mall FAQ states visitor parking is free and accessible parking is provided.",
+      "parkingHours": null,
+      "venueHours": "Shopping: Sunday–Wednesday 10:00–22:00; Thursday–Saturday 10:00–00:00.",
+      "freeAllowance": "Free visitor parking; no time limit stated.",
+      "tariffs": [],
+      "lostCarHelp": "The FAQ directs lost-and-found enquiries to customer service on 800 RETAIL. A dedicated Find My Car service or locator-kiosk position was not documented.",
+      "helpPoint": null,
+      "phone": "800 738245",
+      "contactLabel": "Mall customer service / lost and found",
+      "officialUrl": "https://www.palmjumeirahmall.ae/en/about-us/faqs",
+      "mapQuery": "Palm Jumeirah Mall (formerly Nakheel Mall) Dubai",
+      "sources": [
+        {
+          "url": "https://www.palmjumeirahmall.ae/en/about-us/faqs",
+          "title": "FAQs – parking, accessibility, hours and contact"
+        },
+        {
+          "url": "https://dubairetail.ae/en/press-releases/nakheel-mall-renamed-as-palm-jumeirah-mall-dubai-retail",
+          "title": "Dubai Retail – official September 2025 renaming announcement"
+        },
+        {
+          "url": "https://dubairetail.ae/en/contact",
+          "title": "Dubai Retail contact – numeric 800 RETAIL number"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Nakheel Mall officially renamed Palm Jumeirah Mall on 3 September 2025. Separate parking access hours were not published.",
+      "aliases": [
+        "Nakheel Mall"
+      ],
+      "fieldSources": {
+        "phone": "https://dubairetail.ae/en/contact",
+        "freeAllowance": "https://www.palmjumeirahmall.ae/en/about-us/faqs",
+        "venueHours": "https://www.palmjumeirahmall.ae/en/about-us/faqs"
+      },
+      "accessibleParking": "Disabled parking is published in the official FAQ."
+    },
+    {
+      "id": "circle-mall",
+      "name": "Circle Mall",
+      "emirate": "Dubai",
+      "area": "Jumeirah Village Circle",
+      "type": "Mall",
+      "parkingSummary": "Two-level basement parking is free during mall trading hours; dedicated spaces for People of Determination are published.",
+      "parkingHours": "Free visitor parking during mall trading hours; independent access schedule not stated.",
+      "venueHours": "Shopping: Sunday–Thursday 10:00–22:00; Friday–Saturday 10:00–00:00.",
+      "freeAllowance": "Free for visitors during mall trading hours.",
+      "tariffs": [],
+      "lostCarHelp": "A dedicated Find My Car service was not documented in the retrieved pages. Ask guest services for parking assistance.",
+      "helpPoint": null,
+      "phone": "800 738245",
+      "contactLabel": "Dubai Retail customer care",
+      "officialUrl": "https://www.circlemall.ae/about-us",
+      "mapQuery": "Circle Mall Dubai",
+      "sources": [
+        {
+          "url": "https://www.circlemall.ae/about-us",
+          "title": "About Us – parking, accessibility and hours"
+        },
+        {
+          "url": "https://www.circlemall.ae/faqs",
+          "title": "FAQs – parking during trading hours"
+        },
+        {
+          "url": "https://www.circlemall.ae/contact-us",
+          "title": "Contact Us – customer care"
+        },
+        {
+          "url": "https://dubairetail.ae/en/contact",
+          "title": "Dubai Retail contact – numeric 800 RETAIL number"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "No dedicated vehicle locator or physical car-finding kiosk location was documented.",
+      "fieldSources": {
+        "phone": "https://dubairetail.ae/en/contact",
+        "freeAllowance": "https://www.circlemall.ae/faqs",
+        "venueHours": "https://www.circlemall.ae/about-us"
+      },
+      "accessibleParking": "Dedicated spaces for People of Determination."
+    },
+    {
+      "id": "dragon-mart",
+      "name": "Dragon Mart",
+      "emirate": "Dubai",
+      "area": "International City / Al Awir Road",
+      "type": "Mall",
+      "parkingSummary": "The mall lists free parking at Sun Tour Furniture and Dragon Mart 2, plus paid parking closer to entrances. PARKONIC publishes a 3-hour free allowance for its Dragon Mart paid zone.",
+      "parkingHours": null,
+      "venueHours": "Shopping: Sunday–Thursday 10:00–22:00; Friday–Saturday 10:00–23:00.",
+      "freeAllowance": "Paid zone: first 3 hours. Free parking also listed at Sun Tour Furniture building and Dragon Mart 2.",
+      "tariffs": [
+        {
+          "label": "PARKONIC Dragon Mart paid zone: after 3 hours, per hour or part",
+          "price": "AED 10"
+        }
+      ],
+      "lostCarHelp": "Ask the Customer Service Desk. For lost items, the official contact page publishes security numbers 04 368 7198 and 052 699 0613; these are not advertised as a dedicated lost-car line.",
+      "helpPoint": "Customer Service Desk (exact location not retrieved)",
+      "phone": "04 368 7198",
+      "contactLabel": "Security contact published for lost items",
+      "officialUrl": "https://www.dragonmart.ae/en/faqs",
+      "mapQuery": "Dragon Mart Dubai",
+      "sources": [
+        {
+          "url": "https://www.dragonmart.ae/en/faqs",
+          "title": "FAQs – free and paid parking zones"
+        },
+        {
+          "url": "https://www.dragonmart.ae/en/contact-us",
+          "title": "Contact Us – security, customer care and hours"
+        },
+        {
+          "url": "https://www.parkonic.com/terms-dragon-mart",
+          "title": "PARKONIC Dragon Mart – paid-zone tariff and terms"
+        },
+        {
+          "url": "https://dubairetail.ae/en/contact",
+          "title": "Dubai Retail contact – numeric 800 RETAIL number"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "PARKONIC paid zone applies Monday–Sunday including public holidays. Do not apply its tariff to the separately listed free zones. Separate access hours were not published.",
+      "additionalContacts": [
+        {
+          "phone": "052 699 0613",
+          "label": "Security – lost items"
+        },
+        {
+          "phone": "800 738245",
+          "label": "Dubai Retail customer care"
+        },
+        {
+          "phone": "800 72756642",
+          "label": "PARKONIC parking operator helpdesk"
+        }
+      ],
+      "fieldSources": {
+        "phone": "https://www.dragonmart.ae/en/contact-us",
+        "tariffs": "https://www.parkonic.com/terms-dragon-mart",
+        "freeAllowance": "https://www.dragonmart.ae/en/faqs",
+        "venueHours": "https://www.dragonmart.ae/en/contact-us"
+      },
+      "accessibleParking": null
+    },
+    {
+      "id": "dragon-mart-2",
+      "name": "Dragon Mart 2",
+      "emirate": "Dubai",
+      "area": "International City",
+      "type": "Mall",
+      "parkingSummary": "Dragon Mart's official FAQ explicitly lists free parking at Dragon Mart 2.",
+      "parkingHours": null,
+      "venueHours": "Dragon Mart site shopping hours: Sunday–Thursday 10:00–22:00; Friday–Saturday 10:00–23:00. A separate Dragon Mart 2 schedule was not retrieved.",
+      "freeAllowance": "Free parking listed at Dragon Mart 2; no time limit stated.",
+      "tariffs": [],
+      "lostCarHelp": "Use Dragon Mart customer service for assistance. Its official contact page lists security contacts for lost items; a dedicated vehicle locator was not documented.",
+      "helpPoint": null,
+      "phone": "04 368 7198",
+      "contactLabel": "Dragon Mart security contact published for lost items",
+      "officialUrl": "https://www.dragonmart.ae/en/faqs",
+      "mapQuery": "Dragon Mart 2 Dubai",
+      "sources": [
+        {
+          "url": "https://www.dragonmart.ae/en/faqs",
+          "title": "Dragon Mart FAQ – Dragon Mart 2 free parking"
+        },
+        {
+          "url": "https://www.dragonmart.ae/en/contact-us",
+          "title": "Dragon Mart Contact Us – security and shopping hours"
+        },
+        {
+          "url": "https://dubairetail.ae/en/contact",
+          "title": "Dubai Retail contact – numeric 800 RETAIL number"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Dragon Mart and Dragon Mart 2 are separate venues sharing the official site. Do not apply Dragon Mart's nearby paid-zone rate to Dragon Mart 2's published free parking.",
+      "additionalContacts": [
+        {
+          "phone": "052 699 0613",
+          "label": "Dragon Mart security – lost items"
+        },
+        {
+          "phone": "800 738245",
+          "label": "Dubai Retail customer care"
+        }
+      ],
+      "fieldSources": {
+        "freeAllowance": "https://www.dragonmart.ae/en/faqs",
+        "phone": "https://www.dragonmart.ae/en/contact-us"
+      },
+      "accessibleParking": null
+    },
+    {
+      "id": "wafi-mall",
+      "name": "Wafi Mall / Wafi City",
+      "emirate": "Dubai",
+      "area": "Oud Metha",
+      "type": "Mall",
+      "parkingSummary": "Covered parking includes accessible spaces. PARKONIC's Wafi City terms publish paid weekday parking after 3 hours and free Saturdays, Sundays and public holidays.",
+      "parkingHours": null,
+      "venueHours": "Retail: Sunday–Thursday 10:00–22:00; Friday–Saturday 10:00–00:00.",
+      "freeAllowance": "Monday–Friday: 3 hours per day; 2-hour interval after the previous session unlocks 3 more free hours. Saturdays, Sundays and public holidays free.",
+      "tariffs": [
+        {
+          "label": "Monday–Friday: 3–4 hours",
+          "price": "AED 15"
+        },
+        {
+          "label": "Each additional hour or part after 4 hours",
+          "price": "AED 10"
+        }
+      ],
+      "lostCarHelp": "Contact Wafi customer service for parking assistance. A dedicated vehicle locator or locator-kiosk location was not documented.",
+      "helpPoint": null,
+      "phone": "+971 4 324 4555",
+      "contactLabel": "General enquiries / customer service",
+      "officialUrl": "https://wafi.com/plan-your-visit/",
+      "mapQuery": "Wafi Mall / Wafi City Dubai",
+      "sources": [
+        {
+          "url": "https://wafi.com/plan-your-visit/",
+          "title": "Plan Your Visit – accessible parking, retail hours and phone"
+        },
+        {
+          "url": "https://www.parkonic.com/terms-wafi-city",
+          "title": "PARKONIC Wafi City – current parking terms"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Operator terms list QR, Salik and cash machines in parking lobbies. General parking access hours are not published separately.",
+      "fieldSources": {
+        "phone": "https://wafi.com/plan-your-visit/",
+        "venueHours": "https://wafi.com/plan-your-visit/",
+        "tariffs": "https://www.parkonic.com/terms-wafi-city",
+        "freeAllowance": "https://www.parkonic.com/terms-wafi-city"
+      },
+      "accessibleParking": "Designated parking spaces for guests with disabilities."
+    },
+    {
+      "id": "burjuman",
+      "name": "BurJuman",
+      "emirate": "Dubai",
+      "area": "Al Mankhool, Bur Dubai",
+      "type": "Mall",
+      "parkingSummary": "Ticketless parking with first 3 hours free; AED 20 per additional hour or part. Sundays and public holidays complimentary; accessible/family spaces are reserved.",
+      "parkingHours": null,
+      "venueHours": null,
+      "freeAllowance": "First 3 hours; Sunday and public holidays complimentary. VOX guests receive 3 additional free hours with ticket-counter validation.",
+      "tariffs": [
+        {
+          "label": "After 3 free hours: each additional hour or part",
+          "price": "AED 20"
+        }
+      ],
+      "lostCarHelp": "The official homepage advertises Find My Car, but its operating details were not retrievable. Guest Services provides parking/navigation help: near Starbucks and Level G near the Metro entrance. Lost & Found is on Level 1.",
+      "helpPoint": "Guest Services near Starbucks; second desk on Level G near Metro entrance",
+      "phone": null,
+      "contactLabel": "Mall guest services / official contact form",
+      "officialUrl": "https://www.burjuman.com/amenities",
+      "mapQuery": "BurJuman Dubai",
+      "sources": [
+        {
+          "url": "https://www.burjuman.com/amenities",
+          "title": "Amenities – tariffs, guest-service desks and accessibility"
+        },
+        {
+          "url": "https://www.burjuman.com/contact-us",
+          "title": "Contact Us – official form"
+        },
+        {
+          "url": "https://www.burjuman.com/",
+          "title": "Official homepage – advertised Find My Car amenity"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Phone and shopping hours were not visible in the retrieved official page text. Free parking resets after a 6-hour gap; exit within 15 minutes of payment/validation. Overnight parking prohibited.",
+      "fieldSources": {
+        "tariffs": "https://www.burjuman.com/amenities",
+        "freeAllowance": "https://www.burjuman.com/amenities",
+        "helpPoint": "https://www.burjuman.com/amenities",
+        "lostCarHelp": "https://www.burjuman.com/amenities"
+      },
+      "accessibleParking": "Reserved spaces for People of Determination and families."
+    },
+    {
+      "id": "mercato-mall",
+      "name": "Mercato Mall",
+      "emirate": "Dubai",
+      "area": "Jumeirah 1",
+      "type": "Mall",
+      "parkingSummary": "The mall FAQ states underground basement parking and parking at the entrance are free.",
+      "parkingHours": null,
+      "venueHours": "Shopping: daily 10:00–22:00; some stores and attractions vary.",
+      "freeAllowance": "Free basement and mall-entrance parking; no time limit stated.",
+      "tariffs": [],
+      "lostCarHelp": "Customer Service handles lost and found at the mall's main entrance. Contact this desk for parking assistance; a dedicated vehicle locator was not documented.",
+      "helpPoint": "Customer Service Desk at the main entrance",
+      "phone": "+971 4 344 4161",
+      "contactLabel": "Mall customer service / lost and found",
+      "officialUrl": "https://www.mercatoshoppingmall.com/faq/",
+      "mapQuery": "Mercato Mall Dubai",
+      "sources": [
+        {
+          "url": "https://www.mercatoshoppingmall.com/faq/",
+          "title": "FAQ – parking, hours and lost-and-found desk"
+        },
+        {
+          "url": "https://www.mercatoshoppingmall.com/contact-us/",
+          "title": "Contact Us – customer service phone"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Shopping hours can extend during holidays and campaigns. Separate parking access hours were not published.",
+      "fieldSources": {
+        "phone": "https://www.mercatoshoppingmall.com/contact-us/",
+        "freeAllowance": "https://www.mercatoshoppingmall.com/faq/",
+        "helpPoint": "https://www.mercatoshoppingmall.com/faq/",
+        "venueHours": "https://www.mercatoshoppingmall.com/faq/"
+      },
+      "accessibleParking": null
+    },
+    {
+      "id": "town-centre-jumeirah",
+      "name": "Town Centre Jumeirah",
+      "emirate": "Dubai",
+      "area": "Jumeirah",
+      "type": "Mall",
+      "parkingSummary": "Parking rates and free allowance were not published in the official pages retrieved; confirm with guest services.",
+      "parkingHours": null,
+      "venueHours": "Shopping: 10:00–22:00 (official contact page; days not specified).",
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "The official contact page directs general enquiries to the Customer Service Desk or its published phone. A dedicated Find My Car service or desk location was not documented.",
+      "helpPoint": "Town Centre Jumeirah Customer Service Desk (exact location not published)",
+      "phone": "+971 4 344 0111",
+      "contactLabel": "Mall customer service",
+      "officialUrl": "https://towncentrejumeirah.com/contact-us/",
+      "mapQuery": "Town Centre Jumeirah Dubai",
+      "sources": [
+        {
+          "url": "https://towncentrejumeirah.com/contact-us/",
+          "title": "Contact Us – customer service and opening hours"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "No parking tariff, free allowance, access hours or car-locator details were retrieved from the official pages checked.",
+      "fieldSources": {
+        "phone": "https://towncentrejumeirah.com/contact-us/",
+        "venueHours": "https://towncentrejumeirah.com/contact-us/"
+      },
+      "accessibleParking": null
+    },
+    {
+      "id": "dubai-marina-mall",
+      "name": "Dubai Marina Mall",
+      "emirate": "Dubai",
+      "area": "Dubai Marina",
+      "type": "Mall",
+      "parkingSummary": "Salik/QR parking with weekday and weekend free allowances. Spend AED 250+ and validate at Ground Floor Guest Services for free parking.",
+      "parkingHours": "Open 24 hours daily; leaving a vehicle overnight is prohibited.",
+      "venueHours": "Retail: Sunday–Thursday 10:00–22:00; Friday–Saturday 10:00–23:00.",
+      "freeAllowance": "Monday–Friday: 3 hours; Saturday–Sunday: 4 hours. Reel Cinemas offers 4 additional hours with counter validation.",
+      "tariffs": [
+        {
+          "label": "After free allowance: each additional hour",
+          "price": "AED 20"
+        }
+      ],
+      "lostCarHelp": "Contact Guest Services for parking assistance. The published parking help number is +971 4 436 1020; PARKONIC support is 800 72756642. A dedicated car locator was not documented.",
+      "helpPoint": "Guest Services Desk, Ground Floor (published parking-validation desk)",
+      "phone": "+971 4 436 1020",
+      "contactLabel": "Mall parking / guest assistance",
+      "officialUrl": "https://www.dubaimarinamall.com/parking-terms-conditions/",
+      "mapQuery": "Dubai Marina Mall Dubai",
+      "sources": [
+        {
+          "url": "https://www.dubaimarinamall.com/parking-terms-conditions/",
+          "title": "Parking terms – tariffs, hours, validation and support"
+        },
+        {
+          "url": "https://www.dubaimarinamall.com/plan-your-visit/",
+          "title": "Plan Your Visit – retail hours"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Exit within 20 minutes of payment. Re-entry within 2 hours attracts parking fees. Restaurant and supermarket hours differ from retail hours.",
+      "fieldSources": {
+        "phone": "https://www.dubaimarinamall.com/parking-terms-conditions/",
+        "tariffs": "https://www.dubaimarinamall.com/parking-terms-conditions/",
+        "parkingHours": "https://www.dubaimarinamall.com/parking-terms-conditions/",
+        "helpPoint": "https://www.dubaimarinamall.com/parking-terms-conditions/",
+        "venueHours": "https://www.dubaimarinamall.com/plan-your-visit/"
+      },
+      "accessibleParking": null
+    },
+    {
+      "id": "dubai-outlet-mall",
+      "name": "Dubai Outlet Mall",
+      "emirate": "Dubai",
+      "area": "Dubailand / Dubai–Al Ain Road",
+      "type": "Mall",
+      "parkingSummary": "The official FAQ confirms visitor parking, but does not state a free allowance or rate in the retrieved text.",
+      "parkingHours": null,
+      "venueHours": "Shopping: Sunday–Thursday 10:00–22:00; Friday–Saturday 10:00–00:00.",
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "The FAQ publishes customer service assistance and two Customer Service Desks. A dedicated vehicle locator and desk positions were not documented.",
+      "helpPoint": "Two Customer Service Desks (locations not published in retrieved text)",
+      "phone": "+971 4 423 4666",
+      "contactLabel": "Mall customer service",
+      "officialUrl": "https://dubaioutletmall.com/faq/",
+      "mapQuery": "Dubai Outlet Mall Dubai",
+      "sources": [
+        {
+          "url": "https://dubaioutletmall.com/faq/",
+          "title": "FAQ – parking availability, shop hours and customer service"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Do not infer free parking from availability alone. Hours can vary during Ramadan/festive seasons; parking access schedule not published.",
+      "fieldSources": {
+        "phone": "https://dubaioutletmall.com/faq/",
+        "venueHours": "https://dubaioutletmall.com/faq/"
+      },
+      "accessibleParking": null
+    },
+    {
+      "id": "outlet-village",
+      "name": "The Outlet Village",
+      "emirate": "Dubai",
+      "area": "Jebel Ali / Dubai Parks and Resorts",
+      "type": "Mall",
+      "parkingSummary": "The official FAQ states free parking and valet services.",
+      "parkingHours": null,
+      "venueHours": "Retail: Monday–Thursday 10:00–22:00; Friday–Sunday 10:00–23:00.",
+      "freeAllowance": "Free parking; no time limit stated.",
+      "tariffs": [],
+      "lostCarHelp": "A dedicated Find My Car service was not documented in the retrieved pages. Ask guest services for parking assistance.",
+      "helpPoint": null,
+      "phone": "800 738245",
+      "contactLabel": "Dubai Retail customer care",
+      "officialUrl": "https://theoutletvillage.ae/en/faqs",
+      "mapQuery": "The Outlet Village Dubai",
+      "sources": [
+        {
+          "url": "https://theoutletvillage.ae/en/faqs",
+          "title": "FAQs – free parking"
+        },
+        {
+          "url": "https://theoutletvillage.ae/en/contact",
+          "title": "Contact – phone and retail hours"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Valet price, dedicated car locator and separate parking access hours were not published in the retrieved text.",
+      "fieldSources": {
+        "phone": "https://theoutletvillage.ae/en/contact",
+        "freeAllowance": "https://theoutletvillage.ae/en/faqs",
+        "venueHours": "https://theoutletvillage.ae/en/contact"
+      },
+      "accessibleParking": null
+    },
+    {
+      "id": "times-square-center",
+      "name": "Times Square Center",
+      "emirate": "Dubai",
+      "area": "Al Quoz",
+      "type": "Mall",
+      "parkingSummary": "Official mall information publishes first 3 hours free; later parking charges were not published in the retrieved page.",
+      "parkingHours": null,
+      "venueHours": "Shopping: daily 10:00–22:00.",
+      "freeAllowance": "First 3 hours free.",
+      "tariffs": [],
+      "lostCarHelp": "The mall publishes on-site security and Lost & Found assistance. Call its general assistance number for parking help; no dedicated car locator was documented.",
+      "helpPoint": null,
+      "phone": "+971 4 341 8020",
+      "contactLabel": "Mall information / general assistance",
+      "officialUrl": "https://timessquarecenter.ae/mall-information/",
+      "mapQuery": "Times Square Center Dubai",
+      "sources": [
+        {
+          "url": "https://timessquarecenter.ae/mall-information/",
+          "title": "Mall Information – free hours, assistance, phone and opening hours"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "The stated 24-hour on-site security service does not establish 24-hour public parking access.",
+      "fieldSources": {
+        "phone": "https://timessquarecenter.ae/mall-information/",
+        "freeAllowance": "https://timessquarecenter.ae/mall-information/",
+        "venueHours": "https://timessquarecenter.ae/mall-information/"
+      },
+      "accessibleParking": null
+    },
+    {
+      "id": "oasis-mall-dubai",
+      "name": "Oasis Mall Dubai",
+      "emirate": "Dubai",
+      "area": "Al Quoz / Sheikh Zayed Road",
+      "type": "Mall",
+      "parkingSummary": "PARKONIC's Oasis Mall terms publish separate B1/B2 and premium-parking tariffs; use the posted zone signs.",
+      "parkingHours": null,
+      "venueHours": null,
+      "freeAllowance": "B1/B2: first 3 hours, limited to two entries daily. Premium parking: 10-minute grace for drop-off only.",
+      "tariffs": [
+        {
+          "label": "B1/B2: up to 4 hours or part",
+          "price": "AED 10"
+        },
+        {
+          "label": "B1/B2: up to 5 hours or part",
+          "price": "AED 20"
+        },
+        {
+          "label": "B1/B2: up to 6 hours or part",
+          "price": "AED 40"
+        },
+        {
+          "label": "B1/B2 after 6 hours: per hour or part",
+          "price": "AED 20"
+        },
+        {
+          "label": "Premium 06:00–01:00: first hour",
+          "price": "AED 15"
+        },
+        {
+          "label": "Premium 06:00–01:00: each further hour",
+          "price": "AED 10"
+        },
+        {
+          "label": "Overnight 01:00–06:00: per hour or part",
+          "price": "AED 40"
+        }
+      ],
+      "lostCarHelp": "A dedicated Find My Car service was not documented. For parking enquiries contact the published PARKONIC helpdesk; this is operator support.",
+      "helpPoint": null,
+      "phone": "800 72756642",
+      "contactLabel": "PARKONIC parking operator helpdesk",
+      "officialUrl": "https://www.oasisshoppingmalls.com/ae/en/dubai",
+      "mapQuery": "Oasis Mall Dubai Dubai",
+      "sources": [
+        {
+          "url": "https://www.parkonic.com/terms-oasis-mall",
+          "title": "PARKONIC Oasis Mall – tariffs and helpdesk"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Mall website contact pages could not be retrieved, so shopping hours and a mall/security phone are unverified. Tariff time windows are not proof of public access hours.",
+      "fieldSources": {
+        "phone": "https://www.parkonic.com/terms-oasis-mall",
+        "tariffs": "https://www.parkonic.com/terms-oasis-mall",
+        "freeAllowance": "https://www.parkonic.com/terms-oasis-mall"
+      },
+      "accessibleParking": null
+    },
+    {
+      "id": "al-ghurair-centre",
+      "name": "Al Ghurair Centre",
+      "emirate": "Dubai",
+      "area": "Al Rigga, Deira",
+      "type": "Mall",
+      "parkingSummary": "Ticketless ANPR parking A (multi-level) and B (basement); dedicated People of Determination spaces. Spend AED 200+ for 2 additional free hours via Customer Service.",
+      "parkingHours": null,
+      "venueHours": "Shopping: daily 10:00–00:00.",
+      "freeAllowance": "First 3 hours; Sundays and public holidays free for mall customers, excluding restricted 02:00–06:00.",
+      "tariffs": [
+        {
+          "label": "3–4 hours",
+          "price": "AED 20"
+        },
+        {
+          "label": "4–5 hours",
+          "price": "AED 40"
+        },
+        {
+          "label": "5–6 hours",
+          "price": "AED 60"
+        },
+        {
+          "label": "6–7 hours",
+          "price": "AED 100"
+        },
+        {
+          "label": "7 hours and above",
+          "price": "AED 150"
+        },
+        {
+          "label": "24 hours",
+          "price": "AED 350"
+        },
+        {
+          "label": "Restricted overnight period 02:00–06:00",
+          "price": "AED 200 per occurrence"
+        }
+      ],
+      "lostCarHelp": "The parking FAQ directs parking-session and payment issues to Al Ghurair Centre Customer Service. A dedicated vehicle locator was not documented.",
+      "helpPoint": "Customer Service Desk (parking validation; exact location not published)",
+      "phone": "800 24227",
+      "contactLabel": "Al Ghurair Centre customer service / parking issues",
+      "officialUrl": "https://alghuraircentre.com/en/parkin-terms-and-conditions",
+      "mapQuery": "Al Ghurair Centre Dubai",
+      "sources": [
+        {
+          "url": "https://alghuraircentre.com/en/parkin-terms-and-conditions",
+          "title": "Parking FAQs and terms – tariffs, validation, accessibility and help"
+        },
+        {
+          "url": "https://alghuraircentre.com/en/get-in-touch",
+          "title": "Get in Touch – phone and shopping hours"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Overnight parking 02:00–06:00 is prohibited/restricted even on otherwise free days. Parking access hours are not separately published.",
+      "fieldSources": {
+        "phone": "https://alghuraircentre.com/en/parkin-terms-and-conditions",
+        "tariffs": "https://alghuraircentre.com/en/parkin-terms-and-conditions",
+        "venueHours": "https://alghuraircentre.com/en/get-in-touch"
+      },
+      "accessibleParking": "Dedicated People of Determination spaces; valid permit must be displayed or registered."
+    },
+    {
+      "id": "reef-mall",
+      "name": "Reef Mall",
+      "emirate": "Dubai",
+      "area": "Deira / Salah Al Din Street",
+      "type": "Mall",
+      "parkingSummary": "First 3 hours free; AED 20 per additional hour or part. Sundays and public holidays free.",
+      "parkingHours": null,
+      "venueHours": "Shopping: Sunday–Thursday 10:00–22:00; Friday–Saturday 10:00–23:00.",
+      "freeAllowance": "First 3 hours; Sundays and public holidays free.",
+      "tariffs": [
+        {
+          "label": "After 3 free hours: each additional hour or part",
+          "price": "AED 20"
+        }
+      ],
+      "lostCarHelp": "A dedicated Find My Car service was not documented in the retrieved pages. Ask guest services for parking assistance.",
+      "helpPoint": null,
+      "phone": "+971 4 224 2240",
+      "contactLabel": "Mall general enquiries",
+      "officialUrl": "https://www.reefmall.com/amenities",
+      "mapQuery": "Reef Mall Dubai",
+      "sources": [
+        {
+          "url": "https://www.reefmall.com/amenities",
+          "title": "Amenities – current parking terms"
+        },
+        {
+          "url": "https://www.reefmall.com/contact-us",
+          "title": "Contact Us – phone"
+        },
+        {
+          "url": "https://www.reefmall.com/faqs",
+          "title": "FAQs – shopping hours"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Card validation at payment machines; exit within 15 minutes. Free parking on re-entry requires 6 hours since exit. No dedicated car-finding kiosk position documented.",
+      "fieldSources": {
+        "phone": "https://www.reefmall.com/contact-us",
+        "tariffs": "https://www.reefmall.com/amenities",
+        "venueHours": "https://www.reefmall.com/faqs"
+      },
+      "accessibleParking": null
+    },
+    {
+      "id": "festival-plaza",
+      "name": "Festival Plaza Jebel Ali",
+      "emirate": "Dubai",
+      "area": "Jebel Ali",
+      "type": "Mall",
+      "parkingSummary": "Current parking rates and a free allowance were not published in the mall pages retrieved; confirm with Guest Services.",
+      "parkingHours": null,
+      "venueHours": "Shopping: Monday–Thursday 10:00–22:00; Friday–Sunday 10:00–00:00.",
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "The mall publishes Guest Services for questions, directions and assistance. Contact mall information for parking help; a dedicated vehicle locator was not documented.",
+      "helpPoint": null,
+      "phone": "800 332",
+      "contactLabel": "Mall information / customer service",
+      "officialUrl": "https://www.dubaifestivalplaza.com/home/contactus",
+      "mapQuery": "Festival Plaza Jebel Ali Dubai",
+      "sources": [
+        {
+          "url": "https://www.dubaifestivalplaza.com/home/contactus",
+          "title": "Contact Us – phone and general mall hours"
+        },
+        {
+          "url": "https://www.dubaifestivalplaza.com/home/whats-inside/signature-service/Guest%2BServices",
+          "title": "Guest Services – general assistance"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Dedicated car-locator service, help-desk position, general parking rates and access hours were not published in retrieved text.",
+      "fieldSources": {
+        "phone": "https://www.dubaifestivalplaza.com/home/contactus",
+        "venueHours": "https://www.dubaifestivalplaza.com/home/contactus"
+      },
+      "accessibleParking": null
+    },
+    {
+      "id": "city-centre-meaisem",
+      "name": "City Centre Me'aisem",
+      "emirate": "Dubai",
+      "area": "Dubai Production City",
+      "type": "Mall",
+      "parkingSummary": "Parking rates and free allowance were not published in the official pages retrieved; confirm with guest services.",
+      "parkingHours": null,
+      "venueHours": "Shopping: Monday–Thursday 10:00–22:00; Friday–Sunday 10:00–00:00.",
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "Use the official customer-service contact form or on-site customer service for assistance; a dedicated Find My Car service was not documented.",
+      "helpPoint": null,
+      "phone": "800 226255",
+      "contactLabel": "City Centre Customer Service (official WhatsApp contact)",
+      "officialUrl": "https://www.citycentremalls.com/en-ae/city-centre-meaisem/plan-your-visit",
+      "mapQuery": "City Centre Me'aisem Dubai",
+      "sources": [
+        {
+          "url": "https://www.citycentremalls.com/en-ae/city-centre-meaisem/plan-your-visit",
+          "title": "Plan Your Visit – address, shopping and customer-service hours"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "The site's parking tab did not expose a tariff/free allowance or phone in retrieved text. Contact email published: info.cc@maf.ae. Separate parking hours and desk position unverified. Customer-service WhatsApp destination was verified from the official website on 4 December 2026; this is not a direct security hotline.",
+      "fieldSources": {
+        "venueHours": "https://www.citycentremalls.com/en-ae/city-centre-meaisem/plan-your-visit"
+      },
+      "accessibleParking": null,
+      "contactUrl": "https://api.whatsapp.com/send/?phone=971800226255"
+    },
+    {
+      "id": "city-centre-shindagha",
+      "name": "City Centre Al Shindagha",
+      "emirate": "Dubai",
+      "area": "Al Shindagha, Bur Dubai",
+      "type": "Mall",
+      "parkingSummary": "The owner's official page identifies the mall, but current parking rates, free allowance and access hours were not retrievable.",
+      "parkingHours": null,
+      "venueHours": null,
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "A dedicated car locator, kiosk or current mall assistance phone was not verified. Use the owner's official venue page to seek current contact details.",
+      "helpPoint": null,
+      "phone": null,
+      "contactLabel": "Current mall contact not verified",
+      "officialUrl": "https://www.majidalfuttaim.com/en/what-we-do/our-industries/brand/city-centre-al-shindagha",
+      "mapQuery": "City Centre Al Shindagha Dubai",
+      "sources": [
+        {
+          "url": "https://www.majidalfuttaim.com/en/what-we-do/our-industries/brand/city-centre-al-shindagha",
+          "title": "Majid Al Futtaim – official venue profile"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "The venue website linked by the owner redirects to Carrefour's general UAE shopping site. Do not reuse remembered customer-service numbers or assume free parking.",
+      "accessibleParking": null
+    },
+    {
+      "id": "yas-mall",
+      "name": "Yas Mall",
+      "emirate": "Abu Dhabi",
+      "area": "Yas Island",
+      "type": "Mall",
+      "parkingSummary": "Ticketless PARKONIC parking. Regular: first 4 hours per day free, 5th hour AED 20, then AED 10/hour. Special ADGP F1 tariff applies 4–6 December 2026: first 3 hours/day free, 4th hour AED 30, then AED 20/hour. Fees use Salik or the on-site PARKONIC QR payment option.",
+      "parkingHours": null,
+      "venueHours": null,
+      "freeAllowance": "Regular: 4 hours per day. ADGP F1, 4–6 December 2026: 3 hours per day.",
+      "tariffs": [
+        {
+          "label": "Regular: up to 4 hours per day",
+          "price": "Free"
+        },
+        {
+          "label": "Regular: 5th hour",
+          "price": "AED 20"
+        },
+        {
+          "label": "Regular: 6th hour onward",
+          "price": "AED 10/hour"
+        },
+        {
+          "label": "4–6 Dec 2026 ADGP F1: up to 3 hours per day",
+          "price": "Free"
+        },
+        {
+          "label": "4–6 Dec 2026 ADGP F1: 4th hour",
+          "price": "AED 30"
+        },
+        {
+          "label": "4–6 Dec 2026 ADGP F1: 5th hour onward",
+          "price": "AED 20/hour"
+        }
+      ],
+      "lostCarHelp": "Ask Yas Mall Customer Service for assistance locating your vehicle. Parking fee/technical support is separately published as 80072756642 (PARKONIC).",
+      "helpPoint": null,
+      "phone": "8009276255",
+      "contactLabel": "Yas Mall Customer Service",
+      "officialUrl": "https://www.yasmall.ae/en/",
+      "mapQuery": "Yas Mall, Abu Dhabi, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://www.yasmall.ae/en/services/ticketless-parking",
+          "title": "Ticketless Parking - Yas Mall"
+        },
+        {
+          "url": "https://www.yasmall.ae/en/contact",
+          "title": "Contact - Yas Mall"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Date-sensitive F1 exception is active on the check date. Parking access/paid operating hours and Find My Car kiosk location not published in the reviewed source. Do not infer parking hours from the site's Eid trading-hours banner."
+    },
+    {
+      "id": "reem-mall",
+      "name": "Reem Mall",
+      "emirate": "Abu Dhabi",
+      "area": "Al Reem Island",
+      "type": "Mall",
+      "parkingSummary": "Official pages confirm parking and accessible bays near mall entrances; no self-parking tariff or free allowance was published in the reviewed text.",
+      "parkingHours": null,
+      "venueHours": null,
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "Call the published Security Hotline or ask Guest Services for assistance locating your vehicle.",
+      "helpPoint": "Guest Services: ground floor near South Entrance/Zara; Level 2 adjacent to Snow Abu Dhabi.",
+      "phone": "+97128120464",
+      "contactLabel": "Reem Mall Security Hotline",
+      "officialUrl": "https://www.reemmall.ae/",
+      "mapQuery": "Reem Mall, Abu Dhabi, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://www.reemmall.ae/services/",
+          "title": "Customer Services at Reem Mall"
+        },
+        {
+          "url": "https://www.reemmall.ae/contact/",
+          "title": "Contact Reem Mall"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Official Security Hotline 02 812 0464; general mall number 800707070. No exact Find My Car kiosk location confirmed. The header gives today's venue hours only; parking hours remain unconfirmed."
+    },
+    {
+      "id": "abu-dhabi-mall",
+      "name": "Abu Dhabi Mall",
+      "emirate": "Abu Dhabi",
+      "area": "Al Zahiyah",
+      "type": "Mall",
+      "parkingSummary": "Q Mobility confirms SmartPark at Abu Dhabi Mall, using number-plate recognition and Darb-wallet deduction. Mall-specific rates, free time and validation were not published in the official pages reviewed.",
+      "parkingHours": null,
+      "venueHours": "Retail: Sun–Thu 10:00–22:00; Fri–Sat 10:00–23:00. F&B: Sun–Thu 10:00–23:00; Fri–Sat 10:00–00:00. Co-op hypermarket daily 08:00–01:00.",
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "Call the mall's published general enquiries number and ask to be connected with the team handling car-location assistance.",
+      "helpPoint": null,
+      "phone": "+97126454858",
+      "contactLabel": "Abu Dhabi Mall general enquiries",
+      "officialUrl": "https://www.abudhabi-mall.com/",
+      "mapQuery": "Abu Dhabi Mall, Abu Dhabi, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://www.abudhabi-mall.com/contact-us/",
+          "title": "Abu Dhabi Mall Location & Timings"
+        },
+        {
+          "url": "https://www.abudhabi-mall.com/visitor-information-page/",
+          "title": "Abu Dhabi Mall Visitor Information"
+        },
+        {
+          "url": "https://www.qmobility.ae/en/faqs/mawaqif-faqs",
+          "title": "Mawaqif FAQ – Q Mobility"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Q Mobility says private malls may have different grace/complimentary periods; do not apply its public-street or multi-storey rates to this mall. No public car-finder kiosk/direct security number confirmed."
+    },
+    {
+      "id": "marina-mall-abu-dhabi",
+      "name": "Marina Mall Abu Dhabi",
+      "emirate": "Abu Dhabi",
+      "area": "Al Marina / Breakwater",
+      "type": "Mall",
+      "parkingSummary": "The mall publishes parking availability and valet service, but no self-parking tariff, free allowance or validation rules in the reviewed pages.",
+      "parkingHours": null,
+      "venueHours": "Regular mall hours: Sun–Thu 10:00–22:00; Fri–Sat 10:00–00:00. Published National Day hours for 1–5 December: 10:00–00:00.",
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "Ask either Customer Service Desk for directions and assistance, or call Customer Service.",
+      "helpPoint": "Customer Service Desks at the Main Entrance and Luxury District entrance.",
+      "phone": "8006623",
+      "contactLabel": "Marina Mall Customer Service",
+      "officialUrl": "https://marinamall.ae/",
+      "mapQuery": "Marina Mall Abu Dhabi, Abu Dhabi, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://marinamall.ae/services/",
+          "title": "Services - Marina Mall"
+        },
+        {
+          "url": "https://marinamall.ae/plan-your-visit/",
+          "title": "Marina Mall Visit Info"
+        },
+        {
+          "url": "https://marinamall.ae/contact-us/",
+          "title": "Contact Us - Marina Mall"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Services page identifies Main Entrance and Luxury District desks; plan-your-visit uses older wording (ground level near main entrance and exhibition area). No Find My Car kiosk or direct security phone confirmed."
+    },
+    {
+      "id": "al-wahda-mall",
+      "name": "Al Wahda Mall",
+      "emirate": "Abu Dhabi",
+      "area": "Al Wahda / Hazza Bin Zayed Street",
+      "type": "Mall",
+      "parkingSummary": "Parking rates, free allowance and validation have not been confirmed from the official pages reviewed.",
+      "parkingHours": null,
+      "venueHours": "Regular shops/kiosks: Sun–Wed 10:00–22:00; Thu 10:00–23:00; Fri–Sat 10:00–00:00. LuLu hypermarket daily 08:00–00:00.",
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "Call the published mall number or approach the Happiness Service Desk to request assistance locating your car.",
+      "helpPoint": "Happiness Service Desk; exact location not published in the reviewed services page.",
+      "phone": "+97124437000",
+      "contactLabel": "Al Wahda Mall general enquiries",
+      "officialUrl": "https://www.alwahda-mall.com/",
+      "mapQuery": "Al Wahda Mall, Abu Dhabi, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://alwahda-mall.com/contact-us",
+          "title": "Contact us - Al Wahda Mall"
+        },
+        {
+          "url": "https://www.alwahda-mall.com/services/",
+          "title": "Services - Al Wahda Mall"
+        },
+        {
+          "url": "https://www.alwahda-mall.com/mall-timings/",
+          "title": "Mall Hours - Al Wahda Mall"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Media reports of rates/validation were excluded because no current mall/operator tariff page was verified. Parking hours, Find My Car kiosk location and direct security number remain unconfirmed."
+    },
+    {
+      "id": "galleria-al-maryah",
+      "name": "The Galleria Al Maryah Island",
+      "emirate": "Abu Dhabi",
+      "area": "Al Maryah Island",
+      "type": "Mall",
+      "parkingSummary": "Official visitor information describes signed and colour-coded parking areas; no self-parking rates, free allowance or validation rules were published in the reviewed page.",
+      "parkingHours": null,
+      "venueHours": "Sun–Thu 10:00–22:00; Fri–Sat 10:00–00:00.",
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "Use the mall's published digital Find My Car feature: search by vehicle plate number and follow the digital map. Ask Guest Services if you need assistance.",
+      "helpPoint": "Guest Services on Level G at the Central Atrium and Level L2 opposite Chanel.",
+      "phone": "+97124937400",
+      "contactLabel": "The Galleria Guest Services",
+      "officialUrl": "https://www.thegalleria.ae/",
+      "mapQuery": "The Galleria Al Maryah Island, Abu Dhabi, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://www.thegalleria.ae/en/visitors-information",
+          "title": "Visitor Information & Services - The Galleria"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "The official page confirms the digital Find My Car feature but does not locate physical car-finder kiosks. Parking hours and direct security number not published."
+    },
+    {
+      "id": "dalma-mall",
+      "name": "Dalma Mall",
+      "emirate": "Abu Dhabi",
+      "area": "Mussafah",
+      "type": "Mall",
+      "parkingSummary": "Ticketless PARKONIC parking. First 3 hours/day free; AED 10 per hour or part thereafter on Monday–Friday. Weekends and public holidays free. Cinema guests can validate their plate at a digital kiosk for one additional free hour.",
+      "parkingHours": null,
+      "venueHours": null,
+      "freeAllowance": "First 3 hours per day on weekdays; 1 extra hour for cinema visitors after plate validation. Weekends and public holidays free.",
+      "tariffs": [
+        {
+          "label": "Monday–Friday: first 3 hours/day",
+          "price": "Free"
+        },
+        {
+          "label": "Monday–Friday: additional hour or part",
+          "price": "AED 10"
+        },
+        {
+          "label": "Weekends and public holidays",
+          "price": "Free"
+        }
+      ],
+      "lostCarHelp": "Contact Dalma Mall to request help locating your vehicle. PARKONIC handles parking-payment matters.",
+      "helpPoint": null,
+      "phone": "800325626255",
+      "contactLabel": "Dalma Mall published contact number",
+      "officialUrl": "https://www.dalmamall.ae/",
+      "mapQuery": "Dalma Mall, Abu Dhabi, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://www.parkonic.com/terms-dalma-mall",
+          "title": "Dalma Mall - PARKONIC Terms of Use"
+        },
+        {
+          "url": "https://www.dalmamall.ae/contact-us",
+          "title": "Contact Us - Dalma Mall"
+        },
+        {
+          "url": "https://www.dalmamall.ae/service-directory/",
+          "title": "Service Directory - Dalma Mall"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Operator confirms a cinema validation digital kiosk but does not publish its exact location. Payment machines/cash are unavailable per operator. No exact car-finder kiosk or direct security number confirmed; opening-hours page inaccessible."
+    },
+    {
+      "id": "mushrif-mall",
+      "name": "Mushrif Mall",
+      "emirate": "Abu Dhabi",
+      "area": "Al Mushrif",
+      "type": "Mall",
+      "parkingSummary": "Q Mobility lists Mushrif Mall as an active SmartPark location using number-plate recognition and Darb-wallet deduction. Mall-specific rates, free time and validation were not confirmed in official sources.",
+      "parkingHours": null,
+      "venueHours": "Shops: Mon–Thu 10:00–22:00; Fri–Sun 10:00–00:00. LuLu hypermarket daily 08:00–00:00.",
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "Call the published mall contact and request assistance locating your vehicle.",
+      "helpPoint": null,
+      "phone": "+97126904422",
+      "contactLabel": "Mushrif Mall published general contact",
+      "officialUrl": "https://www.mushrifmall.com/",
+      "mapQuery": "Mushrif Mall, Abu Dhabi, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://www.mushrifmall.com/contact-us/",
+          "title": "Contact Us - Mushrif Mall"
+        },
+        {
+          "url": "https://www.mushrifmall.com/service-directory/",
+          "title": "Service Directory - Mushrif Mall"
+        },
+        {
+          "url": "https://www.qmobility.ae/en/faqs/mawaqif-faqs",
+          "title": "Mawaqif FAQ - Q Mobility"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Official contact page verifies 02 6904422 and also lists 02 6904444, with venue hours. Do not substitute Q Mobility public-parking rates or general grace time for mall-specific policy. Exact help desk/car-finder kiosk and direct security phone not confirmed."
+    },
+    {
+      "id": "bawabat-al-sharq-mall",
+      "name": "Bawabat Al Sharq Mall",
+      "emirate": "Abu Dhabi",
+      "area": "Baniyas",
+      "type": "Mall",
+      "parkingSummary": "The official services page says 2,245 parking spaces are available free of charge to mall visitors. Valet parking is separately offered at the main entrance (Abu Dhabi Gate).",
+      "parkingHours": null,
+      "venueHours": null,
+      "freeAllowance": "Self-parking published as free for mall visitors; no time limit specified.",
+      "tariffs": [
+        {
+          "label": "Visitor self-parking",
+          "price": "Free"
+        }
+      ],
+      "lostCarHelp": "Ask the ground-floor Information Desks or call Customer Service to request help locating your car.",
+      "helpPoint": "Information Desks on the ground floor.",
+      "phone": "+97125031400",
+      "contactLabel": "Bawabat Al Sharq Mall Customer Service",
+      "officialUrl": "https://www.bawabatalsharqmall.ae/",
+      "mapQuery": "Bawabat Al Sharq Mall, Abu Dhabi, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://www.bawabatalsharqmall.ae/services/",
+          "title": "Customer Services - Bawabat Al Sharq Mall"
+        },
+        {
+          "url": "https://www.bawabatalsharqmall.ae/contact-us/",
+          "title": "Contact Us - Bawabat Al Sharq Mall"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "No parking-access hours, Find My Car kiosk or direct security number published in reviewed sources. Valet fees not confirmed."
+    },
+    {
+      "id": "khalidiyah-mall",
+      "name": "Khalidiyah Mall",
+      "emirate": "Abu Dhabi",
+      "area": "Al Khalidiyah",
+      "type": "Mall",
+      "parkingSummary": "Parking rates, free allowance and validation have not been confirmed from the official pages reviewed.",
+      "parkingHours": null,
+      "venueHours": null,
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "Contact the mall's published enquiries team and ask for assistance locating your vehicle.",
+      "helpPoint": null,
+      "phone": "+97126354000",
+      "contactLabel": "Khalidiyah Mall general enquiries",
+      "officialUrl": "https://www.khalidiyahmall.com/",
+      "mapQuery": "Khalidiyah Mall, Abu Dhabi, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://www.khalidiyahmall.com/contact-us/",
+          "title": "Contact Us - Khalidiyah Mall"
+        },
+        {
+          "url": "https://www.khalidiyahmall.com/service-directory",
+          "title": "Service Directory - Khalidiyah Mall"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Official contact and service directory verified. Published venue hours omit Friday, so complete venue hours are withheld. No current parking tariff, validation, parking hours, exact help point/car-finder location or direct security number confirmed."
+    },
+    {
+      "id": "deerfields-mall",
+      "name": "Deerfields Mall",
+      "emirate": "Abu Dhabi",
+      "area": "Al Bahia",
+      "type": "Mall",
+      "parkingSummary": "Parking rates, free allowance and validation have not been confirmed from the official pages reviewed.",
+      "parkingHours": null,
+      "venueHours": null,
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "Contact the mall's published enquiries team and ask for assistance locating your vehicle.",
+      "helpPoint": null,
+      "phone": "+97125010826",
+      "contactLabel": "Deerfields Mall Customer Service",
+      "officialUrl": "https://www.deerfieldsmall.com/",
+      "mapQuery": "Deerfields Mall, Abu Dhabi, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://deerfieldsmall.com/contact/",
+          "title": "Contact Us - Deerfields Mall"
+        },
+        {
+          "url": "https://www.deerfieldsmall.com/opening-hours/",
+          "title": "Opening Hours - Deerfields Mall"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Official contact page verifies customer service number. The page prints Friday/Saturday shop closing as '12 pm', an apparent ambiguity, so venue hours are withheld pending clarification. No official parking tariff/free allowance, help-desk location, Find My Car kiosk or direct security number confirmed."
+    },
+    {
+      "id": "al-jimi-mall",
+      "name": "Al Jimi Mall",
+      "emirate": "Abu Dhabi",
+      "area": "Al Jimi, Al Ain",
+      "type": "Mall",
+      "parkingSummary": "Ticketless PARKONIC parking from 10 June 2026: first 4 hours free, 5th hour AED 20, then AED 10 per additional hour. Fees use Salik; visitors without Salik can use the on-site PARKONIC QR payment option.",
+      "parkingHours": null,
+      "venueHours": "Regular shops: Sun–Thu 10:00–22:00; Fri–Sat 10:00–00:00.",
+      "freeAllowance": "First 4 hours.",
+      "tariffs": [
+        {
+          "label": "First 4 hours",
+          "price": "Free"
+        },
+        {
+          "label": "5th hour",
+          "price": "AED 20"
+        },
+        {
+          "label": "6th hour and each additional hour",
+          "price": "AED 10"
+        }
+      ],
+      "lostCarHelp": "Call mall Customer Service for assistance locating your car. The separately published PARKONIC technical support number is 80072756642.",
+      "helpPoint": null,
+      "phone": "800255464",
+      "contactLabel": "Al Jimi Mall Customer Service",
+      "officialUrl": "https://www.aljimimall.com/en/",
+      "mapQuery": "Al Jimi Mall, Abu Dhabi, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://www.aljimimall.com/en/services/ticketless-parking",
+          "title": "Ticketless Parking - Al Jimi Mall"
+        },
+        {
+          "url": "https://www.aljimimall.com/en/contact",
+          "title": "Contact - Al Jimi Mall"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Mall page states first 4 hours but does not state paid operating hours. Repeat-visit allowance wording differs between mall FAQ and operator terms, so no repeat-entry entitlement is asserted. Exact Find My Car kiosk/direct security number not confirmed."
+    },
+    {
+      "id": "bawadi-mall-al-ain",
+      "name": "Bawadi Mall Al Ain",
+      "emirate": "Abu Dhabi",
+      "area": "Meyzad Road, Al Ain",
+      "type": "Mall",
+      "parkingSummary": "Parking rates, free allowance and validation have not been confirmed from the official pages reviewed.",
+      "parkingHours": null,
+      "venueHours": null,
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "Contact the mall's published enquiries team and ask for assistance locating your vehicle.",
+      "helpPoint": null,
+      "phone": "+97137840000",
+      "contactLabel": "Bawadi Mall general enquiries",
+      "officialUrl": "https://www.bawadimall.com/",
+      "mapQuery": "Bawadi Mall Al Ain, Abu Dhabi, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://www.bawadimall.com/contact/",
+          "title": "Contact - Bawadi Mall"
+        },
+        {
+          "url": "https://www.bawadimall.com/",
+          "title": "Bawadi Mall official homepage"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Official contact page verified. No official current tariff/free allowance/validation, parking hours, help point, Find My Car kiosk or direct security number confirmed."
+    },
+    {
+      "id": "al-ain-mall",
+      "name": "Al Ain Mall",
+      "emirate": "Abu Dhabi",
+      "area": "Kuwaitat, Al Ain",
+      "type": "Mall",
+      "parkingSummary": "Official services page confirms outdoor parking and 3,000 basement spaces across three levels, including accessible bays; no tariff/free allowance or validation policy is published there.",
+      "parkingHours": null,
+      "venueHours": null,
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "Ask either Customer Service Desk or a Security Officer for assistance; the mall publishes +97137660333 for customer/lost-and-found help.",
+      "helpPoint": "Customer Service Desks: ground floor near Rivoli; first floor near Women Secret.",
+      "phone": "+97137660333",
+      "contactLabel": "Al Ain Mall customer assistance / lost and found",
+      "officialUrl": "https://alainmall.net/",
+      "mapQuery": "Al Ain Mall, Abu Dhabi, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://alainmall.net/services/",
+          "title": "Services - Al Ain Mall"
+        },
+        {
+          "url": "https://alainmall.net/contact-us/",
+          "title": "Contact Us - Al Ain Mall"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Published customer assistance phone is not labelled as a direct security line. No official Find My Car kiosk or parking-access hours confirmed."
+    },
+    {
+      "id": "city-centre-al-zahia",
+      "name": "City Centre Al Zahia",
+      "emirate": "Sharjah",
+      "area": "Al Zahia / Muwaileh Commercial",
+      "type": "Mall",
+      "parkingSummary": "Parking rates, free allowance and validation have not been confirmed from the official pages reviewed.",
+      "parkingHours": null,
+      "venueHours": "Mon–Wed 10:00–22:00; Thu–Sun 10:00–00:00.",
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "Contact the mall's published enquiries team and ask for assistance locating your vehicle.",
+      "helpPoint": null,
+      "phone": "800226255",
+      "contactLabel": "City Centre Al Zahia Customer Service",
+      "officialUrl": "https://www.citycentremalls.com/en-ae/city-centre-zahia",
+      "mapQuery": "City Centre Al Zahia, Sharjah, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://www.citycentremalls.com/en-ae/city-centre-zahia/plan-your-visit",
+          "title": "Plan Your Visit - City Centre Al Zahia"
+        },
+        {
+          "url": "https://www.citycentremalls.com/en-ae/city-centre-zahia/contact-us",
+          "title": "Contact Us - City Centre Al Zahia"
+        },
+        {
+          "url": "https://www.citycentremalls.com/en-ae/city-centre-zahia/services",
+          "title": "Mall Services - City Centre Al Zahia"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Official plan page includes a parking tab but no tariff text was retrieved. Do not infer free parking. No exact Find My Car kiosk/customer desk location or direct security number verified."
+    },
+    {
+      "id": "sahara-centre",
+      "name": "Sahara Centre",
+      "emirate": "Sharjah",
+      "area": "Al Nahda",
+      "type": "Mall",
+      "parkingSummary": "Standard parking: first 4 hours free, then AED 10 per additional hour daily. Premium parking: AED 10/hour from entry, no free time. Rates include VAT. Overnight parking is prohibited; published fine AED 250.",
+      "parkingHours": "08:00–00:00, seven days a week; overnight parking prohibited.",
+      "venueHours": null,
+      "freeAllowance": "Standard: first 4 hours daily. Premium: no free hours.",
+      "tariffs": [
+        {
+          "label": "Standard: first 4 hours, all days",
+          "price": "Free"
+        },
+        {
+          "label": "Standard: each additional hour",
+          "price": "AED 10"
+        },
+        {
+          "label": "Premium: from entry",
+          "price": "AED 10/hour"
+        },
+        {
+          "label": "Prohibited overnight parking fine",
+          "price": "AED 250"
+        }
+      ],
+      "lostCarHelp": "Ask Customer Service to help locate your vehicle. The mall separately publishes parking operator OMNY PARK assistance at +971564163015.",
+      "helpPoint": "Customer Service Counters; exact counter locations not published in the reviewed text.",
+      "phone": "+97165316611",
+      "contactLabel": "Sahara Centre Customer Service / Lost & Found",
+      "officialUrl": "https://www.saharacentre.com/",
+      "mapQuery": "Sahara Centre, Sharjah, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://www.saharacentre.com/about-us",
+          "title": "Sahara Centre - Car Park Facilities and Lost & Found"
+        },
+        {
+          "url": "https://www.saharacentre.com/contact-us",
+          "title": "Contact Us - Sahara Centre"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "No specific car-finder kiosk location or direct security number published. Parking operator number is assistance, not security. Validation not confirmed."
+    },
+    {
+      "id": "city-centre-sharjah",
+      "name": "City Centre Sharjah",
+      "emirate": "Sharjah",
+      "area": "Al Wahda Street",
+      "type": "Mall",
+      "parkingSummary": "Parking rates, free allowance and validation have not been confirmed from the official pages reviewed.",
+      "parkingHours": null,
+      "venueHours": "Sun–Wed 10:00–22:00; Thu–Sat 10:00–00:00.",
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "Contact the mall's published enquiries team and ask for assistance locating your vehicle.",
+      "helpPoint": null,
+      "phone": "800226255",
+      "contactLabel": "City Centre Sharjah Customer Service",
+      "officialUrl": "https://www.citycentremalls.com/en-ae/city-centre-sharjah",
+      "mapQuery": "City Centre Sharjah, Sharjah, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://www.citycentremalls.com/en-ae/city-centre-sharjah/plan-your-visit",
+          "title": "Plan Your Visit - City Centre Sharjah"
+        },
+        {
+          "url": "https://www.citycentremalls.com/en-ae/city-centre-sharjah/contact-us",
+          "title": "Contact Us - City Centre Sharjah"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Official site footer has a Find my Car link that resolves to the home page; functionality and physical kiosks were not verified. Parking tab provides no retrieved tariff text. No direct security phone confirmed."
+    },
+    {
+      "id": "mega-mall-sharjah",
+      "name": "Mega Mall Sharjah",
+      "emirate": "Sharjah",
+      "area": "Al Bu Daniq / Al Istiqlal Street",
+      "type": "Mall",
+      "parkingSummary": "Official customer services page lists free parking and parking for People of Determination; no time limit or validation condition is stated.",
+      "parkingHours": null,
+      "venueHours": "Mon–Thu 10:00–22:00; Fri–Sun 10:00–00:00.",
+      "freeAllowance": "Visitor parking is listed as free; no time limit stated.",
+      "tariffs": [
+        {
+          "label": "Visitor parking",
+          "price": "Free"
+        }
+      ],
+      "lostCarHelp": "Ask the Customer Service Desk or call the mall's published contact number to request car-location assistance.",
+      "helpPoint": "Customer Service Desk; exact location not published on the reviewed page.",
+      "phone": "+97165742574",
+      "contactLabel": "Mega Mall general contact",
+      "officialUrl": "https://megamall.ae/",
+      "mapQuery": "Mega Mall Sharjah, Sharjah, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://megamall.ae/customer-services/",
+          "title": "Customer Services - Mega Mall Sharjah"
+        },
+        {
+          "url": "https://megamall.ae/",
+          "title": "Mega Mall official homepage"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "No parking-access hours, Find My Car kiosk or direct security number confirmed."
+    },
+    {
+      "id": "06-mall",
+      "name": "06 Mall",
+      "emirate": "Sharjah",
+      "area": "Al Juraina / University City Road",
+      "type": "Mall",
+      "parkingSummary": "Official plan-your-visit page explicitly lists free parking.",
+      "parkingHours": null,
+      "venueHours": "Retail shops/kiosks: Sun–Wed 10:00–22:00; Thu–Sat 10:00–23:00. Restaurants/cafes: Sun–Wed 10:00–23:00; Thu–Sat 10:00–00:00. Spinneys daily 08:00–00:00; cinema daily 11:00–02:00.",
+      "freeAllowance": "Parking published as free; no time limit specified.",
+      "tariffs": [
+        {
+          "label": "Visitor parking",
+          "price": "Free"
+        }
+      ],
+      "lostCarHelp": "Contact the mall's published enquiries team and ask for assistance locating your vehicle.",
+      "helpPoint": null,
+      "phone": "+97165424106",
+      "contactLabel": "06 Mall general enquiries",
+      "officialUrl": "https://zero-6.ae/",
+      "mapQuery": "06 Mall, Sharjah, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://zero-6.ae/plan-your-visit/",
+          "title": "Plan Your Visit - 06 Mall"
+        },
+        {
+          "url": "https://zero-6.ae/contact-us/",
+          "title": "Contact us - 06 Mall"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "No parking-access hours, car-finder kiosk, exact help desk or direct security number confirmed."
+    },
+    {
+      "id": "city-centre-ajman",
+      "name": "City Centre Ajman",
+      "emirate": "Ajman",
+      "area": "Al Jurf / Al Ittihad Street",
+      "type": "Mall",
+      "parkingSummary": "Parking rates, free allowance and validation have not been confirmed from the official pages reviewed.",
+      "parkingHours": null,
+      "venueHours": "Mon–Thu 10:00–22:00; Fri–Sun 10:00–00:00.",
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "Contact the mall's published enquiries team and ask for assistance locating your vehicle.",
+      "helpPoint": null,
+      "phone": "800226255",
+      "contactLabel": "City Centre Ajman Customer Service",
+      "officialUrl": "https://www.citycentremalls.com/en-ae/city-centre-ajman",
+      "mapQuery": "City Centre Ajman, Ajman, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://www.citycentremalls.com/en-ae/city-centre-ajman/plan-your-visit",
+          "title": "Plan Your Visit - City Centre Ajman"
+        },
+        {
+          "url": "https://www.citycentremalls.com/en-ae/city-centre-ajman/contact-us",
+          "title": "Contact Us - City Centre Ajman"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Official plan page has a parking tab but no tariff text was retrieved. Do not infer free parking. No public Find My Car kiosk, exact customer desk location or direct security number confirmed."
+    },
+    {
+      "id": "ajman-china-mall",
+      "name": "Ajman China Mall",
+      "emirate": "Ajman",
+      "area": "Al Jurf",
+      "type": "Mall",
+      "parkingSummary": "No official parking tariff, free allowance, validation policy or parking operating hours was confirmed in the official pages reviewed.",
+      "parkingHours": null,
+      "venueHours": null,
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "Contact the published Customer Service number and ask for assistance locating your vehicle. The site separately publishes its general hotline as +97167488980.",
+      "helpPoint": null,
+      "phone": "+97164401914",
+      "contactLabel": "Ajman China Mall Customer Service",
+      "officialUrl": "https://www.ajmanchinamall.com/En/",
+      "mapQuery": "Ajman China Mall, Ajman, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://www.ajmanchinamall.com/En/merchants.php?id=20",
+          "title": "Customer Service - Ajman China Mall"
+        },
+        {
+          "url": "https://www.ajmanchinamall.com/En/",
+          "title": "Ajman China Mall official website"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "The official customer service page prints 971-64401914; the footer separately prints hotline 00971-6-7488980. These are customer/general contacts, not direct security. No kiosk/help-desk location or official venue hours confirmed."
+    },
+    {
+      "id": "manar-mall",
+      "name": "Manar Mall",
+      "emirate": "Ras Al Khaimah",
+      "area": "Dafan Al Nakheel",
+      "type": "Mall",
+      "parkingSummary": "The official FAQ confirms free indoor and outdoor visitor parking with access from four mall entrances; no time limit or validation condition is stated.",
+      "parkingHours": null,
+      "venueHours": "Retail: weekdays 10:00–22:00; weekends 10:00–00:00 (days not defined in FAQ). Carrefour daily 09:00–00:00; cinema daily 11:00–01:00.",
+      "freeAllowance": "Indoor and outdoor visitor parking published as free; no time limit stated.",
+      "tariffs": [
+        {
+          "label": "Indoor and outdoor visitor parking",
+          "price": "Free"
+        }
+      ],
+      "lostCarHelp": "Visit the Central Atrium Customer Service Desk or call the published Customer Service number to request help locating your vehicle.",
+      "helpPoint": "Customer Service Desk in the Central Atrium.",
+      "phone": "+97172270000",
+      "contactLabel": "Manar Mall Customer Service",
+      "officialUrl": "https://manarmall.com/",
+      "mapQuery": "Manar Mall, Ras Al Khaimah, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://manarmall.com/about-us/faqs/",
+          "title": "FAQs - Manar Mall"
+        },
+        {
+          "url": "https://manarmall.com/contact/",
+          "title": "Contact - Manar Mall"
+        },
+        {
+          "url": "https://manarmall.com/whats-on/mall-services/",
+          "title": "Mall Services - Manar Mall"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "No parking-access hours, Find My Car kiosk or direct security phone published in reviewed sources. FAQ uses weekdays/weekends without defining the days, so day mapping is not inferred."
+    },
+    {
+      "id": "al-hamra-mall",
+      "name": "Al Hamra Mall",
+      "emirate": "Ras Al Khaimah",
+      "area": "Al Hamra Village",
+      "type": "Mall",
+      "parkingSummary": "Parking rates, free allowance and validation have not been confirmed from the official pages reviewed.",
+      "parkingHours": null,
+      "venueHours": "Sun–Thu 10:00–22:00; Fri–Sat 10:00–00:00.",
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "Ask a Customer Service desk or call the published mall number to request help locating your vehicle.",
+      "helpPoint": "Customer Service desks around the mall; exact locations not published in the reviewed page.",
+      "phone": "+97172434444",
+      "contactLabel": "Al Hamra Mall Customer Service",
+      "officialUrl": "https://www.alhamramall.com/en/home",
+      "mapQuery": "Al Hamra Mall, Ras Al Khaimah, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://www.alhamramall.com/en/contact-us",
+          "title": "Contact Us - Al Hamra Mall"
+        },
+        {
+          "url": "https://www.alhamramall.com/en/services",
+          "title": "Services - Al Hamra Mall"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Official phone and regular venue hours verified. The official contact page contains a stray Manar Mall email; the Al Hamra email is csalhamra@aldar.com. No self-parking tariff/free allowance/validation, parking-access hours, exact Find My Car kiosk or direct security number confirmed. Other countries' Al Hamra malls excluded."
+    },
+    {
+      "id": "city-centre-fujairah",
+      "name": "City Centre Fujairah",
+      "emirate": "Fujairah",
+      "area": "Al Hlaifat / Masafi Road",
+      "type": "Mall",
+      "parkingSummary": "Parking rates, free allowance and validation have not been confirmed from the official pages reviewed.",
+      "parkingHours": null,
+      "venueHours": "Weekdays 10:00–22:00; weekends 10:00–00:00 (days not defined on homepage).",
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "Use the Customer Service contact linked from the mall's official homepage and request assistance locating your vehicle.",
+      "helpPoint": null,
+      "phone": "800226255",
+      "contactLabel": "City Centre Customer Service (official WhatsApp contact)",
+      "officialUrl": "https://www.citycentrefujairah.com/",
+      "mapQuery": "City Centre Fujairah, Fujairah, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://www.citycentrefujairah.com/",
+          "title": "City Centre Fujairah official website"
+        },
+        {
+          "url": "https://www.majidalfuttaim.com/en/what-we-do/our-industries/brand/city-centre-fujairah",
+          "title": "City Centre Fujairah - Majid Al Futtaim"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "The mall homepage links Customer Service to WhatsApp number 971800226255. Voice calling availability is not asserted. No official tariff/free allowance/validation, parking hours, Find My Car kiosk or direct security number confirmed. Current owner page links citycentrefujairah.com; citycentremalls Fujairah subpaths were inaccessible."
+    },
+    {
+      "id": "mall-of-uaq",
+      "name": "Mall of UAQ",
+      "emirate": "Umm Al Quwain",
+      "area": "Al Shuwaib Road / E55",
+      "type": "Mall",
+      "parkingSummary": "The official location page confirms parking availability and the services page lists valet parking. No self-parking tariff, free allowance or validation rules were published in the reviewed pages.",
+      "parkingHours": null,
+      "venueHours": "Stores: Mon–Thu 10:00–22:00; Fri–Sun 10:00–23:00. Restaurants/food court: Sun–Wed 10:00–23:00; Thu–Sat 10:00–00:00.",
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "Call the explicitly labelled Customer Service number or ask a Customer Service Officer to request assistance locating your vehicle.",
+      "helpPoint": null,
+      "phone": "+97167660899",
+      "contactLabel": "Mall of UAQ Customer Service",
+      "officialUrl": "https://www.uaqmall.com/",
+      "mapQuery": "Mall of UAQ, Umm Al Quwain, United Arab Emirates",
+      "sources": [
+        {
+          "url": "https://www.uaqmall.com/contact-us/",
+          "title": "Contact us - Mall of UAQ"
+        },
+        {
+          "url": "https://uaqmall.com/getting-there/",
+          "title": "Location - Mall of UAQ"
+        },
+        {
+          "url": "https://www.uaqmall.com/services/",
+          "title": "Services - Mall of UAQ"
+        },
+        {
+          "url": "https://www.uaqmall.com/mall-timings/",
+          "title": "Mall Hours - Mall of UAQ"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Use explicitly labelled Customer Service +971 6 7660899; a separate generic Tel line on the page has an extra digit. Parking-access hours, exact help-desk/Find My Car kiosk location and direct security number not confirmed."
+    },
+    {
+      "id": "dxb",
+      "name": "Dubai International Airport (DXB)",
+      "emirate": "Dubai",
+      "area": "Terminals 1, 2 and 3",
+      "type": "Airport",
+      "parkingSummary": "Terminal-specific paid parking: T1 and T2 each have Premium A and Economy B; T3 uses an all-levels tariff. Select the correct terminal and car park.",
+      "parkingHours": null,
+      "venueHours": null,
+      "freeAllowance": "Guests with physical impairments: two complimentary hours at all DXB terminals. No general free-parking allowance is stated on the tariff page.",
+      "tariffs": [
+        {
+          "label": "T1 Premium A",
+          "price": "AED: 5 min 5; 15 min 15; 30 min 30; up to 2h 40; 3h 55; 4h 65; 1 day 125; additional day 100."
+        },
+        {
+          "label": "T1 Economy B",
+          "price": "AED: 1h 25; 2h 30; 3h 35; 4h 45; 1 day 85; additional day 75."
+        },
+        {
+          "label": "T2 Premium A",
+          "price": "AED: 1h 30; 2h 40; 3h 55; 4h 65; 1 day 125; additional day 100."
+        },
+        {
+          "label": "T2 Economy B",
+          "price": "AED: 1h 15; 2h 20; 3h 25; 4h 30; 1 day 70; additional day 50."
+        },
+        {
+          "label": "T3 All Levels",
+          "price": "AED: 5 min 5; 15 min 15; 30 min 30; up to 2h 40; 3h 55; 4h 65; 1 day 125; additional day 100."
+        }
+      ],
+      "lostCarHelp": "Call the Dubai Airports Contact Centre and ask to be connected to parking assistance/security. Provide the terminal, car park and vehicle plate. A dedicated find-my-car system was not identified in the checked official pages.",
+      "helpPoint": null,
+      "phone": "+971 4 224 5555",
+      "contactLabel": "Dubai Airports Contact Centre, available 24/7; general assistance",
+      "officialUrl": "https://dubaiairports.ae/transport/car-parking",
+      "mapQuery": "Dubai International Airport DXB terminal parking",
+      "sources": [
+        {
+          "url": "https://dubaiairports.ae/transport/car-parking",
+          "title": "Car Parking at DXB | Fees & Terminal Options"
+        },
+        {
+          "url": "https://dubaiairports.ae/transport-options",
+          "title": "Accessible Transport at DXB | Parking & Taxis"
+        },
+        {
+          "url": "https://dubaiairports.ae/contact-information",
+          "title": "Contact information - DXB"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Parking operating hours are not separately published in the checked pages. Payment: ticket QR code, pay station or eligible Salik deduction. Walks: T1 A 2–3/B 7–9 min; T2 A 3–5/B 10–12 min; T3 2–3 min."
+    },
+    {
+      "id": "dwc",
+      "name": "Al Maktoum International Airport (DWC)",
+      "emirate": "Dubai",
+      "area": "Dubai World Central",
+      "type": "Airport",
+      "parkingSummary": "Airport parking is free for all guests, including People of Determination. For pick-ups, use the car park; the Departures drop-off has a stopping time limit.",
+      "parkingHours": null,
+      "venueHours": null,
+      "freeAllowance": "Free parking for all guests; a maximum free-stay duration is not published in the checked FAQ.",
+      "tariffs": [
+        {
+          "label": "Guest car park",
+          "price": "Free"
+        }
+      ],
+      "lostCarHelp": "Contact Dubai Airports guest assistance and ask them to contact parking/security to help locate the vehicle. Provide its plate and last known parking area. A dedicated find-my-car system was not identified in the checked official pages.",
+      "helpPoint": null,
+      "phone": "+971 4 224 5555",
+      "contactLabel": "Dubai Airports Contact Centre; general assistance",
+      "officialUrl": "https://dwc.dubaiairports.ae/faqs",
+      "mapQuery": "Al Maktoum International Airport DWC car park",
+      "sources": [
+        {
+          "url": "https://dwc.dubaiairports.ae/faqs",
+          "title": "FAQs - DWC"
+        },
+        {
+          "url": "https://dwc.dubaiairports.ae/contact-information",
+          "title": "Contact information - DWC"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Separate parking operating hours and a maximum permitted stay were not published in the checked pages; confirm long stays."
+    },
+    {
+      "id": "auh",
+      "name": "Zayed International Airport (AUH)",
+      "emirate": "Abu Dhabi",
+      "area": "Airport terminal / Short Stay and Long Stay parking",
+      "type": "Airport",
+      "parkingSummary": "Short Stay is beside the terminal; Long Stay requires advance booking. Official drive-up content exposes only the first 30 minutes, so longer drive-up rates need confirmation. Prestige Valet is separately priced.",
+      "parkingHours": "Short Stay parking open 24 hours; Prestige Valet operates 24/7.",
+      "venueHours": null,
+      "freeAllowance": "Drive-up: first 10 minutes free. Accessible-parking section states the first 3 hours complimentary, then normal rates; confirm eligibility/validation with airport staff.",
+      "tariffs": [
+        {
+          "label": "Short Stay drive-up",
+          "price": "0–10 min free; 11–15 min AED10; 16–30 min AED25. Longer-stay drive-up schedule: not retrievable; confirm."
+        },
+        {
+          "label": "Long Stay, pre-booked",
+          "price": "2–3 days AED225; 4–7 days AED325; 8–14 days AED400; each additional day 15–30 AED50/day."
+        },
+        {
+          "label": "Prestige Valet",
+          "price": "Up to 30 min AED40; 1h or 2h AED50; 3h AED70; up to 4h AED85; over 4h–24h AED145; additional day AED120, maximum 30 days."
+        }
+      ],
+      "lostCarHelp": "Ask official airport guest services to contact the parking team/security. The phone below is the airport operator's general contact, not a dedicated lost-car line. For valet-held vehicles use the Prestige Valet team at Departures Gate 2 (+971 50 374 7664 or +971 2 812 1318). A find-my-car kiosk was not identified in the checked official pages.",
+      "helpPoint": "Prestige Valet handover/collection area: Departures curbside, Gate 2 (valet customers).",
+      "phone": "+971 2 505 5000",
+      "contactLabel": "Abu Dhabi Airports general contact; ask for AUH parking assistance",
+      "officialUrl": "https://www.zayedinternationalairport.ae/parking-and-transport/parking/pre-book-parking",
+      "mapQuery": "Zayed International Airport AUH Short Stay parking",
+      "sources": [
+        {
+          "url": "https://www.zayedinternationalairport.ae/parking-and-transport/parking/pre-book-parking",
+          "title": "Parking"
+        },
+        {
+          "url": "https://www.zayedinternationalairport.ae/en/parking-and-transport/parking/valet-parking",
+          "title": "Prestige Valet Parking"
+        },
+        {
+          "url": "https://www.adairports.ae/en/our-expertise/zayed-international",
+          "title": "Zayed International Airport"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "The official View full schedule link returned the same partially loaded page; no unsupported 1h/24h self-parking figures have been added. Valet fees include 5% VAT and applicable bank charges. Contact is general operator assistance."
+    },
+    {
+      "id": "shj",
+      "name": "Sharjah Airport (SHJ)",
+      "emirate": "Sharjah",
+      "area": "Arrival and Departure car parks",
+      "type": "Airport",
+      "parkingSummary": "Choose Short Term or Long Term Arrival/Departure parking. Long Term has a different daily tariff and is intended for stays up to 30 days.",
+      "parkingHours": null,
+      "venueHours": null,
+      "freeAllowance": "People of Determination receive 2 complimentary hours in all car parks; validate via parking customer service. After payment there is a 10-minute exit grace period (not an arrival free allowance).",
+      "tariffs": [
+        {
+          "label": "Short Term Arrival / Departure",
+          "price": "1h AED16; 2h AED27; 3h AED38; 4h AED49; each additional hour/part AED11; from day 2 AED200/day or part."
+        },
+        {
+          "label": "Long Term Arrival / Departure",
+          "price": "1h AED16; 2h AED27; 3h AED38; 4h AED49; 4h01m–24h/part AED95; each subsequent day/part AED95."
+        },
+        {
+          "label": "Lost ticket / overstay penalties",
+          "price": "Lost ticket AED200 plus parking; exceeding 30 days AED2,000 plus parking."
+        }
+      ],
+      "lostCarHelp": "Call the officially listed parking customer service (Mawgif) and ask for assistance locating the vehicle or coordination with parking/security. Provide the plate, arrival/departure side and approximate arrival time. A dedicated find-my-car system was not identified in the checked official page.",
+      "helpPoint": "Payment booths are in all car parks; their published purpose is payment, not a dedicated vehicle-location service.",
+      "phone": "+971 55 110 9182",
+      "contactLabel": "Mawgif parking customer service, published by Sharjah Airport",
+      "officialUrl": "https://www.sharjahairport.ae/en/traveller/to-and-from-the-airport/car-parking/",
+      "mapQuery": "Sharjah Airport SHJ Arrival Departure parking",
+      "sources": [
+        {
+          "url": "https://www.sharjahairport.ae/en/traveller/to-and-from-the-airport/car-parking/",
+          "title": "Car Parking – Sharjah Airport"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Tariffs include VAT. Parking opening hours are not separately published in the checked page. Online booking and ticket QR Scan to Pay are available."
+    },
+    {
+      "id": "rkt",
+      "name": "Ras Al Khaimah International Airport (RKT)",
+      "emirate": "Ras Al Khaimah",
+      "area": "Airport Short-Term and Long-Term parking",
+      "type": "Airport",
+      "parkingSummary": "The current airport page publishes paid short-term parking and PARKONIC long-term smart parking. Official airport and operator pages disagree on the up-to-one-hour charge; confirm the applicable lot/signage.",
+      "parkingHours": "Charges apply 24 hours daily, seven days a week, including public holidays.",
+      "venueHours": null,
+      "freeAllowance": "Short-term: first 10 minutes free.",
+      "tariffs": [
+        {
+          "label": "Short-Term, airport-published",
+          "price": "Up to 30 min AED20; up to 1h AED50; 1h–5h AED25/hour or part; beyond 5h AED10/hour or part."
+        },
+        {
+          "label": "Conflicting operator up-to-1h rate",
+          "price": "PARKONIC publishes AED30 up to 1h and AED200 over 24h; airport publishes AED50 up to 1h. Confirm before parking."
+        },
+        {
+          "label": "Long-Term, airport-published",
+          "price": "1–5 days AED100; over 5–9 days AED200; from day 10 AED200 plus AED30 per extra day, VAT inclusive."
+        }
+      ],
+      "lostCarHelp": "Contact PARKONIC support and ask for parking assistance or coordination with airport staff/security to locate the vehicle. Have the vehicle plate and parking dates ready. Ticketless payment is not evidence of a guest find-my-car service; no such kiosk was identified in the checked official pages.",
+      "helpPoint": null,
+      "phone": "800 72756642",
+      "contactLabel": "PARKONIC parking support (800-PARKONIC)",
+      "officialUrl": "https://www.rakairport.com/parking/",
+      "mapQuery": "Ras Al Khaimah International Airport RKT parking",
+      "sources": [
+        {
+          "url": "https://www.rakairport.com/parking/",
+          "title": "Parking | Ras Al Khaimah International Airport"
+        },
+        {
+          "url": "https://www.parkonic.com/index.php/terms-ras-al-kaimah-airport",
+          "title": "Ras Al Khaimah International Airport | PARKONIC Terms of Use"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Material tariff conflict: airport AED50 versus operator AED30 for up to 1h. Older official airport pages still indexed as free parking conflict with the current detailed page. Long-term uses licence-plate recognition with Salik/QR/PARKONIC payment. Confirm current rate at entry."
+    },
+    {
+      "id": "dwtc",
+      "name": "Dubai World Trade Centre",
+      "emirate": "Dubai",
+      "area": "Trade Centre / Sheikh Zayed Road",
+      "type": "Landmark",
+      "parkingSummary": "DWTC offers several parking categories. The current linked September 2026 map lists paid rates by car park; the getting-here page also mentions free options without identifying them.",
+      "parkingHours": null,
+      "venueHours": "Varies by event; consult the official event listing.",
+      "freeAllowance": "Getting-here page states two free car parks but does not name them; confirm availability for the event. Do not assume a paid lot is free.",
+      "tariffs": [
+        {
+          "label": "Al Mustaqbal Street / Za'abeel Plaza",
+          "price": "AED5 for first 2h; AED5 each additional hour."
+        },
+        {
+          "label": "Happiness Street / Multi-Storey",
+          "price": "AED10/hour."
+        },
+        {
+          "label": "Exhibition Street / One Central Premium",
+          "price": "AED15 for first hour (Exhibition Street) or first 2h (One Central Premium); AED10 each additional hour."
+        },
+        {
+          "label": "One Central Regular",
+          "price": "AED10/hour."
+        },
+        {
+          "label": "Exhibition Plaza / Convention Gate",
+          "price": "AED25/hour."
+        },
+        {
+          "label": "Arena Plaza Valet",
+          "price": "AED150 first hour; AED50 each additional hour."
+        }
+      ],
+      "lostCarHelp": "Call DWTC Parking assistance and ask for help locating the vehicle or coordination with parking/security. The official app shows availability, routes to car parks and payment; a vehicle-locator kiosk was not identified in the checked official sources.",
+      "helpPoint": null,
+      "phone": "+971 4 306 4444",
+      "contactLabel": "DWTC Parking assistance, published on the official parking payment page",
+      "officialUrl": "https://dwtc.com/en/getting-here/",
+      "mapQuery": "Dubai World Trade Centre parking",
+      "sources": [
+        {
+          "url": "https://dwtc.com/en/getting-here/",
+          "title": "Dubai World Trade Centre - Getting Here"
+        },
+        {
+          "url": "https://media.dwtc.com/DWTC-Parking-Map-2026-Downloaded-Map-v2.pdf",
+          "title": "DWTC Parking Map 2026, Version 02 September 2026"
+        },
+        {
+          "url": "https://parking.dwtc.com/",
+          "title": "Future Car Park Pay - Visitor Parking"
+        },
+        {
+          "url": "https://www.dwtc.com/en/events/",
+          "title": "Dubai World Trade Centre - What's On"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Map tariffs were visually checked on the PDF. Separate parking operating hours were not found. Event instructions and entrance tariff boards should be checked; free-lot names are not published on the getting-here page."
+    },
+    {
+      "id": "difc-gate-district",
+      "name": "DIFC Gate District — PARKONIC visitor parking",
+      "emirate": "Dubai",
+      "area": "DIFC Gate District",
+      "type": "Landmark",
+      "parkingSummary": "Gate District visitor parking is managed by PARKONIC using a ticketless, barrier-free system integrated with Salik. Official DIFC pages and PARKONIC publish conflicting weekday-evening rules; confirm the posted tariff.",
+      "parkingHours": "Visitor parking open 24/7.",
+      "venueHours": "Gate District is open 24/7; individual businesses have their own hours.",
+      "freeAllowance": "First hour free, single trip per day according to PARKONIC; re-entry does not receive another free hour.",
+      "tariffs": [
+        {
+          "label": "Gate District visitor parking — DIFC page",
+          "price": "Monday–Friday: AED25/additional hour; Saturday–Sunday: AED20/additional hour, after first free hour. Part-hours count as full hours; VAT included."
+        },
+        {
+          "label": "Conflicting PARKONIC evening rate",
+          "price": "Operator lists AED25/hour Monday–Friday 06:00–18:00 and AED20/hour 18:00–06:00; weekend wording is ambiguous. Confirm at entry."
+        },
+        {
+          "label": "Conflicting Gate District location FAQ",
+          "price": "DIFC location FAQ says weekday parking is free 18:00–06:00, unlike the general DIFC parking page and operator terms. Confirm at entry."
+        },
+        {
+          "label": "Standard visitor valet",
+          "price": "AED30 first hour and each additional hour; first 3h complimentary with validation from participating retailers/restaurants."
+        }
+      ],
+      "lostCarHelp": "Contact PARKONIC support and ask for assistance locating the car or coordination with onsite parking/security. No guest vehicle-locator kiosk was identified in the checked official pages.",
+      "helpPoint": null,
+      "phone": "800 72756642",
+      "contactLabel": "PARKONIC operator support (800-PARKONIC); DIFC-specific email parking.difc@parkonic.ae",
+      "officialUrl": "https://www.difc.com/experience/get-to-difc",
+      "mapQuery": "DIFC Gate District visitor parking",
+      "sources": [
+        {
+          "url": "https://www.difc.com/experience/get-to-difc",
+          "title": "Get to DIFC – Location, Parking & Transport Guide | DIFC"
+        },
+        {
+          "url": "https://www.parkonic.com/terms-difc-gate-district",
+          "title": "DIFC - Gate District | PARKONIC Terms of Use"
+        },
+        {
+          "url": "https://www.difc.com/experience/our-locations/gate-district",
+          "title": "Dining, Shopping & More at The Gate District Dubai | DIFC"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Scope is Gate District only; other DIFC locations have separate rules. Three conflicting evening rules: DIFC general parking page states weekday AED25/hour; Gate District location FAQ says weekdays 18:00–06:00 free; PARKONIC says AED20/hour evenings. Operator weekend wording is also ambiguous. Confirm signage/operator; no evening rule is presented as settled. Valet has separate hours and VIP tariffs."
+    },
+    {
+      "id": "museum-of-the-future",
+      "name": "Museum of the Future",
+      "emirate": "Dubai",
+      "area": "Sheikh Zayed Road",
+      "type": "Landmark",
+      "parkingSummary": "Museum exhibitions are temporarily closed for renewal. PARKONIC still publishes paid self-parking at AED20/hour, but parking access during the closure needs confirmation.",
+      "parkingHours": "PARKONIC states parking closes at 21:30; opening time is not published. Confirm access during the temporary museum closure.",
+      "venueHours": "Temporarily closed to visitors from September 2026; official reopening expected in Q1 2027. Selected events/services may continue.",
+      "freeAllowance": null,
+      "tariffs": [
+        {
+          "label": "PARKONIC self-parking",
+          "price": "AED20/hour, Monday–Sunday including public holidays."
+        }
+      ],
+      "lostCarHelp": "Contact PARKONIC parking support and ask for assistance locating the car or coordination with onsite staff/security. Museum general enquiries: 800 2071, 10:00–18:00 daily. A dedicated find-my-car kiosk was not identified in the checked official sources.",
+      "helpPoint": null,
+      "phone": "800 72756642",
+      "contactLabel": "PARKONIC parking support (800-PARKONIC)",
+      "officialUrl": "https://museumofthefuture.ae/en/get-help",
+      "mapQuery": "Museum of the Future parking Dubai",
+      "sources": [
+        {
+          "url": "https://museumofthefuture.ae/en/get-help",
+          "title": "Get Help: Museum of the Future Information and FAQs"
+        },
+        {
+          "url": "https://www.parkonic.com/terms-museum-of-the-future",
+          "title": "Museum of the Future | PARKONIC Terms of Use"
+        },
+        {
+          "url": "https://museumofthefuture.ae/en/contact-us",
+          "title": "Contact Us: Museum of The Future Contact Number & Details"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Do not show historic regular museum opening hours as current. Parking free allowance is not published in the checked operator terms. Ticketless payment by QR/Salik/PARKONIC+; no cash or parking payment machines at this location."
+    },
+    {
+      "id": "dubai-frame",
+      "name": "Dubai Frame",
+      "emirate": "Dubai",
+      "area": "Zabeel Park, Gate 4",
+      "type": "Landmark",
+      "parkingSummary": "The official site confirms the Gate 4 location but does not publish a parking tariff, free allowance or parking operating hours in the checked visitor/contact pages. Confirm the applicable parking area and charges.",
+      "parkingHours": null,
+      "venueHours": "08:00–21:00 daily; timings may change during Ramadan, holidays and public holidays.",
+      "freeAllowance": null,
+      "tariffs": [],
+      "lostCarHelp": "Contact the official Dubai Municipality/Dubai Frame contact centre and ask for help reaching onsite guest services or parking/security. Provide the vehicle plate and parking location. A dedicated find-my-car service was not identified in the checked official pages.",
+      "helpPoint": null,
+      "phone": "800 900",
+      "contactLabel": "Dubai Municipality / Dubai Frame Contact Centre, 24/7; general assistance",
+      "officialUrl": "https://dubaiframe.ae/en/plan-your-visit",
+      "mapQuery": "Dubai Frame Zabeel Park Gate 4 parking",
+      "sources": [
+        {
+          "url": "https://dubaiframe.ae/en/plan-your-visit",
+          "title": "Dubai Frame | plan your visit"
+        },
+        {
+          "url": "https://dubaiframe.ae/en/contact-us",
+          "title": "Dubai Frame | Contact Us"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Unknown parking fees are not a claim that no parking exists. Venue opening hours must not be used as parking hours."
+    },
+    {
+      "id": "global-village",
+      "name": "Global Village",
+      "emirate": "Dubai",
+      "area": "Global Village",
+      "type": "Landmark",
+      "parkingSummary": "Free zones P1, P3 and P5 are published; P7–P11 open on weekends, public holidays and busy days. Paid and VIP zones are separate choices.",
+      "parkingHours": null,
+      "venueHours": "Season 31: 14 October 2026–May 2027. Sun–Wed 16:00–00:00; Thu–Sat 16:00–01:00. Tuesdays reserved for ladies/families except official public holidays.",
+      "freeAllowance": "P1, P3, P5 free; P7–P11 free when opened. VIP pack holders receive complimentary VIP access.",
+      "tariffs": [
+        {
+          "label": "Published free zones",
+          "price": "Free"
+        },
+        {
+          "label": "Paid Parking",
+          "price": "AED120/day, weekdays and weekends."
+        },
+        {
+          "label": "Paid Parking 2, near Happiness Gate",
+          "price": "AED75/day."
+        },
+        {
+          "label": "VIP Parking",
+          "price": "AED200/day; complimentary for VIP pack holders."
+        }
+      ],
+      "lostCarHelp": "The official Global Village app includes navigation back to the zone where the car was parked. For further assistance call Guest Services and ask them to contact parking/security; give the plate and zone if known.",
+      "helpPoint": "Official app parking-zone navigation. Information desks are listed; Lost & Found is near Gate of the World (for lost belongings, not a dedicated vehicle-locator desk).",
+      "phone": "+971 4 362 4114",
+      "contactLabel": "Global Village Guest Services; Lost & Found separately +971 4 567 5055",
+      "officialUrl": "https://www.globalvillage.ae/en/plan-your-visit",
+      "mapQuery": "Global Village Dubai parking",
+      "sources": [
+        {
+          "url": "https://www.globalvillage.ae/en/plan-your-visit",
+          "title": "Plan Your Visit | Global Village"
+        },
+        {
+          "url": "https://www.globalvillage.ae/en/parking-at-globalvillage",
+          "title": "Parking at Global Village"
+        },
+        {
+          "url": "https://www.globalvillage.ae/en/contact-us",
+          "title": "Contact Us | Global Village"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Separate car-park opening/closing hours are not published in the checked sources; the season's park hours are venue hours. Some plan-page POD address content appears unrelated; it has not been used."
+    },
+    {
+      "id": "expo-city-dubai",
+      "name": "Expo City Dubai",
+      "emirate": "Dubai",
+      "area": "Expo Road (E77)",
+      "type": "Landmark",
+      "parkingSummary": "Official getting-here information states parking is free for all visitors; follow signs to the nearest car park. Dedicated spaces for People of Determination are near main entrances.",
+      "parkingHours": null,
+      "venueHours": "The city is open 24/7; individual attractions and events have their own hours.",
+      "freeAllowance": "Free visitor parking; no duration limit is published in the checked getting-here information.",
+      "tariffs": [
+        {
+          "label": "Visitor parking",
+          "price": "Free"
+        }
+      ],
+      "lostCarHelp": "Contact Expo City visitor support and ask them to contact parking/security for help locating the vehicle. Give the plate and car park/entrance if known. A dedicated find-my-car system was not identified in the checked official pages.",
+      "helpPoint": null,
+      "phone": "800 39762489",
+      "contactLabel": "Expo City Dubai visitor support, 08:00–20:00 daily",
+      "officialUrl": "https://www.expocitydubai.com/en/plan-your-visit/getting-here/",
+      "mapQuery": "Expo City Dubai visitor parking",
+      "sources": [
+        {
+          "url": "https://www.expocitydubai.com/en/plan-your-visit/getting-here/",
+          "title": "Discover Your Comprehensive Route Guide | Expo City Dubai"
+        },
+        {
+          "url": "https://www.expocitydubai.com/en/support/",
+          "title": "Explore Support Services at Expo City Dubai"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "The official public search text includes free parking, city 24/7 access and support hours/phone; those dynamic fields were blank in the opened page. City access hours do not establish separate car-park hours."
+    },
+    {
+      "id": "qasr-al-watan",
+      "name": "Qasr Al Watan",
+      "emirate": "Abu Dhabi",
+      "area": "Al Ras Al Akhdar / Visitor Centre",
+      "type": "Landmark",
+      "parkingSummary": "Free self-parking at the Visitor Centre, with a free shuttle to the palace entrance. Valet parking is a separate paid service.",
+      "parkingHours": null,
+      "venueHours": null,
+      "freeAllowance": "Visitor Centre self-parking is free.",
+      "tariffs": [
+        {
+          "label": "Visitor Centre self-parking",
+          "price": "Free"
+        },
+        {
+          "label": "Visitor Centre valet",
+          "price": "AED35; duration basis not published."
+        }
+      ],
+      "lostCarHelp": "Ask Visitor Centre guest services to contact parking/security, or call the official Contact Centre for assistance. Provide the plate and last known area. A dedicated find-my-car kiosk was not identified in the checked official page.",
+      "helpPoint": "Visitor Centre (published car park/shuttle arrival point; no dedicated car-locator desk published).",
+      "phone": "+971 600 544 442",
+      "contactLabel": "Qasr Al Watan Contact Centre; Mon 10:00–18:00, Tue–Thu 09:00–19:00, Fri–Sun 09:00–20:00",
+      "officialUrl": "https://www.qasralwatan.ae/en/plan-your-visit/opening-hours",
+      "mapQuery": "Qasr Al Watan Visitor Centre parking",
+      "sources": [
+        {
+          "url": "https://www.qasralwatan.ae/en/plan-your-visit/opening-hours",
+          "title": "Opening Hours | Qasr Al Watan"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Date-specific palace opening times were not retrievable from the dynamic official opening-hours page. Contact Centre hours are not palace or parking hours. Confirm visit-day timings."
+    },
+    {
+      "id": "louvre-abu-dhabi",
+      "name": "Louvre Abu Dhabi",
+      "emirate": "Abu Dhabi",
+      "area": "Saadiyat Island",
+      "type": "Landmark",
+      "parkingSummary": "An official visitor car park and paid valet are available. The checked official pages do not state a self-parking fee/free allowance or the valet price; confirm current charges.",
+      "parkingHours": "Visitor parking 07:00–00:00; no overnight parking.",
+      "venueHours": "Museum/dome 10:00–00:00, dome last entry 23:00. Galleries/exhibitions Mon–Thu 10:00–18:30; Fri–Sun 10:00–20:30, last entry 30 minutes before closure.",
+      "freeAllowance": null,
+      "tariffs": [
+        {
+          "label": "Visitor self-parking",
+          "price": "Not published; confirm."
+        },
+        {
+          "label": "Valet, museum via Gate 1 / Fouquet's via Gate 2",
+          "price": "Paid; price not published in checked official FAQ."
+        }
+      ],
+      "lostCarHelp": "Call the official museum call centre or ask guest services to contact parking/security to help locate the vehicle. The published lost-and-found contact handles belongings; a dedicated vehicle-locator kiosk was not identified.",
+      "helpPoint": null,
+      "phone": "600 565566",
+      "contactLabel": "Louvre Abu Dhabi Call Centre, 08:00–20:00; general assistance and lost-property enquiries",
+      "officialUrl": "https://www.louvreabudhabi.ae/en/about-us/visitor-guidance/faq",
+      "mapQuery": "Louvre Abu Dhabi visitor parking Saadiyat",
+      "sources": [
+        {
+          "url": "https://www.louvreabudhabi.ae/en/about-us/visitor-guidance/faq",
+          "title": "Louvre Abu Dhabi | FAQ"
+        },
+        {
+          "url": "https://www.louvreabudhabi.ae/visit-us",
+          "title": "Visit Us | Louvre Abu Dhabi"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Self-parking is not assumed free. Gallery hours follow the current official hours statement; restaurant hours vary. Official FAQ specifically separates 07:00 car-park opening from 10:00 museum opening."
+    },
+    {
+      "id": "sheikh-zayed-grand-mosque",
+      "name": "Sheikh Zayed Grand Mosque Abu Dhabi",
+      "emirate": "Abu Dhabi",
+      "area": "Southern visitor parking lots",
+      "type": "Landmark",
+      "parkingSummary": "The mosque publishes free parking for worshippers and visitors. Visitor FAQ directs drivers to the southern lots using the entrance signboards.",
+      "parkingHours": "Full parking opening hours not published. Booking terms prohibit overnight vehicle stay/parking between 23:00 and 04:00; confirm arrangements for separately booked night visits.",
+      "venueHours": "Regular visits: Sat–Thu 09:00–20:30 (last entry 20:00); Fri 09:00–11:30 (last entry 11:00) and 14:30–20:30 (last entry 20:00). Ramadan differs.",
+      "freeAllowance": "Free parking for worshippers and visitors.",
+      "tariffs": [
+        {
+          "label": "Mosque visitor / worshipper parking",
+          "price": "Free"
+        }
+      ],
+      "lostCarHelp": "Ask the mosque's official visitor assistance staff to contact parking/security or call the Centre's enquiries number. Give the vehicle plate and southern lot/entrance if known. An Information Desk is published for lost belongings; no dedicated car-locator kiosk was identified.",
+      "helpPoint": "Information Desk is published for lost belongings; ask visitor staff for parking/security assistance.",
+      "phone": "+971 2 419 1919",
+      "contactLabel": "Sheikh Zayed Grand Mosque Centre requests and enquiries; general assistance",
+      "officialUrl": "https://www.szgmc.gov.ae/en/worshippers/en-v-services-&-facilities",
+      "mapQuery": "Sheikh Zayed Grand Mosque Abu Dhabi southern visitor parking",
+      "sources": [
+        {
+          "url": "https://www.szgmc.gov.ae/en/worshippers/en-v-services-&-facilities",
+          "title": "Services & Facilities | Sheikh Zayed Grand Mosque Centre"
+        },
+        {
+          "url": "https://www.szgmc.gov.ae/en/worshippers/en-v-faqs",
+          "title": "FAQs | Sheikh Zayed Grand Mosque Centre"
+        },
+        {
+          "url": "https://www.szgmc.gov.ae/en/worshippers/en-v-visiting-hours",
+          "title": "Visiting Hours | Sheikh Zayed Grand Mosque Centre"
+        },
+        {
+          "url": "https://visit.szgmc.gov.ae/en?landmark=abudhabi",
+          "title": "Visitor Booking – Abu Dhabi | SZGMC"
+        }
+      ],
+      "checkedOn": "2026-12-04",
+      "notes": "Free parking is separate from mosque visitor admission fees. Night Sura tours are separately listed; do not infer overnight parking permission from tour availability. The 23:00–04:00 prohibition is published in booking terms and should be confirmed for night-tour arrangements."
+    }
+  ]
+}

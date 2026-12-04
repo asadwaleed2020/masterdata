@@ -1,0 +1,22 @@
+{
+  "/currency/aed-to-pkr/": "/currency/?from=AED&to=PKR",
+  "/currency/aed-to-pkr": "/currency/?from=AED&to=PKR",
+  "/currency/aed-to-inr/": "/currency/?from=AED&to=INR",
+  "/currency/aed-to-inr": "/currency/?from=AED&to=INR",
+  "/currency/aed-to-php/": "/currency/?from=AED&to=PHP",
+  "/currency/aed-to-php": "/currency/?from=AED&to=PHP",
+  "/currency/aed-to-usd/": "/currency/?from=AED&to=USD",
+  "/currency/aed-to-usd": "/currency/?from=AED&to=USD",
+  "/currency/aed-to-eur/": "/currency/?from=AED&to=EUR",
+  "/currency/aed-to-eur": "/currency/?from=AED&to=EUR",
+  "/currency/aed-to-gbp/": "/currency/?from=AED&to=GBP",
+  "/currency/aed-to-gbp": "/currency/?from=AED&to=GBP",
+  "/currency/aed-to-bdt/": "/currency/?from=AED&to=BDT",
+  "/currency/aed-to-bdt": "/currency/?from=AED&to=BDT",
+  "/currency/aed-to-npr/": "/currency/?from=AED&to=NPR",
+  "/currency/aed-to-npr": "/currency/?from=AED&to=NPR",
+  "/currency/aed-to-egp/": "/currency/?from=AED&to=EGP",
+  "/currency/aed-to-egp": "/currency/?from=AED&to=EGP",
+  "/currency/aed-to-lkr/": "/currency/?from=AED&to=LKR",
+  "/currency/aed-to-lkr": "/currency/?from=AED&to=LKR"
+}

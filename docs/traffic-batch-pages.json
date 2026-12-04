@@ -1,0 +1,50 @@
+[
+  {
+    "path": "/currency/",
+    "title": "Currency Converter: All Supported Currencies & Daily Rates",
+    "file": "currency/index.html",
+    "tool": "all-currencies"
+  },
+  {
+    "path": "/air-quality/dubai/",
+    "title": "Dubai Air Quality: PM2.5, PM10 & Pollution Forecast",
+    "file": "air-quality/dubai/index.html",
+    "tool": "air-quality"
+  },
+  {
+    "path": "/air-quality/abu-dhabi/",
+    "title": "Abu Dhabi Air Quality: PM2.5, PM10 & Pollution Forecast",
+    "file": "air-quality/abu-dhabi/index.html",
+    "tool": "air-quality"
+  },
+  {
+    "path": "/parking/dubai-marina/",
+    "title": "Dubai Marina Parking: Fees, Free Hours & Calculator",
+    "file": "parking/dubai-marina/index.html",
+    "tool": "parking"
+  },
+  {
+    "path": "/parking/jbr/",
+    "title": "JBR Parking: Murjan vs The Beach Fees & Calculator",
+    "file": "parking/jbr/index.html",
+    "tool": "parking"
+  },
+  {
+    "path": "/transport/dubai-ev-charging-stations/",
+    "title": "Dubai EV Charging Stations: Dated Directory & DEWA Map",
+    "file": "transport/dubai-ev-charging-stations/index.html",
+    "tool": "ev"
+  },
+  {
+    "path": "/parking/",
+    "title": "UAE Parking: 50 Malls, Airports, Fees & Lost Car Help",
+    "file": "parking/index.html",
+    "tool": "parking-directory"
+  },
+  {
+    "path": "/marine/",
+    "title": "UAE Tides, Marine Weather & Fishing Trip Planner",
+    "file": "marine/index.html",
+    "tool": "marine"
+  }
+]

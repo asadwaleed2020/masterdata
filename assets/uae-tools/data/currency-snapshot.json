@@ -1,0 +1,25 @@
+{
+  "source": "Frankfurter blended reference rates",
+  "sourceUrl": "https://frankfurter.dev/",
+  "retrievedAt": "2026-12-04T11:56:52.837075+00:00",
+  "rates": [
+    {
+      "date": "2026-12-04",
+      "base": "AED",
+      "quote": "INR",
+      "rate": 25.268
+    },
+    {
+      "date": "2026-12-04",
+      "base": "AED",
+      "quote": "PHP",
+      "rate": 17.4271
+    },
+    {
+      "date": "2026-12-04",
+      "base": "AED",
+      "quote": "PKR",
+      "rate": 75.404
+    }
+  ]
+}
