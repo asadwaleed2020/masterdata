@@ -1,0 +1,2025 @@
+{
+  "sourceRepository": "https://github.com/openchargemap/ocm-export",
+  "sourceCommit": "8e3bedca48ca94807d96b2f5e7ee02cffe63ae54",
+  "sourceDate": "2026-04-22T10:59:34Z",
+  "fetchedAt": "2026-12-04T11:57:41.979622Z",
+  "attribution": {
+    "name": "Open Charge Map Contributors",
+    "url": "https://openchargemap.org/",
+    "licence": "CC BY 4.0",
+    "licenceURL": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Country and Dubai filtering, licence/access/submission filtering and schema normalization by IonicRide."
+  },
+  "directoryNotice": "Historical directory snapshot, not live charger occupancy or a guarantee of operational status. Check the operator before travel.",
+  "records": [
+    {
+      "id": 52245,
+      "title": "Dubai Silicon Oasis Headquarters",
+      "address": "Dubai Silicon Oasis, Dubai",
+      "town": "Dubai",
+      "latitude": 25.1240240918556,
+      "longitude": 55.3813285354127,
+      "operator": "DEWA",
+      "access": "Public - Pay At Location",
+      "accessConditions": [],
+      "accessComments": null,
+      "status": "Operational",
+      "verifiedAt": "2017-01-26T20:43:00Z",
+      "statusUpdatedAt": "2017-01-26T20:43:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/52245",
+      "connections": [
+        {
+          "type": "Unknown",
+          "powerKw": null,
+          "quantity": null
+        }
+      ]
+    },
+    {
+      "id": 79436,
+      "title": "Dubai Municipality Umm Ramool",
+      "address": "Marrakech Road, Al Rigga, Dubai",
+      "town": "Dubai",
+      "latitude": 25.2374558,
+      "longitude": 55.3630547,
+      "operator": "DEWA",
+      "access": "Public - Pay At Location",
+      "accessConditions": [],
+      "accessComments": null,
+      "status": "Operational",
+      "verifiedAt": "2017-01-29T17:06:00Z",
+      "statusUpdatedAt": "2017-01-29T17:06:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/79436",
+      "connections": [
+        {
+          "type": "Unknown",
+          "powerKw": null,
+          "quantity": null
+        }
+      ]
+    },
+    {
+      "id": 79437,
+      "title": "Dubai Electricity and Water Authority Umm Ramoul Customer Services Center",
+      "address": "Nad Al Hamar Road, Dubai",
+      "town": "Dubai",
+      "latitude": 25.2255556,
+      "longitude": 55.3761111,
+      "operator": "DEWA",
+      "access": "Public - Membership Required",
+      "accessConditions": [],
+      "accessComments": null,
+      "status": "Operational",
+      "verifiedAt": "2017-01-29T17:10:00Z",
+      "statusUpdatedAt": "2017-01-29T17:10:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/79437",
+      "connections": [
+        {
+          "type": "Type 2 (Socket Only)",
+          "powerKw": null,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": 80364,
+      "title": "The Beach underground car park",
+      "address": "Al Mamsha Street, Dubai Marina, Dubai",
+      "town": "Dubai",
+      "latitude": 25.0767,
+      "longitude": 55.131847,
+      "operator": "DEWA",
+      "access": "Public - Membership Required",
+      "accessConditions": [],
+      "accessComments": null,
+      "status": "Operational",
+      "verifiedAt": "2017-01-31T09:10:00Z",
+      "statusUpdatedAt": "2017-01-31T09:10:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/80364",
+      "connections": [
+        {
+          "type": "Type 2 (Socket Only)",
+          "powerKw": null,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 80428,
+      "title": "EPPCO filling station",
+      "address": "Sheikh Zayed Road, Dubai",
+      "town": "Dubai",
+      "latitude": 24.926508149334204,
+      "longitude": 55.006200706082154,
+      "operator": "DEWA",
+      "access": "Public - Membership Required",
+      "accessConditions": [],
+      "accessComments": null,
+      "status": "Operational",
+      "verifiedAt": "2017-01-31T12:29:00Z",
+      "statusUpdatedAt": "2017-01-31T12:29:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/80428",
+      "connections": [
+        {
+          "type": "CHAdeMO",
+          "powerKw": 50,
+          "quantity": 1
+        },
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 43,
+          "quantity": 1
+        },
+        {
+          "type": "CCS (Type 2)",
+          "powerKw": 50,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 80449,
+      "title": "ENOC filling station",
+      "address": "Sheikh Mohammed bin Zayed Road, Dubai",
+      "town": "Dubai",
+      "latitude": 24.86904,
+      "longitude": 55.026459,
+      "operator": "DEWA",
+      "access": "Public - Membership Required",
+      "accessConditions": [],
+      "accessComments": null,
+      "status": "Operational",
+      "verifiedAt": "2017-01-31T12:36:00Z",
+      "statusUpdatedAt": "2017-01-31T12:36:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/80449",
+      "connections": [
+        {
+          "type": "CHAdeMO",
+          "powerKw": 50,
+          "quantity": 1
+        },
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 43,
+          "quantity": 1
+        },
+        {
+          "type": "CCS (Type 2)",
+          "powerKw": 50,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 80469,
+      "title": "DEWA Mohammed Bin Rashid al Maktoum Solar Park",
+      "address": "Majalis Road, Dubai",
+      "town": "Dubai",
+      "latitude": 24.767633,
+      "longitude": 55.369024,
+      "operator": "DEWA",
+      "access": "Public - Membership Required",
+      "accessConditions": [],
+      "accessComments": null,
+      "status": "Operational",
+      "verifiedAt": "2017-01-31T12:45:00Z",
+      "statusUpdatedAt": "2017-01-31T12:45:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/80469",
+      "connections": [
+        {
+          "type": "CHAdeMO",
+          "powerKw": 50,
+          "quantity": 1
+        },
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 43,
+          "quantity": 1
+        },
+        {
+          "type": "CCS (Type 2)",
+          "powerKw": 50,
+          "quantity": 1
+        },
+        {
+          "type": "Type 2 (Socket Only)",
+          "powerKw": null,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": 84243,
+      "title": "Jebel Ali Supercharger",
+      "address": "Sheikh Zayed Road, Dubai",
+      "town": "Dubai",
+      "latitude": 24.910732,
+      "longitude": 54.962517,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [],
+      "accessComments": "Charging4 Superchargers, available 24/7",
+      "status": "Operational",
+      "verifiedAt": "2017-02-16T17:22:00Z",
+      "statusUpdatedAt": "2017-02-16T17:22:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/84243",
+      "connections": [
+        {
+          "type": "NACS / Tesla Supercharger",
+          "powerKw": 120,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": 90926,
+      "title": "Mövenpick Hotel Jumeirah Beach",
+      "address": "The Walk, Jumeirah Beach Residence",
+      "town": "Jumeirah Beach Residence",
+      "latitude": 25.080202,
+      "longitude": 55.136961,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 22kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:27:00Z",
+      "statusUpdatedAt": "2017-07-28T05:27:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/90926",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 22,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 90929,
+      "title": "The Meydan Hotel",
+      "address": "Meydan Racecourse, Al Meydan Road",
+      "town": "Al Meydan Road",
+      "latitude": 25.155647,
+      "longitude": 55.300311,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 22kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:27:00Z",
+      "statusUpdatedAt": "2017-07-28T05:27:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/90929",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 22,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 90937,
+      "title": "Jumeirah Al Naseem",
+      "address": "Jumeirah Al Naseem, Jumeirah Beach Road",
+      "town": "Jumeirah Beach Road",
+      "latitude": 25.137201,
+      "longitude": 55.187005,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 22kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:28:00Z",
+      "statusUpdatedAt": "2017-07-28T05:28:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/90937",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 22,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 90940,
+      "title": "Jumeirah Beach Hotel",
+      "address": "Jumeirah Beach Hotel, Jumeirah Beach Road",
+      "town": "Jumeirah Beach Road",
+      "latitude": 25.141584,
+      "longitude": 55.191192,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "1 Tesla Connector, up to 17kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:28:00Z",
+      "statusUpdatedAt": "2017-07-28T05:28:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/90940",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 17,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 90948,
+      "title": "Jumeirah Zabeel Saray",
+      "address": "Crescent Road, The Palm Jumeirah",
+      "town": "The Palm Jumeirah",
+      "latitude": 25.098489,
+      "longitude": 55.123596,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "1 Tesla Connector, up to 9kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:29:00Z",
+      "statusUpdatedAt": "2017-07-28T05:29:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/90948",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 9,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 90958,
+      "title": "Jumeirah Al Qasr",
+      "address": "Jumeirah Al Qasr, Jumeirah Beach Road",
+      "town": "Jumeirah Beach Road",
+      "latitude": 25.131788,
+      "longitude": 55.184377,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "1 Tesla Connector, up to 22kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:31:00Z",
+      "statusUpdatedAt": "2017-07-28T05:31:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/90958",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 22,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 90962,
+      "title": "Intercontinental Dubai Marina",
+      "address": "Bay Central, Dubai Marina",
+      "town": "Dubai Marina",
+      "latitude": 25.078947,
+      "longitude": 55.137947,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 22kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:31:00Z",
+      "statusUpdatedAt": "2017-07-28T05:31:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/90962",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 22,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 90966,
+      "title": "Jumeirah Mina A'salam",
+      "address": "Jumeirah Mina A'salam, Jumeirah Beach Road",
+      "town": "Jumeirah Beach Road",
+      "latitude": 25.135215,
+      "longitude": 55.186059,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "1 Tesla Connector, up to 22kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:32:00Z",
+      "statusUpdatedAt": "2017-07-28T05:32:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/90966",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 22,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 90972,
+      "title": "Mövenpick Ibn Battuta Gate Hotel Dubai",
+      "address": "Sheikh Zayed Road, Adjacent to Ibn Battuta Shopping Mall",
+      "town": "Adjacent to Ibn Battuta Shopping Mall",
+      "latitude": 25.041777,
+      "longitude": 55.115497,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 22kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:33:00Z",
+      "statusUpdatedAt": "2017-07-28T05:33:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/90972",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 22,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 90983,
+      "title": "Alserkal Avenue",
+      "address": "Alserkal Avenue, Dubai",
+      "town": "Dubai",
+      "latitude": 25.141413,
+      "longitude": 55.225272,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "1 Tesla Connector, up to 7kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:34:00Z",
+      "statusUpdatedAt": "2017-07-28T05:34:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/90983",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 7,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 90985,
+      "title": "The Address Montgomerie Dubai",
+      "address": "Emirates Hills, Dubai",
+      "town": "Dubai",
+      "latitude": 25.067374,
+      "longitude": 55.164217,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "1 Tesla Connector, up to 14kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:35:00Z",
+      "statusUpdatedAt": "2017-07-28T05:35:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/90985",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 14,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 90986,
+      "title": "Emirates Towers",
+      "address": "Sheikh Zayed Road, Dubai",
+      "town": "Dubai",
+      "latitude": 25.217545,
+      "longitude": 55.282854,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "1 Tesla Connector, up to 22kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:35:00Z",
+      "statusUpdatedAt": "2017-07-28T05:35:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/90986",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 22,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 90996,
+      "title": "Burj Al Arab",
+      "address": "Jumeirah Beach Road, Dubai",
+      "town": "Dubai",
+      "latitude": 25.141272,
+      "longitude": 55.185165,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "1 Tesla Connector, up to 22kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:36:00Z",
+      "statusUpdatedAt": "2017-07-28T05:36:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/90996",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 22,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 91015,
+      "title": "Mall of the Emirates",
+      "address": "Al Barsha Road, Dubai",
+      "town": "Dubai",
+      "latitude": 25.118105,
+      "longitude": 55.200566,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "9 Tesla Connectors, up to 22kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:39:00Z",
+      "statusUpdatedAt": "2017-07-28T05:39:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/91015",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 22,
+          "quantity": 9
+        }
+      ]
+    },
+    {
+      "id": 91019,
+      "title": "Ritz-Carlton Dubai",
+      "address": "Jumeirah Beach Residence, Dubai",
+      "town": "Dubai",
+      "latitude": 25.082721,
+      "longitude": 55.137538,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "3 Tesla Connectors, up to 22kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:40:00Z",
+      "statusUpdatedAt": "2017-07-28T05:40:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/91019",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 22,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": 91020,
+      "title": "Bab Al Shams Desert Resort & Spa",
+      "address": "Al Qudra Road, Dubai",
+      "town": "Dubai",
+      "latitude": 24.816281,
+      "longitude": 55.230425,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "1 Tesla Connector, up to 7kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:40:00Z",
+      "statusUpdatedAt": "2017-07-28T05:40:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/91020",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 7,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 91025,
+      "title": "Armani Hotel Dubai",
+      "address": "Burj Khalifa, Downtown Dubai",
+      "town": "Downtown Dubai",
+      "latitude": 25.197108,
+      "longitude": 55.274047,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 14kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:41:00Z",
+      "statusUpdatedAt": "2017-07-28T05:41:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/91025",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 14,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 91030,
+      "title": "Four Seasons Hotel Dubai",
+      "address": "Jumeirah Road, Dubai",
+      "town": "Dubai",
+      "latitude": 25.202368,
+      "longitude": 55.23999,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "1 Tesla Connector, up to 14kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:42:00Z",
+      "statusUpdatedAt": "2017-07-28T05:42:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/91030",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 14,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 91031,
+      "title": "Rove Downtown Dubai",
+      "address": "312 Al Sa'ada Street, Dubai",
+      "town": "Dubai",
+      "latitude": 25.202618,
+      "longitude": 55.279699,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "1 Tesla Connector, up to 14kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:42:00Z",
+      "statusUpdatedAt": "2017-07-28T05:42:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/91031",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 14,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 91032,
+      "title": "Anantara the Palm",
+      "address": "Crescent Road, The Palm Jumeirah",
+      "town": "The Palm Jumeirah",
+      "latitude": 25.129437,
+      "longitude": 55.153146,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 22kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:42:00Z",
+      "statusUpdatedAt": "2017-07-28T05:42:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/91032",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 22,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 91033,
+      "title": "The Address Dubai Marina",
+      "address": "Dubai Marina, Dubai",
+      "town": "Dubai",
+      "latitude": 25.077092,
+      "longitude": 55.140933,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 14kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:42:00Z",
+      "statusUpdatedAt": "2017-07-28T05:42:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/91033",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 14,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 91040,
+      "title": "Dubai Mall",
+      "address": "Financial Centre Road, Downtown Dubai",
+      "town": "Downtown Dubai",
+      "latitude": 25.197622,
+      "longitude": 55.278624,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "3 Tesla Connectors, up to 22kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2019-01-03T08:51:00Z",
+      "statusUpdatedAt": "2019-01-03T08:51:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/91040",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 22,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 91050,
+      "title": "The Ritz-Carlton, Dubai International Financial Cent",
+      "address": "Gate Village, DIFC",
+      "town": "DIFC",
+      "latitude": 25.212414,
+      "longitude": 55.279513,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 22kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-07-28T05:45:00Z",
+      "statusUpdatedAt": "2017-07-28T05:45:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/91050",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 22,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 95225,
+      "title": "Kempinski Residences and Hotel Apartments",
+      "address": "Kempinski Residences & Hotel Apartments, Dubai",
+      "town": "Dubai",
+      "latitude": 25.112869,
+      "longitude": 55.10933,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "1 Tesla Connector, up to 22kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-11-05T06:58:00Z",
+      "statusUpdatedAt": "2017-11-05T06:58:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/95225",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 22,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 95249,
+      "title": "Atlantis the Palm",
+      "address": "The Palm Jumeirah, Dubai",
+      "town": "Dubai",
+      "latitude": 25.130404,
+      "longitude": 55.117193,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Notice Required",
+      "accessConditions": [
+        "Reservation mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "1 Tesla Connector, up to 22kW.Available by reservation only. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2017-11-05T07:03:00Z",
+      "statusUpdatedAt": "2017-11-05T07:03:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/95249",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 22,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 95270,
+      "title": "Radisson Blu Residence Dubai Marina",
+      "address": "P.o.box.no.73029 Radisson Blu Residence Dubai Marina, Dubai Marina",
+      "town": "Dubai Marina",
+      "latitude": 25.078449,
+      "longitude": 55.143129,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Public access mentioned in source notes"
+      ],
+      "accessComments": "1 Tesla Connector, up to 22kW.Available to the public. Please see front desk.",
+      "status": "Operational",
+      "verifiedAt": "2017-11-05T07:06:00Z",
+      "statusUpdatedAt": "2017-11-05T07:06:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/95270",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 22,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 97681,
+      "title": "Hatta Supercharger",
+      "address": "102 Sharjah Kalba Road, Dubai",
+      "town": "Dubai",
+      "latitude": 24.819503,
+      "longitude": 56.134411,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [],
+      "accessComments": "Charging4 Superchargers, available 24/7, up to 120kW",
+      "status": "Operational",
+      "verifiedAt": "2018-01-21T16:23:00Z",
+      "statusUpdatedAt": "2018-01-21T16:23:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/97681",
+      "connections": [
+        {
+          "type": "NACS / Tesla Supercharger",
+          "powerKw": 120,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": 99636,
+      "title": "Fairmont the Palm",
+      "address": "Palm Jumeirah, Dubai",
+      "town": "Dubai",
+      "latitude": 25.110685,
+      "longitude": 55.140811,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "1 Tesla Connector, up to 11kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2018-02-01T07:03:00Z",
+      "statusUpdatedAt": "2018-02-01T07:03:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/99636",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 11,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 99683,
+      "title": "Grand Hyatt Dubai",
+      "address": "Sheikh Rashid Road, Dubai",
+      "town": "Dubai",
+      "latitude": 25.228448,
+      "longitude": 55.327276,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Source asks visitors to see valet",
+        "Public access mentioned in source notes"
+      ],
+      "accessComments": "1 Tesla Connector, up to 7kW.Available to the public. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2018-02-01T07:10:00Z",
+      "statusUpdatedAt": "2018-02-01T07:10:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/99683",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 7,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 99851,
+      "title": "Shangri-la Hotel Dubai",
+      "address": "Sheikh Zayed RD, Dubai",
+      "town": "Dubai",
+      "latitude": 25.208462,
+      "longitude": 55.271898,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "1 Tesla Connector, up to 22kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2019-06-06T11:16:00Z",
+      "statusUpdatedAt": "2019-06-06T11:16:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/99851",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 22,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 99860,
+      "title": "The Westin Mina Seyahi",
+      "address": "Dubai Marina, Dubai",
+      "town": "Dubai",
+      "latitude": 25.092852,
+      "longitude": 55.148992,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 22kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2018-02-06T06:47:00Z",
+      "statusUpdatedAt": "2018-02-06T06:47:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/99860",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 22,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 99969,
+      "title": "Media One Hotel",
+      "address": "Dubai Media City Plot No.1 Al Falak Street, Dubai",
+      "town": "Dubai",
+      "latitude": 25.089776,
+      "longitude": 55.152204,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to call ahead"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 13kW.Available for customers. Please call ahead.",
+      "status": "Operational",
+      "verifiedAt": "2018-02-09T06:46:00Z",
+      "statusUpdatedAt": "2018-02-09T06:46:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/99969",
+      "connections": [
+        {
+          "type": "Type 2 (Tethered Connector) ",
+          "powerKw": 13,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 100801,
+      "title": "Fairmont Dubai",
+      "address": "Sheikh Zayed Road, Dubai",
+      "town": "Dubai",
+      "latitude": 25.226433,
+      "longitude": 55.284261,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to call ahead"
+      ],
+      "accessComments": "1 Tesla Connector, up to 22kW.Available for customers. Please call ahead.",
+      "status": "Operational",
+      "verifiedAt": "2018-10-03T22:44:00Z",
+      "statusUpdatedAt": "2018-10-03T22:44:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/100801",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 22,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 100832,
+      "title": "Al Maha A Luxury Collection Desert Resort",
+      "address": "Dubai Desert Conservation Reserve Al Ain Road, Dubai",
+      "town": "Dubai",
+      "latitude": 24.823327,
+      "longitude": 55.662537,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 22kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2018-10-03T22:21:00Z",
+      "statusUpdatedAt": "2018-10-03T22:21:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/100832",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 22,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 101093,
+      "title": "The Sustainable City",
+      "address": "The Sustainable City, nr Emirates Road",
+      "town": "nr Emirates Road",
+      "latitude": 25.026894,
+      "longitude": 55.273119,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Public access mentioned in source notes"
+      ],
+      "accessComments": "1 Tesla Connector, up to 7kW.Available to the public. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2018-10-04T00:07:00Z",
+      "statusUpdatedAt": "2018-10-04T00:07:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/101093",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 7,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 101941,
+      "title": "Dukes Dubai",
+      "address": "The Palm Jumeirah, Dubai",
+      "town": "Dubai",
+      "latitude": 25.112116,
+      "longitude": 55.138098,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Notice Required",
+      "accessConditions": [
+        "Reservation mentioned in source notes",
+        "Source asks visitors to call ahead"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 13kW.Available by reservation only. Please call ahead.",
+      "status": "Operational",
+      "verifiedAt": "2018-10-03T22:45:00Z",
+      "statusUpdatedAt": "2018-10-03T22:45:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/101941",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 13,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 103707,
+      "title": "Crowne Plaza Dubai Deira",
+      "address": "Salah Al Din St, Dubai",
+      "town": "Dubai",
+      "latitude": 25.270783,
+      "longitude": 55.327072,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "1 Tesla Connector, up to 13kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2018-10-03T23:31:00Z",
+      "statusUpdatedAt": "2018-10-03T23:31:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/103707",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 13,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 104276,
+      "title": "The Oberoi Dubai",
+      "address": "Al A'amal St, Dubai",
+      "town": "Dubai",
+      "latitude": 25.185874,
+      "longitude": 55.26321,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 22kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2018-10-03T22:40:00Z",
+      "statusUpdatedAt": "2018-10-03T22:40:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/104276",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 22,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 104423,
+      "title": "Emirates Speciality Hospital Dubai Health Care City",
+      "address": "Emirates Specialty Hospital, Dubai",
+      "town": "Dubai",
+      "latitude": 25.232387,
+      "longitude": 55.317741,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 22kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2018-10-03T23:27:00Z",
+      "statusUpdatedAt": "2018-10-03T23:27:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/104423",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 22,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 104444,
+      "title": "One & Only Royal Mirage Hotel",
+      "address": "Al Sufouh RD, Dubai",
+      "town": "Dubai",
+      "latitude": 25.097763,
+      "longitude": 55.152912,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "1 Tesla Connector, up to 13kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2018-10-04T06:17:00Z",
+      "statusUpdatedAt": "2018-10-04T06:17:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/104444",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 13,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 104927,
+      "title": "La Ville Hotel & Suites City Walk",
+      "address": "Al Multaqa Street, Dub",
+      "town": "Dub",
+      "latitude": 25.208731,
+      "longitude": 55.260344,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "1 Tesla Connector, up to 13kW.Available for customers. Please see front desk.",
+      "status": "Operational",
+      "verifiedAt": "2018-10-03T23:35:00Z",
+      "statusUpdatedAt": "2018-10-03T23:35:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/104927",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 13,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 105354,
+      "title": "Dubai Festival City Mall",
+      "address": "Dubai Festival City, Dubai",
+      "town": "Dubai",
+      "latitude": 25.222191,
+      "longitude": 55.3522,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 22kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2018-10-03T23:27:00Z",
+      "statusUpdatedAt": "2018-10-03T23:27:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/105354",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 22,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 105374,
+      "title": "Le Meridien Dubai Hotel & Conference Centre",
+      "address": "Airport Road, Dub",
+      "town": "Dub",
+      "latitude": 25.248907,
+      "longitude": 55.347345,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Notice Required",
+      "accessConditions": [
+        "Reservation mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "1 Tesla Connector, up to 22kW.Available by reservation only. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2018-10-03T22:49:00Z",
+      "statusUpdatedAt": "2018-10-03T22:49:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/105374",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 22,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 108789,
+      "title": "Emirates NBD Meydan",
+      "address": "Emirates NBD Meydan, Dubai",
+      "town": "Dubai",
+      "latitude": 25.159723,
+      "longitude": 55.325037,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Public access mentioned in source notes"
+      ],
+      "accessComments": "1 Tesla Connector, up to 11kW.Available to the public. Please see front desk.",
+      "status": "Operational",
+      "verifiedAt": "2018-10-11T12:42:00Z",
+      "statusUpdatedAt": "2018-10-11T12:42:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/108789",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 11,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 108894,
+      "title": "Viceroy Palm Jumeirah Dubai",
+      "address": "1 Palm Jumeirah, Dubai",
+      "town": "Dubai",
+      "latitude": 25.104057,
+      "longitude": 55.14847,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to call ahead"
+      ],
+      "accessComments": "1 Tesla Connector, up to 22kW.Available for customers. Please call ahead.",
+      "status": "Operational",
+      "verifiedAt": "2018-10-11T13:00:00Z",
+      "statusUpdatedAt": "2018-10-11T13:00:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/108894",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 22,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 108972,
+      "title": "Dubai Marina Mall",
+      "address": "Sheikh Zayed RD, Dubai",
+      "town": "Dubai",
+      "latitude": 25.07642,
+      "longitude": 55.140558,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Public access mentioned in source notes"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 22kW.Available to the public. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2018-10-11T13:14:00Z",
+      "statusUpdatedAt": "2018-10-11T13:14:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/108972",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 22,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 109100,
+      "title": "One&only Royal Mirage Dubai",
+      "address": "West Crescent, Dubai",
+      "town": "Dubai",
+      "latitude": 25.099428,
+      "longitude": 55.133462,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Notice Required",
+      "accessConditions": [
+        "Reservation mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 11kW.Available by reservation only. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2018-10-11T13:37:00Z",
+      "statusUpdatedAt": "2018-10-11T13:37:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/109100",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 11,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 109301,
+      "title": "The Address Boulevard",
+      "address": "The Address Boulevard, Downtown",
+      "town": "Downtown",
+      "latitude": 25.200881,
+      "longitude": 55.276203,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 11kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2018-10-11T14:15:00Z",
+      "statusUpdatedAt": "2018-10-11T14:15:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/109301",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 11,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 109305,
+      "title": "Sheraton Dubai Creek Hotel & Towers",
+      "address": "Baniyas Street, Dubai Creek",
+      "town": "Dubai Creek",
+      "latitude": 25.26158,
+      "longitude": 55.31397,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "1 Tesla Connector, up to 11kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2018-10-11T14:16:00Z",
+      "statusUpdatedAt": "2018-10-11T14:16:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/109305",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 11,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 109324,
+      "title": "Rove Dubai Marina",
+      "address": "Marsa Street Dubai Marina, Dubai",
+      "town": "Dubai",
+      "latitude": 25.069468,
+      "longitude": 55.128023,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "4 Tesla Connectors, up to 11kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2018-10-11T14:23:00Z",
+      "statusUpdatedAt": "2018-10-11T14:23:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/109324",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 11,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": 113776,
+      "title": "The Retreat Palm Dubai Mgallery By Sofitel",
+      "address": "East Crescent, The Palm Jumeirah",
+      "town": "The Palm Jumeirah",
+      "latitude": 25.139261,
+      "longitude": 55.142744,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 13kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2019-01-02T21:33:00Z",
+      "statusUpdatedAt": "2019-01-02T21:33:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/113776",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 13,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 113792,
+      "title": "City Centre Deira",
+      "address": "8th St, Dubai",
+      "town": "Dubai",
+      "latitude": 25.251927,
+      "longitude": 55.332803,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "1 Tesla Connector, up to 22kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2019-01-02T21:36:00Z",
+      "statusUpdatedAt": "2019-01-02T21:36:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/113792",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 22,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 113826,
+      "title": "Bulgari Resort & Residences Dubai",
+      "address": "Bulgari Resort & Residences Dubai, Dubai",
+      "town": "Dubai",
+      "latitude": 25.210348,
+      "longitude": 55.236351,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Source asks visitors to see valet"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 22kW.Available for customers. Please see valet.",
+      "status": "Operational",
+      "verifiedAt": "2019-01-02T21:42:00Z",
+      "statusUpdatedAt": "2019-01-02T21:42:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/113826",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 22,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 113839,
+      "title": "Emaar Square",
+      "address": "Downtown Dubai, Dubai",
+      "town": "Dubai",
+      "latitude": 25.200945,
+      "longitude": 55.272379,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Public access mentioned in source notes"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 11kW.Available to the public. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2019-01-02T21:44:00Z",
+      "statusUpdatedAt": "2019-01-02T21:44:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/113839",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 11,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 114075,
+      "title": "Radisson Blu Hotel, Dubai Media City",
+      "address": "Al Falak Street, Dubai",
+      "town": "Dubai",
+      "latitude": 25.094245,
+      "longitude": 55.155992,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "1 Tesla Connector, up to 10kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2019-01-03T07:47:00Z",
+      "statusUpdatedAt": "2019-01-03T07:47:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/114075",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 10,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 114083,
+      "title": "Hyatt Regency Dubai Creek Heights",
+      "address": "Dubai Healthcare Centre, Dubai",
+      "town": "Dubai",
+      "latitude": 25.234156,
+      "longitude": 55.323959,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 10kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2019-01-03T07:48:00Z",
+      "statusUpdatedAt": "2019-01-03T07:48:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/114083",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 10,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 114159,
+      "title": "Mövenpick Hotel & Apartments Bur Dubai",
+      "address": "19th Street Oud Metha, Dubai",
+      "town": "Dubai",
+      "latitude": 25.234148,
+      "longitude": 55.311636,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "1 Tesla Connector, up to 11kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2019-01-03T08:04:00Z",
+      "statusUpdatedAt": "2019-01-03T08:04:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/114159",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 11,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 117972,
+      "title": "Two Seasons Hotel & Apartments",
+      "address": "Dubai Internet Citysheikh Zayed Road, Dubai",
+      "town": "Dubai",
+      "latitude": 25.103176,
+      "longitude": 55.172063,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Source asks visitors to call ahead",
+        "Public access mentioned in source notes"
+      ],
+      "accessComments": "1 Tesla Connector, up to 22kW.Available to the public. Please call ahead.",
+      "status": "Operational",
+      "verifiedAt": "2019-03-14T23:06:00Z",
+      "statusUpdatedAt": "2019-03-14T23:06:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/117972",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 22,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 129139,
+      "title": "Caesars Resort Bluewaters Dubai",
+      "address": "Bluewaters Island, Dubai",
+      "town": "Dubai",
+      "latitude": 25.082309,
+      "longitude": 55.122059,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 22kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2019-07-15T16:04:00Z",
+      "statusUpdatedAt": "2019-07-15T16:04:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/129139",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 22,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 129141,
+      "title": "Caesars Palace Bluewaters Dubai",
+      "address": "Bluewaters Island, Dubai",
+      "town": "Dubai",
+      "latitude": 25.08077,
+      "longitude": 55.120719,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 22kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2019-07-15T16:05:00Z",
+      "statusUpdatedAt": "2019-07-15T16:05:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/129141",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 22,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 129156,
+      "title": "Dusitd2 Kenz Hotel",
+      "address": "Barsha Heights, Dubai",
+      "town": "Dubai",
+      "latitude": 25.099102,
+      "longitude": 55.173266,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 22kW.Available for customers. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2019-07-15T16:07:00Z",
+      "statusUpdatedAt": "2019-07-15T16:07:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/129156",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 22,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 131033,
+      "title": "The Dubai Mall Fashion Parking",
+      "address": "Fashion Parking Dubai Mall, Dubai",
+      "town": "Dubai",
+      "latitude": 25.198724,
+      "longitude": 55.276619,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Public access mentioned in source notes"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 13kW.Available to the public. Self park.",
+      "status": "Operational",
+      "verifiedAt": "2019-08-28T20:00:00Z",
+      "statusUpdatedAt": "2019-08-28T20:00:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/131033",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 13,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 134193,
+      "title": "The Springs Souk",
+      "address": "Al Thanaya Fourth, Dubai",
+      "town": "Dubai",
+      "latitude": 25.065938,
+      "longitude": 55.192202,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [
+        "Customer/guest access mentioned in source notes",
+        "Public access mentioned in source notes"
+      ],
+      "accessComments": "2 Tesla Connectors, up to 11kW.Available for customers. Available to the public.",
+      "status": "Operational",
+      "verifiedAt": "2019-11-04T06:55:00Z",
+      "statusUpdatedAt": "2019-11-04T06:55:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/134193",
+      "connections": [
+        {
+          "type": "Tesla (Model S/X)",
+          "powerKw": 11,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 171639,
+      "title": "Jebel Ali - Southbound Supercharger",
+      "address": "Sheikh Zayed Road, Dubai",
+      "town": "Dubai",
+      "latitude": 24.914774,
+      "longitude": 54.961261,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [],
+      "accessComments": "Charging8 superchargers, available 24/7, up to 250kW",
+      "status": "Operational",
+      "verifiedAt": "2021-01-07T06:59:00Z",
+      "statusUpdatedAt": "2021-01-07T06:59:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/171639",
+      "connections": [
+        {
+          "type": "NACS / Tesla Supercharger",
+          "powerKw": 120,
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "id": 274059,
+      "title": "EV Green Charger (DEWA) - City Center Me’aisem",
+      "address": "City Centre Me’aisem, Me’aisem",
+      "town": "Me’aisem",
+      "latitude": 25.040493135635145,
+      "longitude": 55.19561613755761,
+      "operator": "DEWA",
+      "access": "Public - Membership Required",
+      "accessConditions": [],
+      "accessComments": null,
+      "status": "Operational",
+      "verifiedAt": "2023-09-06T03:31:00Z",
+      "statusUpdatedAt": "2023-09-06T03:31:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/274059",
+      "connections": [
+        {
+          "type": "Type 2 (Socket Only)",
+          "powerKw": 22,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": 303046,
+      "title": "Tesla Supercharger Dubai - Wadi Al Safa",
+      "address": "Al Habtoor Polo Resort, Wadi Al Safa 5, Dubai",
+      "town": "Dubai",
+      "latitude": 25.0795177,
+      "longitude": 55.3664628,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [],
+      "accessComments": null,
+      "status": "Operational",
+      "verifiedAt": "2024-09-02T01:49:00Z",
+      "statusUpdatedAt": "2024-09-02T01:49:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/303046",
+      "connections": [
+        {
+          "type": "CCS (Type 2)",
+          "powerKw": 250,
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "id": 303048,
+      "title": "Tesla Supercharger Dubai Hills Mall – Storm Coaster",
+      "address": "Dubai Hills Mall, Umm Suqeim Street, Dubai",
+      "town": "Dubai",
+      "latitude": 25.1011944,
+      "longitude": 55.2415,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [],
+      "accessComments": null,
+      "status": "Operational",
+      "verifiedAt": "2024-09-02T01:49:00Z",
+      "statusUpdatedAt": "2024-09-02T01:49:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/303048",
+      "connections": [
+        {
+          "type": "CCS (Type 2)",
+          "powerKw": 250,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": 303049,
+      "title": "Tesla Supercharger Dubai",
+      "address": "V Hotel Dubai, Curio Collection by Hilton, Business Bay, Dubai",
+      "town": "Dubai",
+      "latitude": 25.1845221,
+      "longitude": 55.2542576,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [],
+      "accessComments": null,
+      "status": "Operational",
+      "verifiedAt": "2024-09-02T01:49:00Z",
+      "statusUpdatedAt": "2024-09-02T01:49:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/303049",
+      "connections": [
+        {
+          "type": "CCS (Type 2)",
+          "powerKw": 250,
+          "quantity": 12
+        }
+      ]
+    },
+    {
+      "id": 303050,
+      "title": "Tesla Supercharger Dubai",
+      "address": "Mall of the Emirates, Al Barsha, Dubai",
+      "town": "Dubai",
+      "latitude": 25.116742,
+      "longitude": 55.202845,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [],
+      "accessComments": null,
+      "status": "Operational",
+      "verifiedAt": "2024-09-02T01:49:00Z",
+      "statusUpdatedAt": "2024-09-02T01:49:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/303050",
+      "connections": [
+        {
+          "type": "CCS (Type 2)",
+          "powerKw": 250,
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "id": 303051,
+      "title": "Tesla Supercharger Dubai",
+      "address": "Dubai Urban, Dubai",
+      "town": "Dubai",
+      "latitude": 25.199541,
+      "longitude": 55.283352,
+      "operator": "Tesla (Tesla-only charging)",
+      "access": "Public - Membership Required",
+      "accessConditions": [],
+      "accessComments": null,
+      "status": "Operational",
+      "verifiedAt": "2024-09-02T01:49:00Z",
+      "statusUpdatedAt": "2024-09-02T01:49:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/303051",
+      "connections": [
+        {
+          "type": "CCS (Type 2)",
+          "powerKw": 250,
+          "quantity": 16
+        }
+      ]
+    },
+    {
+      "id": 461409,
+      "title": "Tesla Cybertruck Charge Station",
+      "address": "46JQ+MXC - 12th St - Al Quoz - Al Quoz Industrial Area 2 - Dubai - ОАЭ, Dubai",
+      "town": "Dubai",
+      "latitude": 25.13148207148032,
+      "longitude": 55.24010994868058,
+      "operator": "(Unknown Operator)",
+      "access": "Public - Pay At Location",
+      "accessConditions": [],
+      "accessComments": null,
+      "status": "Operational",
+      "verifiedAt": "2025-09-25T14:59:00Z",
+      "statusUpdatedAt": "2025-09-25T14:59:00Z",
+      "sourceUrl": "https://openchargemap.org/poi/details/461409",
+      "connections": [
+        {
+          "type": "Unknown",
+          "powerKw": 5,
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "path": "/currency/aed-to-pkr/",
+    "title": "AED to PKR Converter & Reference Exchange Rate",
+    "file": "currency/aed-to-pkr/index.html",
+    "tool": "currency"
+  },
+  {
+    "path": "/currency/aed-to-inr/",
+    "title": "AED to INR Converter & Reference Exchange Rate",
+    "file": "currency/aed-to-inr/index.html",
+    "tool": "currency"
+  },
+  {
+    "path": "/currency/aed-to-php/",
+    "title": "AED to PHP Converter & Reference Exchange Rate",
+    "file": "currency/aed-to-php/index.html",
+    "tool": "currency"
+  },
+  {
+    "path": "/air-quality/dubai/",
+    "title": "Dubai Air Quality: PM2.5, PM10 & Pollution Forecast",
+    "file": "air-quality/dubai/index.html",
+    "tool": "air-quality"
+  },
+  {
+    "path": "/air-quality/abu-dhabi/",
+    "title": "Abu Dhabi Air Quality: PM2.5, PM10 & Pollution Forecast",
+    "file": "air-quality/abu-dhabi/index.html",
+    "tool": "air-quality"
+  },
+  {
+    "path": "/parking/dubai-marina/",
+    "title": "Dubai Marina Parking: Fees, Free Hours & Calculator",
+    "file": "parking/dubai-marina/index.html",
+    "tool": "parking"
+  },
+  {
+    "path": "/parking/jbr/",
+    "title": "JBR Parking: Murjan vs The Beach Fees & Calculator",
+    "file": "parking/jbr/index.html",
+    "tool": "parking"
+  },
+  {
+    "path": "/transport/dubai-ev-charging-stations/",
+    "title": "Dubai EV Charging Stations: Dated Directory & DEWA Map",
+    "file": "transport/dubai-ev-charging-stations/index.html",
+    "tool": "ev"
+  }
+]
