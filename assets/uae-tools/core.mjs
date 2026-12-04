@@ -3,7 +3,18 @@ export const AIR_CITIES = {
   dubai: { name: 'Dubai', latitude: 25.2048, longitude: 55.2708 },
   'abu-dhabi': { name: 'Abu Dhabi', latitude: 24.4539, longitude: 54.3773 }
 };
-export const AIR_SCALE = ['Unavailable', 'Good', 'Fair', 'Moderate', 'Poor', 'Very poor'];
+export const US_AQI_BANDS = [
+  { id: 'good', min: 0, max: 50, label: 'Good' },
+  { id: 'moderate', min: 51, max: 100, label: 'Moderate' },
+  { id: 'usg', min: 101, max: 150, label: 'Unhealthy for sensitive groups' },
+  { id: 'unhealthy', min: 151, max: 200, label: 'Unhealthy' },
+  { id: 'very-unhealthy', min: 201, max: 300, label: 'Very unhealthy' },
+  { id: 'hazardous', min: 301, max: 500, label: 'Hazardous' }
+];
+export function usAqiBand(index) {
+  if (!Number.isFinite(index) || index < 0 || index > 500) return null;
+  return US_AQI_BANDS.find(band => Math.round(index) <= band.max) || null;
+}
 
 export function validateRates(rows, now = Date.now()) {
   if (!Array.isArray(rows)) throw new Error('Invalid reference-rate response');
@@ -48,22 +59,25 @@ export function parkingEstimate({ location, hours, weekend = false, validatedHou
     freeHours: validatedHours, capped: location === 'murjan' && total > 200 };
 }
 
-export function validateAirResponse(data, now = Date.now()) {
-  const list = Array.isArray(data?.list) ? data.list : [];
+export function validateXweatherAirResponse(data, now = Date.now()) {
+  if (data?.success !== true || !Array.isArray(data.response)) throw new Error('Air-quality provider unavailable');
   const rows = [];
-  for (const row of list) {
-    const index = row?.main?.aqi;
-    const timestamp = row?.dt;
-    if (!Number.isInteger(index) || index < 1 || index > 5 || !Number.isFinite(timestamp)
-      || timestamp * 1000 < now - 4 * 86400000 || timestamp * 1000 > now + 5 * 86400000) continue;
-    const components = {};
-    for (const key of ['pm2_5', 'pm10', 'no2', 'o3', 'so2', 'co', 'nh3', 'no']) {
-      const value = row.components?.[key];
-      components[key] = typeof value === 'number' && Number.isFinite(value) && value >= 0 ? value : null;
+  for (const record of data.response) {
+    for (const period of Array.isArray(record?.periods) ? record.periods : []) {
+      const band = usAqiBand(period.aqi);
+      const timestamp = period.timestamp;
+      if (!band || period.method !== 'airnow' || !Number.isFinite(timestamp)
+        || timestamp * 1000 < now - 4 * 86400000 || timestamp * 1000 > now + 5 * 86400000) continue;
+      const pollutants = Array.isArray(period.pollutants) ? period.pollutants : [];
+      const components = {};
+      for (const [key, type] of [['pm2_5', 'pm2.5'], ['pm10', 'pm10'], ['no2', 'no2'], ['o3', 'o3'], ['so2', 'so2'], ['co', 'co']]) {
+        const value = pollutants.find(item => item.type === type)?.valueUGM3;
+        components[key] = typeof value === 'number' && Number.isFinite(value) && value >= 0 ? value : null;
+      }
+      rows.push({ timestamp, index: Math.round(period.aqi), categoryId: band.id, label: band.label, components });
     }
-    rows.push({ timestamp, index, label: AIR_SCALE[index], components });
   }
-  if (!rows.length) throw new Error('No usable air-quality readings');
+  if (!rows.length) throw new Error('No usable US EPA AQI readings');
   return rows.sort((a, b) => a.timestamp - b.timestamp);
 }
 

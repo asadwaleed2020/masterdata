@@ -1,10 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { validateRates, convertAmount, transferQuote, parkingEstimate, validateAirResponse, distanceKm, filterChargers } from '../../assets/uae-tools/core.mjs';
+import { validateRates, convertAmount, transferQuote, parkingEstimate, validateXweatherAirResponse, usAqiBand, distanceKm, filterChargers } from '../../assets/uae-tools/core.mjs';
 import { currencyEndpoint, airQualityEndpoint } from '../../lib/uae-traffic-api.mjs';
 
 const today = new Date().toISOString().slice(0, 10);
 const context = (url, env = {}) => ({ request: new Request(url), env });
+const credentials = { XWEATHER_CLIENT_ID: 'test-client-not-real', XWEATHER_CLIENT_SECRET: 'test-secret-not-real' };
+const airResponse = (timestamp, index = 97, pollutants = [{ type: 'pm2.5', valueUGM3: 12 }], method = 'airnow') => ({
+  success: true, error: null, response: [{ periods: [{ timestamp, aqi: index, method, pollutants }] }]
+});
 
 test('currency conversions preserve the rate direction and zero amount', () => {
   assert.equal(convertAmount(1000, 75), 75000);
@@ -53,12 +57,24 @@ test('parking estimates reject unsupported partial hours, durations and location
 });
 test('air-quality category and particle measurements are not fabricated', () => {
   const timestamp = Math.floor(Date.now() / 1000);
-  const row = validateAirResponse({ list: [{ dt: timestamp, main: { aqi: 3 }, components: { pm2_5: 12, pm10: -2, o3: '8' } }] })[0];
+  const row = validateXweatherAirResponse(airResponse(timestamp, 97, [
+    { type: 'pm2.5', valueUGM3: 12 }, { type: 'pm10', valueUGM3: -2 }, { type: 'o3', valuePPB: 8 }
+  ]))[0];
   assert.equal(row.label, 'Moderate');
   assert.equal(row.components.pm2_5, 12);
   assert.equal(row.components.pm10, null);
   assert.equal(row.components.o3, null);
-  assert.throws(() => validateAirResponse({ list: [{ dt: timestamp, main: { aqi: 400 }, components: {} }] }));
+  assert.throws(() => validateXweatherAirResponse(airResponse(timestamp, 501)));
+  assert.throws(() => validateXweatherAirResponse(airResponse(timestamp, 97, [], 'india')));
+  assert.throws(() => validateXweatherAirResponse({ success: false, error: { code: 'invalid_client' } }));
+});
+test('US EPA category boundaries include zero and cannot be confused with a five-point scale', () => {
+  for (const [index, category] of [[0, 'good'], [50, 'good'], [51, 'moderate'], [100, 'moderate'], [101, 'usg'], [150, 'usg'], [151, 'unhealthy'], [200, 'unhealthy'], [201, 'very-unhealthy'], [300, 'very-unhealthy'], [301, 'hazardous'], [500, 'hazardous']]) {
+    assert.equal(usAqiBand(index).id, category);
+  }
+  assert.equal(usAqiBand(-1), null);
+  assert.equal(usAqiBand(501), null);
+  assert.equal(usAqiBand('97'), null);
 });
 test('air endpoint has an honest unavailable state without a key and does not call upstream', async () => {
   let called = false;
@@ -75,26 +91,50 @@ test('unknown cities and prototype names cannot select an upstream location', as
 });
 test('air endpoint returns current data even when only the forecast fails', async () => {
   const timestamp = Math.floor(Date.now() / 1000);
-  const key = 'test-secret-not-real';
   let calls = 0;
-  const response = await airQualityEndpoint(context('https://ionicride.com/api/uae-tools/air-quality?city=dubai', { OPENWEATHER_API_KEY: key }), async url => {
+  const response = await airQualityEndpoint(context('https://ionicride.com/api/uae-tools/air-quality?city=dubai', credentials), async url => {
     calls++;
     const parsed = new URL(url);
-    assert.equal(parsed.hostname, 'api.openweathermap.org');
-    assert.equal(parsed.searchParams.get('appid'), key);
-    if (parsed.pathname.endsWith('/forecast')) return new Response('Unavailable', { status: 503 });
-    return Response.json({ list: [{ dt: timestamp, main: { aqi: 2 }, components: { pm2_5: 5 } }] });
+    assert.equal(parsed.hostname, 'data.api.xweather.com');
+    assert.equal(parsed.searchParams.get('client_id'), credentials.XWEATHER_CLIENT_ID);
+    assert.equal(parsed.searchParams.get('client_secret'), credentials.XWEATHER_CLIENT_SECRET);
+    if (parsed.pathname.includes('/forecasts/')) return new Response('Unavailable', { status: 503 });
+    return Response.json(airResponse(timestamp));
   });
   const body = await response.text();
   assert.equal(response.status, 200);
   assert.equal(calls, 2);
-  assert.equal(body.includes(key), false);
+  assert.equal(body.includes(credentials.XWEATHER_CLIENT_ID), false);
+  assert.equal(body.includes(credentials.XWEATHER_CLIENT_SECRET), false);
   assert.equal(JSON.parse(body).forecast.length, 0);
-  assert.equal(JSON.parse(body).current.label, 'Fair');
+  assert.equal(JSON.parse(body).current.label, 'Moderate');
+  assert.equal(JSON.parse(body).scale, 'us-epa-aqi');
 });
 test('a stale current reading cannot be displayed as current', async () => {
-  const response = await airQualityEndpoint(context('https://ionicride.com/api/uae-tools/air-quality?city=abu-dhabi', { OPENWEATHER_API_KEY: 'test-key' }), async () => Response.json({ list: [{ dt: Math.floor(Date.now() / 1000) - 7 * 3600, main: { aqi: 1 }, components: {} }] }));
+  const response = await airQualityEndpoint(context('https://ionicride.com/api/uae-tools/air-quality?city=abu-dhabi', credentials), async () => Response.json(airResponse(Math.floor(Date.now() / 1000) - 7 * 3600)));
   assert.equal(response.status, 503);
+});
+test('both Xweather credential fields are required before an upstream request', async () => {
+  for (const env of [{ XWEATHER_CLIENT_ID: credentials.XWEATHER_CLIENT_ID }, { XWEATHER_CLIENT_SECRET: credentials.XWEATHER_CLIENT_SECRET }]) {
+    const response = await airQualityEndpoint(context('https://ionicride.com/api/uae-tools/air-quality?city=dubai', env), () => { throw Error('should not call'); });
+    assert.equal(response.status, 503);
+  }
+});
+test('hourly forecasts are normalized separately and retain requested city coordinates', async () => {
+  const timestamp = Math.floor(Date.now() / 1000);
+  const response = await airQualityEndpoint(context('https://ionicride.com/api/uae-tools/air-quality?city=abu-dhabi', credentials), async url => {
+    const parsed = new URL(url);
+    assert.match(parsed.pathname, /24\.4539,54\.3773$/);
+    const forecast = parsed.pathname.includes('/forecasts/');
+    if (forecast) { assert.equal(parsed.searchParams.get('filter'), '1hr'); assert.equal(parsed.searchParams.get('limit'), '25'); }
+    return Response.json(airResponse(timestamp + (forecast ? 3600 : 0), forecast ? 120 : 80));
+  });
+  const body = await response.json();
+  assert.equal(response.status, 200);
+  assert.equal(body.city, 'abu-dhabi');
+  assert.equal(body.current.index, 80);
+  assert.equal(body.forecast[0].categoryId, 'usg');
+  assert.match(response.headers.get('cache-control'), /s-maxage=3600/);
 });
 test('currency endpoint validates upstream data and returns attribution', async () => {
   const response = await currencyEndpoint(context('https://ionicride.com/api/uae-tools/currency'), async url => {

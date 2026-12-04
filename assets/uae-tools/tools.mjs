@@ -1,4 +1,4 @@
-import { validateRates, convertAmount, transferQuote, parkingEstimate, distanceKm, filterChargers, AIR_SCALE } from './core.mjs';
+import { validateRates, convertAmount, transferQuote, parkingEstimate, distanceKm, filterChargers, usAqiBand } from './core.mjs';
 
 const $ = id => document.getElementById(id);
 const format = (value, digits = 2) => new Intl.NumberFormat('en-AE', {
@@ -187,29 +187,29 @@ async function airQualityTool() {
     $('air-status').textContent = 'Checking city-centre readings…';
     try {
       const data = await getJson(`/api/uae-tools/air-quality?city=${city}`);
-      if (data.city !== city || !Number.isInteger(data.current?.index) || data.current.index < 1 || data.current.index > 5
+      if (data.city !== city || data.scale !== 'us-epa-aqi' || !usAqiBand(data.current?.index)
         || !Number.isFinite(data.current.timestamp) || Math.abs(data.current.timestamp * 1000 - Date.now()) > 6 * 3600000) throw new Error('Invalid readings');
       $('air-value').textContent = data.current.index;
-      $('air-label').textContent = AIR_SCALE[data.current.index];
+      $('air-label').textContent = usAqiBand(data.current.index).label;
       $('air-reading-time').textContent = `Data time: ${localTime(data.current.timestamp * 1000)} GST (UTC+4)`;
-      $('air-status').textContent = 'Latest available city-centre model data';
+      $('air-status').textContent = 'Latest available city-centre data · Vaisala Xweather';
       $('air-unavailable').hidden = true;
       for (const key of ['pm2_5', 'pm10', 'no2', 'o3']) {
         const value = data.current.components?.[key];
         $('pollutant-' + key).textContent = typeof value === 'number' && Number.isFinite(value) && value >= 0 ? format(value, 1) : 'Unavailable';
       }
-      document.querySelectorAll('[data-air-index]').forEach(item => {
-        const selected = Number(item.dataset.airIndex) === data.current.index;
+      document.querySelectorAll('[data-aqi-band]').forEach(item => {
+        const selected = item.dataset.aqiBand === usAqiBand(data.current.index).id;
         item.classList.toggle('active', selected);
         if (selected) item.setAttribute('aria-current', 'true'); else item.removeAttribute('aria-current');
       });
-      const forecast = (Array.isArray(data.forecast) ? data.forecast : []).filter(row => Number.isInteger(row.index)
-        && row.index >= 1 && row.index <= 5 && Number.isFinite(row.timestamp) && row.timestamp > data.current.timestamp)
+      const forecast = (Array.isArray(data.forecast) ? data.forecast : []).filter(row => usAqiBand(row.index)
+        && Number.isFinite(row.timestamp) && row.timestamp > data.current.timestamp)
         .filter((_, index) => index % 3 === 0).slice(0, 8);
       $('air-forecast').replaceChildren();
       for (const row of forecast) {
         const item = node('div', 'forecast-item');
-        item.append(node('span', '', localTime(row.timestamp * 1000)), node('strong', '', row.index), node('span', 'small', AIR_SCALE[row.index]));
+        item.append(node('span', '', localTime(row.timestamp * 1000)), node('strong', '', row.index), node('span', 'small', usAqiBand(row.index).label));
         $('air-forecast').append(item);
       }
       $('forecast-status').textContent = forecast.length ? 'Selected forecast times in Gulf Standard Time. Forecasts may change.' : 'Forecast temporarily unavailable; the current reading is shown above.';
@@ -219,7 +219,7 @@ async function airQualityTool() {
       $('air-status').textContent = 'Current data unavailable'; $('air-unavailable').hidden = false;
       $('air-forecast').replaceChildren(); $('forecast-status').textContent = 'Forecast unavailable.';
       for (const key of ['pm2_5', 'pm10', 'no2', 'o3']) $('pollutant-' + key).textContent = '—';
-      document.querySelectorAll('[data-air-index]').forEach(item => { item.classList.remove('active'); item.removeAttribute('aria-current'); });
+      document.querySelectorAll('[data-aqi-band]').forEach(item => { item.classList.remove('active'); item.removeAttribute('aria-current'); });
     } finally { $('refresh-air').disabled = false; }
   }
   $('refresh-air').addEventListener('click', refresh);
