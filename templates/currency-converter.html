@@ -1,0 +1,22 @@
+<section class="section grid columns" id="tool">
+<div class="panel dark"><span class="eyebrow">One converter. Any supported pair.</span><h2>Convert your money</h2>
+<form id="all-currency-form"><div class="fields">
+<label class="full" for="amount">Amount<input class="amount-input" id="amount" type="number" value="1000" min="0" max="1000000000000" step="any" inputmode="decimal" required></label>
+<label for="currency-from">From<select id="currency-from" disabled><option value="AED">AED — UAE dirham</option></select></label>
+<label for="currency-to">To<select id="currency-to" disabled><option value="USD">USD — US dollar</option></select></label></div>
+<div class="presets"><button class="preset" type="button" id="swap-currencies" disabled>Swap currencies</button><button class="preset" type="button" data-amount-preset="100">100</button><button class="preset" type="button" data-amount-preset="1000">1,000</button><button class="preset" type="button" data-amount-preset="5000">5,000</button></div></form>
+<div class="result" aria-live="polite"><span id="conversion-label">Converted amount</span><strong class="total" id="conversion-total">—</strong><span id="conversion-rate">Loading the daily feed…</span><span id="inverse-rate"></span></div>
+<p class="small">Reference conversion before exchange margins or transfer fees. Your bank or exchange house may quote a different amount.</p></div>
+<div class="panel"><span class="eyebrow">Worldwide currencies</span><h2><span id="currency-count">Supported</span> currencies, one place</h2>
+<p>Choose both currencies above: AED, USD, EUR, GBP, INR, PKR, PHP and every other currency supported by the current feed. You can convert between two foreign currencies too.</p>
+<p id="currency-status" role="status">Loading the latest available daily exchange rates…</p>
+<p id="conversion-date" class="small"></p><p id="next-update" class="small"></p>
+<button class="action" type="button" id="refresh-currency">Refresh daily rates</button>
+<p class="small">Rates update once a day. This page checks again when the next update is due while it is open, and on your next visit.</p>
+<p class="small"><a href="https://www.exchangerate-api.com">Rates By Exchange Rate API</a> · Provider timestamps shown in UAE time.</p></div></section>
+<section class="panel section" id="rates"><div class="section-heading"><h2>Daily currency rates</h2></div>
+<p>Compare every supported currency against 1 <strong id="table-base">AED</strong>. Change “From” to change the table’s base currency.</p>
+<label for="currency-search">Find a currency by name or code<input id="currency-search" type="search" placeholder="For example: euro, dollar, INR" autocomplete="off"></label>
+<p class="small" id="table-status" role="status">Waiting for daily reference rates.</p>
+<div class="table-wrap" style="max-height:560px;overflow:auto"><table><caption>Daily reference conversions for the selected base currency</caption><thead><tr><th scope="col">Currency</th><th scope="col">Per 1 base unit</th><th scope="col">1 currency unit in base</th></tr></thead><tbody id="currency-table"></tbody></table></div></section>
+<section class="panel section prose" id="guide"><h2>How to use the daily converter</h2><ol><li>Enter your amount and choose the currency you have.</li><li>Choose the currency you want. Use Swap currencies to reverse the same pair.</li><li>Check the provider’s update time, then compare your actual bank or exchange-house quote.</li></ol><p>The result uses one daily reference table. The rate for any pair is calculated by dividing its destination rate by its source rate, so AED does not have to be one of your selected currencies.</p><h3>Daily rates and saved rates</h3><p>“Daily” describes the provider’s update schedule, rather than a price changing every second. A recent browser-saved feed may be used during a connection problem, with its date and status visible. Rates older than 48 hours are not used. No sample conversion is presented as current data.</p></section>

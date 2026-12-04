@@ -1,21 +1,9 @@
 [
   {
-    "path": "/currency/aed-to-pkr/",
-    "title": "AED to PKR Converter & Reference Exchange Rate",
-    "file": "currency/aed-to-pkr/index.html",
-    "tool": "currency"
-  },
-  {
-    "path": "/currency/aed-to-inr/",
-    "title": "AED to INR Converter & Reference Exchange Rate",
-    "file": "currency/aed-to-inr/index.html",
-    "tool": "currency"
-  },
-  {
-    "path": "/currency/aed-to-php/",
-    "title": "AED to PHP Converter & Reference Exchange Rate",
-    "file": "currency/aed-to-php/index.html",
-    "tool": "currency"
+    "path": "/currency/",
+    "title": "Currency Converter: All Supported Currencies & Daily Rates",
+    "file": "currency/index.html",
+    "tool": "all-currencies"
   },
   {
     "path": "/air-quality/dubai/",
@@ -46,5 +34,17 @@
     "title": "Dubai EV Charging Stations: Dated Directory & DEWA Map",
     "file": "transport/dubai-ev-charging-stations/index.html",
     "tool": "ev"
+  },
+  {
+    "path": "/parking/",
+    "title": "UAE Parking: 50 Malls, Airports, Fees & Lost Car Help",
+    "file": "parking/index.html",
+    "tool": "parking-directory"
+  },
+  {
+    "path": "/marine/",
+    "title": "UAE Tides, Marine Weather & Fishing Trip Planner",
+    "file": "marine/index.html",
+    "tool": "marine"
   }
 ]

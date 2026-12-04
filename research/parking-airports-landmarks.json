@@ -1,0 +1,607 @@
+[
+  {
+    "id": "dxb",
+    "name": "Dubai International Airport (DXB)",
+    "emirate": "Dubai",
+    "area": "Terminals 1, 2 and 3",
+    "type": "Airport",
+    "parkingSummary": "Terminal-specific paid parking: T1 and T2 each have Premium A and Economy B; T3 uses an all-levels tariff. Select the correct terminal and car park.",
+    "parkingHours": null,
+    "venueHours": null,
+    "freeAllowance": "Guests with physical impairments: two complimentary hours at all DXB terminals. No general free-parking allowance is stated on the tariff page.",
+    "tariffs": [
+      {
+        "label": "T1 Premium A",
+        "price": "AED: 5 min 5; 15 min 15; 30 min 30; up to 2h 40; 3h 55; 4h 65; 1 day 125; additional day 100."
+      },
+      {
+        "label": "T1 Economy B",
+        "price": "AED: 1h 25; 2h 30; 3h 35; 4h 45; 1 day 85; additional day 75."
+      },
+      {
+        "label": "T2 Premium A",
+        "price": "AED: 1h 30; 2h 40; 3h 55; 4h 65; 1 day 125; additional day 100."
+      },
+      {
+        "label": "T2 Economy B",
+        "price": "AED: 1h 15; 2h 20; 3h 25; 4h 30; 1 day 70; additional day 50."
+      },
+      {
+        "label": "T3 All Levels",
+        "price": "AED: 5 min 5; 15 min 15; 30 min 30; up to 2h 40; 3h 55; 4h 65; 1 day 125; additional day 100."
+      }
+    ],
+    "lostCarHelp": "Call the Dubai Airports Contact Centre and ask to be connected to parking assistance/security. Provide the terminal, car park and vehicle plate. A dedicated find-my-car system was not identified in the checked official pages.",
+    "helpPoint": null,
+    "phone": "+971 4 224 5555",
+    "contactLabel": "Dubai Airports Contact Centre, available 24/7; general assistance",
+    "officialUrl": "https://dubaiairports.ae/transport/car-parking",
+    "mapQuery": "Dubai International Airport DXB terminal parking",
+    "sources": [
+      {
+        "url": "https://dubaiairports.ae/transport/car-parking",
+        "title": "Car Parking at DXB | Fees & Terminal Options"
+      },
+      {
+        "url": "https://dubaiairports.ae/transport-options",
+        "title": "Accessible Transport at DXB | Parking & Taxis"
+      },
+      {
+        "url": "https://dubaiairports.ae/contact-information",
+        "title": "Contact information - DXB"
+      }
+    ],
+    "checkedOn": "2026-12-04",
+    "notes": "Parking operating hours are not separately published in the checked pages. Payment: ticket QR code, pay station or eligible Salik deduction. Walks: T1 A 2–3/B 7–9 min; T2 A 3–5/B 10–12 min; T3 2–3 min."
+  },
+  {
+    "id": "dwc",
+    "name": "Al Maktoum International Airport (DWC)",
+    "emirate": "Dubai",
+    "area": "Dubai World Central",
+    "type": "Airport",
+    "parkingSummary": "Airport parking is free for all guests, including People of Determination. For pick-ups, use the car park; the Departures drop-off has a stopping time limit.",
+    "parkingHours": null,
+    "venueHours": null,
+    "freeAllowance": "Free parking for all guests; a maximum free-stay duration is not published in the checked FAQ.",
+    "tariffs": [
+      {
+        "label": "Guest car park",
+        "price": "Free"
+      }
+    ],
+    "lostCarHelp": "Contact Dubai Airports guest assistance and ask them to contact parking/security to help locate the vehicle. Provide its plate and last known parking area. A dedicated find-my-car system was not identified in the checked official pages.",
+    "helpPoint": null,
+    "phone": "+971 4 224 5555",
+    "contactLabel": "Dubai Airports Contact Centre; general assistance",
+    "officialUrl": "https://dwc.dubaiairports.ae/faqs",
+    "mapQuery": "Al Maktoum International Airport DWC car park",
+    "sources": [
+      {
+        "url": "https://dwc.dubaiairports.ae/faqs",
+        "title": "FAQs - DWC"
+      },
+      {
+        "url": "https://dwc.dubaiairports.ae/contact-information",
+        "title": "Contact information - DWC"
+      }
+    ],
+    "checkedOn": "2026-12-04",
+    "notes": "Separate parking operating hours and a maximum permitted stay were not published in the checked pages; confirm long stays."
+  },
+  {
+    "id": "auh",
+    "name": "Zayed International Airport (AUH)",
+    "emirate": "Abu Dhabi",
+    "area": "Airport terminal / Short Stay and Long Stay parking",
+    "type": "Airport",
+    "parkingSummary": "Short Stay is beside the terminal; Long Stay requires advance booking. Official drive-up content exposes only the first 30 minutes, so longer drive-up rates need confirmation. Prestige Valet is separately priced.",
+    "parkingHours": "Short Stay parking open 24 hours; Prestige Valet operates 24/7.",
+    "venueHours": null,
+    "freeAllowance": "Drive-up: first 10 minutes free. Accessible-parking section states the first 3 hours complimentary, then normal rates; confirm eligibility/validation with airport staff.",
+    "tariffs": [
+      {
+        "label": "Short Stay drive-up",
+        "price": "0–10 min free; 11–15 min AED10; 16–30 min AED25. Longer-stay drive-up schedule: not retrievable; confirm."
+      },
+      {
+        "label": "Long Stay, pre-booked",
+        "price": "2–3 days AED225; 4–7 days AED325; 8–14 days AED400; each additional day 15–30 AED50/day."
+      },
+      {
+        "label": "Prestige Valet",
+        "price": "Up to 30 min AED40; 1h or 2h AED50; 3h AED70; up to 4h AED85; over 4h–24h AED145; additional day AED120, maximum 30 days."
+      }
+    ],
+    "lostCarHelp": "Ask official airport guest services to contact the parking team/security. The phone below is the airport operator's general contact, not a dedicated lost-car line. For valet-held vehicles use the Prestige Valet team at Departures Gate 2 (+971 50 374 7664 or +971 2 812 1318). A find-my-car kiosk was not identified in the checked official pages.",
+    "helpPoint": "Prestige Valet handover/collection area: Departures curbside, Gate 2 (valet customers).",
+    "phone": "+971 2 505 5000",
+    "contactLabel": "Abu Dhabi Airports general contact; ask for AUH parking assistance",
+    "officialUrl": "https://www.zayedinternationalairport.ae/parking-and-transport/parking/pre-book-parking",
+    "mapQuery": "Zayed International Airport AUH Short Stay parking",
+    "sources": [
+      {
+        "url": "https://www.zayedinternationalairport.ae/parking-and-transport/parking/pre-book-parking",
+        "title": "Parking"
+      },
+      {
+        "url": "https://www.zayedinternationalairport.ae/en/parking-and-transport/parking/valet-parking",
+        "title": "Prestige Valet Parking"
+      },
+      {
+        "url": "https://www.adairports.ae/en/our-expertise/zayed-international",
+        "title": "Zayed International Airport"
+      }
+    ],
+    "checkedOn": "2026-12-04",
+    "notes": "The official View full schedule link returned the same partially loaded page; no unsupported 1h/24h self-parking figures have been added. Valet fees include 5% VAT and applicable bank charges. Contact is general operator assistance."
+  },
+  {
+    "id": "shj",
+    "name": "Sharjah Airport (SHJ)",
+    "emirate": "Sharjah",
+    "area": "Arrival and Departure car parks",
+    "type": "Airport",
+    "parkingSummary": "Choose Short Term or Long Term Arrival/Departure parking. Long Term has a different daily tariff and is intended for stays up to 30 days.",
+    "parkingHours": null,
+    "venueHours": null,
+    "freeAllowance": "People of Determination receive 2 complimentary hours in all car parks; validate via parking customer service. After payment there is a 10-minute exit grace period (not an arrival free allowance).",
+    "tariffs": [
+      {
+        "label": "Short Term Arrival / Departure",
+        "price": "1h AED16; 2h AED27; 3h AED38; 4h AED49; each additional hour/part AED11; from day 2 AED200/day or part."
+      },
+      {
+        "label": "Long Term Arrival / Departure",
+        "price": "1h AED16; 2h AED27; 3h AED38; 4h AED49; 4h01m–24h/part AED95; each subsequent day/part AED95."
+      },
+      {
+        "label": "Lost ticket / overstay penalties",
+        "price": "Lost ticket AED200 plus parking; exceeding 30 days AED2,000 plus parking."
+      }
+    ],
+    "lostCarHelp": "Call the officially listed parking customer service (Mawgif) and ask for assistance locating the vehicle or coordination with parking/security. Provide the plate, arrival/departure side and approximate arrival time. A dedicated find-my-car system was not identified in the checked official page.",
+    "helpPoint": "Payment booths are in all car parks; their published purpose is payment, not a dedicated vehicle-location service.",
+    "phone": "+971 55 110 9182",
+    "contactLabel": "Mawgif parking customer service, published by Sharjah Airport",
+    "officialUrl": "https://www.sharjahairport.ae/en/traveller/to-and-from-the-airport/car-parking/",
+    "mapQuery": "Sharjah Airport SHJ Arrival Departure parking",
+    "sources": [
+      {
+        "url": "https://www.sharjahairport.ae/en/traveller/to-and-from-the-airport/car-parking/",
+        "title": "Car Parking – Sharjah Airport"
+      }
+    ],
+    "checkedOn": "2026-12-04",
+    "notes": "Tariffs include VAT. Parking opening hours are not separately published in the checked page. Online booking and ticket QR Scan to Pay are available."
+  },
+  {
+    "id": "rkt",
+    "name": "Ras Al Khaimah International Airport (RKT)",
+    "emirate": "Ras Al Khaimah",
+    "area": "Airport Short-Term and Long-Term parking",
+    "type": "Airport",
+    "parkingSummary": "The current airport page publishes paid short-term parking and PARKONIC long-term smart parking. Official airport and operator pages disagree on the up-to-one-hour charge; confirm the applicable lot/signage.",
+    "parkingHours": "Charges apply 24 hours daily, seven days a week, including public holidays.",
+    "venueHours": null,
+    "freeAllowance": "Short-term: first 10 minutes free.",
+    "tariffs": [
+      {
+        "label": "Short-Term, airport-published",
+        "price": "Up to 30 min AED20; up to 1h AED50; 1h–5h AED25/hour or part; beyond 5h AED10/hour or part."
+      },
+      {
+        "label": "Conflicting operator up-to-1h rate",
+        "price": "PARKONIC publishes AED30 up to 1h and AED200 over 24h; airport publishes AED50 up to 1h. Confirm before parking."
+      },
+      {
+        "label": "Long-Term, airport-published",
+        "price": "1–5 days AED100; over 5–9 days AED200; from day 10 AED200 plus AED30 per extra day, VAT inclusive."
+      }
+    ],
+    "lostCarHelp": "Contact PARKONIC support and ask for parking assistance or coordination with airport staff/security to locate the vehicle. Have the vehicle plate and parking dates ready. Ticketless payment is not evidence of a guest find-my-car service; no such kiosk was identified in the checked official pages.",
+    "helpPoint": null,
+    "phone": "800 72756642",
+    "contactLabel": "PARKONIC parking support (800-PARKONIC)",
+    "officialUrl": "https://www.rakairport.com/parking/",
+    "mapQuery": "Ras Al Khaimah International Airport RKT parking",
+    "sources": [
+      {
+        "url": "https://www.rakairport.com/parking/",
+        "title": "Parking | Ras Al Khaimah International Airport"
+      },
+      {
+        "url": "https://www.parkonic.com/index.php/terms-ras-al-kaimah-airport",
+        "title": "Ras Al Khaimah International Airport | PARKONIC Terms of Use"
+      }
+    ],
+    "checkedOn": "2026-12-04",
+    "notes": "Material tariff conflict: airport AED50 versus operator AED30 for up to 1h. Older official airport pages still indexed as free parking conflict with the current detailed page. Long-term uses licence-plate recognition with Salik/QR/PARKONIC payment. Confirm current rate at entry."
+  },
+  {
+    "id": "dwtc",
+    "name": "Dubai World Trade Centre",
+    "emirate": "Dubai",
+    "area": "Trade Centre / Sheikh Zayed Road",
+    "type": "Landmark",
+    "parkingSummary": "DWTC offers several parking categories. The current linked September 2026 map lists paid rates by car park; the getting-here page also mentions free options without identifying them.",
+    "parkingHours": null,
+    "venueHours": "Varies by event; consult the official event listing.",
+    "freeAllowance": "Getting-here page states two free car parks but does not name them; confirm availability for the event. Do not assume a paid lot is free.",
+    "tariffs": [
+      {
+        "label": "Al Mustaqbal Street / Za'abeel Plaza",
+        "price": "AED5 for first 2h; AED5 each additional hour."
+      },
+      {
+        "label": "Happiness Street / Multi-Storey",
+        "price": "AED10/hour."
+      },
+      {
+        "label": "Exhibition Street / One Central Premium",
+        "price": "AED15 for first hour (Exhibition Street) or first 2h (One Central Premium); AED10 each additional hour."
+      },
+      {
+        "label": "One Central Regular",
+        "price": "AED10/hour."
+      },
+      {
+        "label": "Exhibition Plaza / Convention Gate",
+        "price": "AED25/hour."
+      },
+      {
+        "label": "Arena Plaza Valet",
+        "price": "AED150 first hour; AED50 each additional hour."
+      }
+    ],
+    "lostCarHelp": "Call DWTC Parking assistance and ask for help locating the vehicle or coordination with parking/security. The official app shows availability, routes to car parks and payment; a vehicle-locator kiosk was not identified in the checked official sources.",
+    "helpPoint": null,
+    "phone": "+971 4 306 4444",
+    "contactLabel": "DWTC Parking assistance, published on the official parking payment page",
+    "officialUrl": "https://dwtc.com/en/getting-here/",
+    "mapQuery": "Dubai World Trade Centre parking",
+    "sources": [
+      {
+        "url": "https://dwtc.com/en/getting-here/",
+        "title": "Dubai World Trade Centre - Getting Here"
+      },
+      {
+        "url": "https://media.dwtc.com/DWTC-Parking-Map-2026-Downloaded-Map-v2.pdf",
+        "title": "DWTC Parking Map 2026, Version 02 September 2026"
+      },
+      {
+        "url": "https://parking.dwtc.com/",
+        "title": "Future Car Park Pay - Visitor Parking"
+      },
+      {
+        "url": "https://www.dwtc.com/en/events/",
+        "title": "Dubai World Trade Centre - What's On"
+      }
+    ],
+    "checkedOn": "2026-12-04",
+    "notes": "Map tariffs were visually checked on the PDF. Separate parking operating hours were not found. Event instructions and entrance tariff boards should be checked; free-lot names are not published on the getting-here page."
+  },
+  {
+    "id": "difc-gate-district",
+    "name": "DIFC Gate District — PARKONIC visitor parking",
+    "emirate": "Dubai",
+    "area": "DIFC Gate District",
+    "type": "Landmark",
+    "parkingSummary": "Gate District visitor parking is managed by PARKONIC using a ticketless, barrier-free system integrated with Salik. Official DIFC pages and PARKONIC publish conflicting weekday-evening rules; confirm the posted tariff.",
+    "parkingHours": "Visitor parking open 24/7.",
+    "venueHours": "Gate District is open 24/7; individual businesses have their own hours.",
+    "freeAllowance": "First hour free, single trip per day according to PARKONIC; re-entry does not receive another free hour.",
+    "tariffs": [
+      {
+        "label": "Gate District visitor parking — DIFC page",
+        "price": "Monday–Friday: AED25/additional hour; Saturday–Sunday: AED20/additional hour, after first free hour. Part-hours count as full hours; VAT included."
+      },
+      {
+        "label": "Conflicting PARKONIC evening rate",
+        "price": "Operator lists AED25/hour Monday–Friday 06:00–18:00 and AED20/hour 18:00–06:00; weekend wording is ambiguous. Confirm at entry."
+      },
+      {
+        "label": "Conflicting Gate District location FAQ",
+        "price": "DIFC location FAQ says weekday parking is free 18:00–06:00, unlike the general DIFC parking page and operator terms. Confirm at entry."
+      },
+      {
+        "label": "Standard visitor valet",
+        "price": "AED30 first hour and each additional hour; first 3h complimentary with validation from participating retailers/restaurants."
+      }
+    ],
+    "lostCarHelp": "Contact PARKONIC support and ask for assistance locating the car or coordination with onsite parking/security. No guest vehicle-locator kiosk was identified in the checked official pages.",
+    "helpPoint": null,
+    "phone": "800 72756642",
+    "contactLabel": "PARKONIC operator support (800-PARKONIC); DIFC-specific email parking.difc@parkonic.ae",
+    "officialUrl": "https://www.difc.com/experience/get-to-difc",
+    "mapQuery": "DIFC Gate District visitor parking",
+    "sources": [
+      {
+        "url": "https://www.difc.com/experience/get-to-difc",
+        "title": "Get to DIFC – Location, Parking & Transport Guide | DIFC"
+      },
+      {
+        "url": "https://www.parkonic.com/terms-difc-gate-district",
+        "title": "DIFC - Gate District | PARKONIC Terms of Use"
+      },
+      {
+        "url": "https://www.difc.com/experience/our-locations/gate-district",
+        "title": "Dining, Shopping & More at The Gate District Dubai | DIFC"
+      }
+    ],
+    "checkedOn": "2026-12-04",
+    "notes": "Scope is Gate District only; other DIFC locations have separate rules. Three conflicting evening rules: DIFC general parking page states weekday AED25/hour; Gate District location FAQ says weekdays 18:00–06:00 free; PARKONIC says AED20/hour evenings. Operator weekend wording is also ambiguous. Confirm signage/operator; no evening rule is presented as settled. Valet has separate hours and VIP tariffs."
+  },
+  {
+    "id": "museum-of-the-future",
+    "name": "Museum of the Future",
+    "emirate": "Dubai",
+    "area": "Sheikh Zayed Road",
+    "type": "Landmark",
+    "parkingSummary": "Museum exhibitions are temporarily closed for renewal. PARKONIC still publishes paid self-parking at AED20/hour, but parking access during the closure needs confirmation.",
+    "parkingHours": "PARKONIC states parking closes at 21:30; opening time is not published. Confirm access during the temporary museum closure.",
+    "venueHours": "Temporarily closed to visitors from September 2026; official reopening expected in Q1 2027. Selected events/services may continue.",
+    "freeAllowance": null,
+    "tariffs": [
+      {
+        "label": "PARKONIC self-parking",
+        "price": "AED20/hour, Monday–Sunday including public holidays."
+      }
+    ],
+    "lostCarHelp": "Contact PARKONIC parking support and ask for assistance locating the car or coordination with onsite staff/security. Museum general enquiries: 800 2071, 10:00–18:00 daily. A dedicated find-my-car kiosk was not identified in the checked official sources.",
+    "helpPoint": null,
+    "phone": "800 72756642",
+    "contactLabel": "PARKONIC parking support (800-PARKONIC)",
+    "officialUrl": "https://museumofthefuture.ae/en/get-help",
+    "mapQuery": "Museum of the Future parking Dubai",
+    "sources": [
+      {
+        "url": "https://museumofthefuture.ae/en/get-help",
+        "title": "Get Help: Museum of the Future Information and FAQs"
+      },
+      {
+        "url": "https://www.parkonic.com/terms-museum-of-the-future",
+        "title": "Museum of the Future | PARKONIC Terms of Use"
+      },
+      {
+        "url": "https://museumofthefuture.ae/en/contact-us",
+        "title": "Contact Us: Museum of The Future Contact Number & Details"
+      }
+    ],
+    "checkedOn": "2026-12-04",
+    "notes": "Do not show historic regular museum opening hours as current. Parking free allowance is not published in the checked operator terms. Ticketless payment by QR/Salik/PARKONIC+; no cash or parking payment machines at this location."
+  },
+  {
+    "id": "dubai-frame",
+    "name": "Dubai Frame",
+    "emirate": "Dubai",
+    "area": "Zabeel Park, Gate 4",
+    "type": "Landmark",
+    "parkingSummary": "The official site confirms the Gate 4 location but does not publish a parking tariff, free allowance or parking operating hours in the checked visitor/contact pages. Confirm the applicable parking area and charges.",
+    "parkingHours": null,
+    "venueHours": "08:00–21:00 daily; timings may change during Ramadan, holidays and public holidays.",
+    "freeAllowance": null,
+    "tariffs": [],
+    "lostCarHelp": "Contact the official Dubai Municipality/Dubai Frame contact centre and ask for help reaching onsite guest services or parking/security. Provide the vehicle plate and parking location. A dedicated find-my-car service was not identified in the checked official pages.",
+    "helpPoint": null,
+    "phone": "800 900",
+    "contactLabel": "Dubai Municipality / Dubai Frame Contact Centre, 24/7; general assistance",
+    "officialUrl": "https://dubaiframe.ae/en/plan-your-visit",
+    "mapQuery": "Dubai Frame Zabeel Park Gate 4 parking",
+    "sources": [
+      {
+        "url": "https://dubaiframe.ae/en/plan-your-visit",
+        "title": "Dubai Frame | plan your visit"
+      },
+      {
+        "url": "https://dubaiframe.ae/en/contact-us",
+        "title": "Dubai Frame | Contact Us"
+      }
+    ],
+    "checkedOn": "2026-12-04",
+    "notes": "Unknown parking fees are not a claim that no parking exists. Venue opening hours must not be used as parking hours."
+  },
+  {
+    "id": "global-village",
+    "name": "Global Village",
+    "emirate": "Dubai",
+    "area": "Global Village",
+    "type": "Landmark",
+    "parkingSummary": "Free zones P1, P3 and P5 are published; P7–P11 open on weekends, public holidays and busy days. Paid and VIP zones are separate choices.",
+    "parkingHours": null,
+    "venueHours": "Season 31: 14 October 2026–May 2027. Sun–Wed 16:00–00:00; Thu–Sat 16:00–01:00. Tuesdays reserved for ladies/families except official public holidays.",
+    "freeAllowance": "P1, P3, P5 free; P7–P11 free when opened. VIP pack holders receive complimentary VIP access.",
+    "tariffs": [
+      {
+        "label": "Published free zones",
+        "price": "Free"
+      },
+      {
+        "label": "Paid Parking",
+        "price": "AED120/day, weekdays and weekends."
+      },
+      {
+        "label": "Paid Parking 2, near Happiness Gate",
+        "price": "AED75/day."
+      },
+      {
+        "label": "VIP Parking",
+        "price": "AED200/day; complimentary for VIP pack holders."
+      }
+    ],
+    "lostCarHelp": "The official Global Village app includes navigation back to the zone where the car was parked. For further assistance call Guest Services and ask them to contact parking/security; give the plate and zone if known.",
+    "helpPoint": "Official app parking-zone navigation. Information desks are listed; Lost & Found is near Gate of the World (for lost belongings, not a dedicated vehicle-locator desk).",
+    "phone": "+971 4 362 4114",
+    "contactLabel": "Global Village Guest Services; Lost & Found separately +971 4 567 5055",
+    "officialUrl": "https://www.globalvillage.ae/en/plan-your-visit",
+    "mapQuery": "Global Village Dubai parking",
+    "sources": [
+      {
+        "url": "https://www.globalvillage.ae/en/plan-your-visit",
+        "title": "Plan Your Visit | Global Village"
+      },
+      {
+        "url": "https://www.globalvillage.ae/en/parking-at-globalvillage",
+        "title": "Parking at Global Village"
+      },
+      {
+        "url": "https://www.globalvillage.ae/en/contact-us",
+        "title": "Contact Us | Global Village"
+      }
+    ],
+    "checkedOn": "2026-12-04",
+    "notes": "Separate car-park opening/closing hours are not published in the checked sources; the season's park hours are venue hours. Some plan-page POD address content appears unrelated; it has not been used."
+  },
+  {
+    "id": "expo-city-dubai",
+    "name": "Expo City Dubai",
+    "emirate": "Dubai",
+    "area": "Expo Road (E77)",
+    "type": "Landmark",
+    "parkingSummary": "Official getting-here information states parking is free for all visitors; follow signs to the nearest car park. Dedicated spaces for People of Determination are near main entrances.",
+    "parkingHours": null,
+    "venueHours": "The city is open 24/7; individual attractions and events have their own hours.",
+    "freeAllowance": "Free visitor parking; no duration limit is published in the checked getting-here information.",
+    "tariffs": [
+      {
+        "label": "Visitor parking",
+        "price": "Free"
+      }
+    ],
+    "lostCarHelp": "Contact Expo City visitor support and ask them to contact parking/security for help locating the vehicle. Give the plate and car park/entrance if known. A dedicated find-my-car system was not identified in the checked official pages.",
+    "helpPoint": null,
+    "phone": "800 39762489",
+    "contactLabel": "Expo City Dubai visitor support, 08:00–20:00 daily",
+    "officialUrl": "https://www.expocitydubai.com/en/plan-your-visit/getting-here/",
+    "mapQuery": "Expo City Dubai visitor parking",
+    "sources": [
+      {
+        "url": "https://www.expocitydubai.com/en/plan-your-visit/getting-here/",
+        "title": "Discover Your Comprehensive Route Guide | Expo City Dubai"
+      },
+      {
+        "url": "https://www.expocitydubai.com/en/support/",
+        "title": "Explore Support Services at Expo City Dubai"
+      }
+    ],
+    "checkedOn": "2026-12-04",
+    "notes": "The official public search text includes free parking, city 24/7 access and support hours/phone; those dynamic fields were blank in the opened page. City access hours do not establish separate car-park hours."
+  },
+  {
+    "id": "qasr-al-watan",
+    "name": "Qasr Al Watan",
+    "emirate": "Abu Dhabi",
+    "area": "Al Ras Al Akhdar / Visitor Centre",
+    "type": "Landmark",
+    "parkingSummary": "Free self-parking at the Visitor Centre, with a free shuttle to the palace entrance. Valet parking is a separate paid service.",
+    "parkingHours": null,
+    "venueHours": null,
+    "freeAllowance": "Visitor Centre self-parking is free.",
+    "tariffs": [
+      {
+        "label": "Visitor Centre self-parking",
+        "price": "Free"
+      },
+      {
+        "label": "Visitor Centre valet",
+        "price": "AED35; duration basis not published."
+      }
+    ],
+    "lostCarHelp": "Ask Visitor Centre guest services to contact parking/security, or call the official Contact Centre for assistance. Provide the plate and last known area. A dedicated find-my-car kiosk was not identified in the checked official page.",
+    "helpPoint": "Visitor Centre (published car park/shuttle arrival point; no dedicated car-locator desk published).",
+    "phone": "+971 600 544 442",
+    "contactLabel": "Qasr Al Watan Contact Centre; Mon 10:00–18:00, Tue–Thu 09:00–19:00, Fri–Sun 09:00–20:00",
+    "officialUrl": "https://www.qasralwatan.ae/en/plan-your-visit/opening-hours",
+    "mapQuery": "Qasr Al Watan Visitor Centre parking",
+    "sources": [
+      {
+        "url": "https://www.qasralwatan.ae/en/plan-your-visit/opening-hours",
+        "title": "Opening Hours | Qasr Al Watan"
+      }
+    ],
+    "checkedOn": "2026-12-04",
+    "notes": "Date-specific palace opening times were not retrievable from the dynamic official opening-hours page. Contact Centre hours are not palace or parking hours. Confirm visit-day timings."
+  },
+  {
+    "id": "louvre-abu-dhabi",
+    "name": "Louvre Abu Dhabi",
+    "emirate": "Abu Dhabi",
+    "area": "Saadiyat Island",
+    "type": "Landmark",
+    "parkingSummary": "An official visitor car park and paid valet are available. The checked official pages do not state a self-parking fee/free allowance or the valet price; confirm current charges.",
+    "parkingHours": "Visitor parking 07:00–00:00; no overnight parking.",
+    "venueHours": "Museum/dome 10:00–00:00, dome last entry 23:00. Galleries/exhibitions Mon–Thu 10:00–18:30; Fri–Sun 10:00–20:30, last entry 30 minutes before closure.",
+    "freeAllowance": null,
+    "tariffs": [
+      {
+        "label": "Visitor self-parking",
+        "price": "Not published; confirm."
+      },
+      {
+        "label": "Valet, museum via Gate 1 / Fouquet's via Gate 2",
+        "price": "Paid; price not published in checked official FAQ."
+      }
+    ],
+    "lostCarHelp": "Call the official museum call centre or ask guest services to contact parking/security to help locate the vehicle. The published lost-and-found contact handles belongings; a dedicated vehicle-locator kiosk was not identified.",
+    "helpPoint": null,
+    "phone": "600 565566",
+    "contactLabel": "Louvre Abu Dhabi Call Centre, 08:00–20:00; general assistance and lost-property enquiries",
+    "officialUrl": "https://www.louvreabudhabi.ae/en/about-us/visitor-guidance/faq",
+    "mapQuery": "Louvre Abu Dhabi visitor parking Saadiyat",
+    "sources": [
+      {
+        "url": "https://www.louvreabudhabi.ae/en/about-us/visitor-guidance/faq",
+        "title": "Louvre Abu Dhabi | FAQ"
+      },
+      {
+        "url": "https://www.louvreabudhabi.ae/visit-us",
+        "title": "Visit Us | Louvre Abu Dhabi"
+      }
+    ],
+    "checkedOn": "2026-12-04",
+    "notes": "Self-parking is not assumed free. Gallery hours follow the current official hours statement; restaurant hours vary. Official FAQ specifically separates 07:00 car-park opening from 10:00 museum opening."
+  },
+  {
+    "id": "sheikh-zayed-grand-mosque",
+    "name": "Sheikh Zayed Grand Mosque Abu Dhabi",
+    "emirate": "Abu Dhabi",
+    "area": "Southern visitor parking lots",
+    "type": "Landmark",
+    "parkingSummary": "The mosque publishes free parking for worshippers and visitors. Visitor FAQ directs drivers to the southern lots using the entrance signboards.",
+    "parkingHours": "Full parking opening hours not published. Booking terms prohibit overnight vehicle stay/parking between 23:00 and 04:00; confirm arrangements for separately booked night visits.",
+    "venueHours": "Regular visits: Sat–Thu 09:00–20:30 (last entry 20:00); Fri 09:00–11:30 (last entry 11:00) and 14:30–20:30 (last entry 20:00). Ramadan differs.",
+    "freeAllowance": "Free parking for worshippers and visitors.",
+    "tariffs": [
+      {
+        "label": "Mosque visitor / worshipper parking",
+        "price": "Free"
+      }
+    ],
+    "lostCarHelp": "Ask the mosque's official visitor assistance staff to contact parking/security or call the Centre's enquiries number. Give the vehicle plate and southern lot/entrance if known. An Information Desk is published for lost belongings; no dedicated car-locator kiosk was identified.",
+    "helpPoint": "Information Desk is published for lost belongings; ask visitor staff for parking/security assistance.",
+    "phone": "+971 2 419 1919",
+    "contactLabel": "Sheikh Zayed Grand Mosque Centre requests and enquiries; general assistance",
+    "officialUrl": "https://www.szgmc.gov.ae/en/worshippers/en-v-services-&-facilities",
+    "mapQuery": "Sheikh Zayed Grand Mosque Abu Dhabi southern visitor parking",
+    "sources": [
+      {
+        "url": "https://www.szgmc.gov.ae/en/worshippers/en-v-services-&-facilities",
+        "title": "Services & Facilities | Sheikh Zayed Grand Mosque Centre"
+      },
+      {
+        "url": "https://www.szgmc.gov.ae/en/worshippers/en-v-faqs",
+        "title": "FAQs | Sheikh Zayed Grand Mosque Centre"
+      },
+      {
+        "url": "https://www.szgmc.gov.ae/en/worshippers/en-v-visiting-hours",
+        "title": "Visiting Hours | Sheikh Zayed Grand Mosque Centre"
+      },
+      {
+        "url": "https://visit.szgmc.gov.ae/en?landmark=abudhabi",
+        "title": "Visitor Booking – Abu Dhabi | SZGMC"
+      }
+    ],
+    "checkedOn": "2026-12-04",
+    "notes": "Free parking is separate from mosque visitor admission fees. Night Sura tours are separately listed; do not infer overnight parking permission from tour availability. The 23:00–04:00 prohibition is published in booking terms and should be confirmed for night-tour arrangements."
+  }
+]

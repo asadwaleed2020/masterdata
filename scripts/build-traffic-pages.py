@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the eight selected IonicRide pages from reviewed content and dated data."""
+"""Build the selected IonicRide utility pages from reviewed content and data."""
 from pathlib import Path
 from html import escape
 import json
@@ -9,7 +9,6 @@ ORIGIN = 'https://ionicride.com'
 REVIEWED = '4 December 2026'
 DATE = '2026-12-04'
 PAGES = []
-FX = json.loads((ROOT / 'assets/uae-tools/data/currency-snapshot.json').read_text())
 EV = json.loads((ROOT / 'assets/uae-tools/data/dubai-ev-chargers.json').read_text())
 
 def e(value):
@@ -36,7 +35,7 @@ def table(headings, rows, caption=''):
         f'<th scope="col">{e(heading)}</th>' for heading in headings) + '</tr></thead><tbody>' + ''.join(
         '<tr>' + ''.join(f'<td>{cell}</td>' for cell in row) + '</tr>' for row in rows) + '</tbody></table></div>'
 
-def page(path, title, description, heading, intro, content, *, tool, attrs='', category='Everyday UAE', jumps=None, image='parking.webp'):
+def page(path, title, description, heading, intro, content, *, tool, attrs='', category='Everyday UAE', jumps=None, image='parking.webp', module='tools.mjs'):
     url = ORIGIN + path
     schema = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': title,
@@ -47,8 +46,7 @@ def page(path, title, description, heading, intro, content, *, tool, attrs='', c
             {'@type': 'ListItem', 'position': 2, 'name': 'UAE tools', 'item': ORIGIN + '/tools/'},
             {'@type': 'ListItem', 'position': 3, 'name': heading, 'item': url}]}]}
     markup = json.dumps(schema, ensure_ascii=False).replace('</', '<\\/')
-    nav = ''.join(link(route, label) for route, label in [('/currency/aed-to-pkr/', 'AED / PKR'), ('/currency/aed-to-inr/', 'AED / INR'),
-        ('/currency/aed-to-php/', 'AED / PHP'), ('/air-quality/dubai/', 'Dubai air quality'), ('/air-quality/abu-dhabi/', 'Abu Dhabi air quality'),
+    nav = ''.join(link(route, label) for route, label in [('/currency/', 'Currency converter'), ('/parking/', 'UAE parking'), ('/marine/', 'Tides & marine'), ('/air-quality/dubai/', 'Dubai air quality'), ('/air-quality/abu-dhabi/', 'Abu Dhabi air quality'),
         ('/parking/dubai-marina/', 'Marina parking'), ('/parking/jbr/', 'JBR parking'), ('/transport/dubai-ev-charging-stations/', 'EV chargers')])
     jump = '<nav class="jumpnav" aria-label="On this page">' + ''.join(link('#' + target, label) for target, label in (jumps or [('tool', 'Use the tool'), ('guide', 'Buying and planning guide'), ('faq', 'Questions'), ('sources', 'Sources')])) + '</nav>'
     html = f'''<!doctype html>
@@ -68,76 +66,23 @@ def page(path, title, description, heading, intro, content, *, tool, attrs='', c
 <noscript><p class="no-script">Calculators, live data and directory filters need JavaScript. The guide, source links and published parking rules remain available below.</p></noscript>
 {content}</main><footer class="footer"><div class="wrap"><nav class="footnav" aria-label="Footer">{link('/tools/', 'All UAE tools')}{link('/about-us/', 'About IonicRide')}{link('/editorial-policy/', 'Editorial policy')}{link('/privacy-policy/', 'Privacy')}{link('/contact-us/', 'Contact')}</nav>
 <p>Independent UAE guides and tools. Data sources, observation dates and calculation assumptions are shown on each page.</p></div></footer>
-<script type="module" src="/assets/uae-tools/tools.mjs"></script></body></html>'''
+<script type="module" src="/assets/uae-tools/{e(module)}"></script></body></html>'''
     destination = ROOT / path.strip('/') / 'index.html'
     destination.parent.mkdir(parents=True, exist_ok=True)
     destination.write_text(html + '\n')
     PAGES.append({'path': path, 'title': title, 'file': str(destination.relative_to(ROOT)), 'tool': tool})
 
-COUNTRIES = {
-    'PKR': {'country': 'Pakistan', 'currency': 'Pakistani rupees', 'singular': 'Pakistani rupee',
-      'headline': 'Plan the rupee amount your family receives',
-      'guide': '''<p>If your household budget is in dirhams but the recipient spends in rupees, start with the amount that needs to arrive in Pakistan. Switch the converter to PKR → AED to estimate a reference budget, then request a provider quote for the same payout method.</p><p>A bank deposit, a supported wallet payout and cash collection can have different fees or conditions. Ask your chosen provider which options it offers, which recipient details it needs and what amount will be credited. Keep that quote separate from the reference rate above.</p><h3>Compare a family-support payment fairly</h3><ol class="numbered"><li>Choose one total AED budget, including the sending fee.</li><li>Ask each provider for the PKR delivered after all stated charges.</li><li>Confirm the delivery method and recipient details before paying.</li><li>Keep the transaction reference until receipt is confirmed.</li></ol><p>For repeat support payments, save the previous quoted rate and fees. Comparing only this month’s reference rate cannot explain a change caused by a different fee or payout method.</p>''',
-      'specific_q': 'How do I estimate AED needed for a particular PKR amount?',
-      'specific_a': 'Choose PKR → AED and enter the rupee target. The result is a reference conversion before provider margins and fees. Ask for a final provider quote to establish the actual AED payment.'},
-    'INR': {'country': 'India', 'currency': 'Indian rupees', 'singular': 'Indian rupee',
-      'headline': 'Compare your AED budget with the INR credited',
-      'guide': '''<p>For a transfer to India, use the same total AED budget when comparing quotes. A provider advertising a higher INR rate can still deliver less if the sending charge is larger or an additional charge is taken from the proceeds.</p><p>Use the fee calculator below for a quote you have actually received. Enter the rate in INR per AED, subtract the sending fee from your total AED budget and enter any disclosed INR receiving charge. The result makes those inputs visible instead of assuming a fee-free transfer.</p><h3>Use a rupee target for recurring expenses</h3><p>If you are planning a fixed INR payment, reverse the converter to estimate its dirham value. Leave room for the actual provider’s rate and charges. A reference conversion is useful for budgeting but does not reserve a transfer rate.</p><h3>Record the quote, not just the headline rate</h3><p>Save the quoted delivery amount, transfer method, fees, expected completion information and time of the quote. Those details make a later comparison meaningful. Confirm required recipient banking details directly with the provider and recipient.</p>''',
-      'specific_q': 'Can I use this rate to calculate the exact cost of sending money to India?',
-      'specific_a': 'It gives a reference conversion. The provider’s quoted rate, sending fee, any receiving charges and delivery method determine the final amount. Enter an actual quote in the fee calculator for an estimate based on those inputs.'},
-    'PHP': {'country': 'the Philippines', 'currency': 'Philippine pesos', 'singular': 'Philippine peso',
-      'headline': 'Plan a peso payout and compare the delivery method',
-      'guide': '''<p>When sending money from the UAE to the Philippines, decide how the recipient will receive it before comparing rates. A bank transfer, a supported e-wallet and a cash payout may have different costs and requirements. Availability depends on your provider.</p><p>The reference converter helps you translate a peso target into an approximate dirham budget. For the actual transfer, compare the PHP delivered after all stated charges using the same total AED amount. Check the required recipient name and account or payout details before confirming.</p><h3>Separate remittance and travel spending</h3><p>If you are budgeting for a holiday, converting AED to PHP is only the first step. A card transaction, ATM withdrawal and cash exchange can each have a different final cost. Record any quoted service or withdrawal fee separately instead of assuming the reference conversion is the cost of your purchase.</p><h3>Make comparisons reproducible</h3><p>Write down the total AED paid, PHP received, stated fees and date. For regular support payments, that record helps distinguish a reference-rate movement from a change in provider pricing or delivery method.</p>''',
-      'specific_q': 'Is this the same PHP rate offered by an exchange house or wallet?',
-      'specific_a': 'No. This page shows a blended reference rate. A provider sets its own offer for a particular delivery method and amount. Compare the final PHP credited after disclosed fees.'}
-}
-
-for code, country in COUNTRIES.items():
-    observation = next(row for row in FX['rates'] if row['quote'] == code)
-    value = observation['rate']
-    def converted(amount, inverse=False):
-        number = amount / value if inverse else amount * value
-        digits = (6 if number < 1 else 4) if amount == 1 else 2
-        return f'<span data-convert-amount="{amount}" data-inverse="{str(inverse).lower()}">{number:,.{digits}f}' + '</span>'
-    amounts = [1, 10, 50, 100, 500, 1000, 2000, 5000, 10000]
-    rows = [(f'{amount:,} AED', converted(amount) + ' ' + code, f'{amount:,} {code}', converted(amount, True) + ' AED') for amount in amounts]
-    converter = f'''<section class="section grid columns" id="tool"><div class="panel dark"><span class="eyebrow">Daily reference converter</span><h2>AED to {code}</h2>
-<form id="currency-form"><div class="fields"><label class="full" for="amount">Amount<input class="amount-input" id="amount" type="number" value="1000" min="0" max="1000000000000" step="any" inputmode="decimal" required></label>
-<label class="full" for="direction">Conversion direction<select id="direction"><option value="forward">AED → {code}</option><option value="reverse">{code} → AED</option></select></label></div>
-<div class="presets" aria-label="Common amounts">''' + ''.join(f'<button type="button" class="preset" data-amount-preset="{amount}">{amount:,}</button>' for amount in [100, 500, 1000, 5000]) + f'''</div></form>
-<div class="result" aria-live="polite"><span id="conversion-label">1,000.00 AED equals</span><strong class="total" id="conversion-total">{1000 * value:,.2f} {code}</strong>
-<span id="conversion-rate">1 AED = {value:,.4f} {code}</span><p class="small" id="conversion-date">Reference observation: {e(observation['date'])}</p></div>
-<p class="small">Reference conversion before exchange margins and transfer fees. This does not reserve a rate.</p></div>
-<div class="panel"><div class="section-heading"><h2>Rate history</h2><div class="periods" aria-label="History period">''' + ''.join(f'<button type="button" data-period="{period}" aria-pressed="{str(period == 30).lower()}">{label}</button>' for period, label in [(7,'7D'),(30,'30D'),(90,'90D'),(365,'1Y')]) + f'''</div></div>
-<p class="small">{code} per 1 AED · daily observations</p><svg id="history-chart" class="chart" viewBox="0 0 610 240" role="img" aria-label="Reference-rate chart; loading observations"></svg>
-<p class="small" id="history-status" role="status">History loads from the reference-data provider.</p><div class="grid three" id="history-metrics" hidden>
-<div><span class="small muted">Period low</span><strong id="history-low"></strong></div><div><span class="small muted">Period high</span><strong id="history-high"></strong></div><div><span class="small muted">Period change</span><strong id="history-change"></strong></div></div>
-<button type="button" id="refresh-currency" class="button secondary">Refresh reference data</button></div></section>
-<div class="source-line"><p>Reference data: {link('https://frankfurter.dev/', 'Frankfurter')}. Latest saved observation: <span data-rate-date>{e(observation['date'])}</span>.</p><p id="currency-status" class="status" role="status">Saved reference snapshot · checking latest available data</p></div>
-<section class="grid three section"><div class="stat"><span class="label">1 AED in {code}</span><strong>{converted(1)}</strong></div><div class="stat"><span class="label">1 {code} in AED</span><strong>{converted(1, True)}</strong></div><div class="stat"><span class="label">5,000 AED in {code}</span><strong>{converted(5000)}</strong></div></section>
-<section class="panel section" id="amounts"><h2>Common AED and {code} conversions</h2><p>Use one page for small amounts, salary budgets and reverse conversions.</p>{table(['UAE dirhams', country['currency'].capitalize(), country['currency'].capitalize(), 'UAE dirhams'], rows, 'Reference amounts; observation date shown above. Provider fees are excluded.')}</section>
-<section class="panel section article" id="guide"><h2>{e(country['headline'])}</h2>{country['guide']}</section>
-<section class="panel section" id="fees"><h2>What will the recipient get after fees?</h2><p>Enter a real quote. Your total AED budget includes the sending fee; the receiving fee is entered in {code}.</p>
-<form id="quote-form"><div class="fields"><label for="quote-budget">Total budget (AED)<input id="quote-budget" type="number" min="0.01" max="1000000000000" step="any" value="1000" required></label>
-<label for="quote-rate">Quoted {code} per AED<input id="quote-rate" type="number" min="0.000001" max="1000000" step="any" placeholder="Enter provider quote" required></label>
-<label for="quote-fee">Sending fee (AED)<input id="quote-fee" type="number" min="0" max="1000000000000" step="any" value="0" required></label>
-<label for="quote-receive">Receiving charge ({code})<input id="quote-receive" type="number" min="0" max="1000000000000" step="any" value="0" required></label></div></form>
-<div class="quote-result" aria-live="polite"><span>Estimated recipient amount</span><strong id="quote-total">Enter your provider’s quote</strong><span class="small" id="quote-effective">No provider quote is assumed.</span></div>
-<p class="small">Formula: (AED budget − sending fee) × quoted rate − receiving charge. Only the charges you enter are included.</p></section>'''
-    questions = [(f'What is the AED to {code} exchange rate?', f'The converter shows the latest available reference observation and its date. Actual exchange and transfer offers can differ. If the feed is unavailable, any usable saved reference is clearly labelled.'),
-      (country['specific_q'], e(country['specific_a'])), ('Why can the rate date differ from today?', 'Reference sources publish on their own schedules. Weekends, holidays and provider updates can affect the latest available observation. This page displays the observation date instead of presenting an old value as a live quote.'),
-      ('Does “zero transfer fee” mean the lowest total cost?', 'A provider can earn a margin through its quoted exchange rate. Compare the final recipient amount for the same total AED budget, including all stated charges.'),
-      ('How can I compare two actual offers?', f'Use the {link("/currency/remittance-calculator/", "remittance comparison calculator")} with the quoted rates and fees. The reference feed alone does not establish which provider offers the best transfer.')]
-    content = converter + faq(questions) + related([
-      (f'/currency/aed-to-{other.lower()}/', 'Currency', f'AED to {other}', 'Compare another currency with observation dates and fee inputs.') for other in COUNTRIES if other != code] + [
-      ('/currency/remittance-calculator/', 'Transfer planning', 'Compare actual transfer quotes', 'Compare provider rates and charges using a common AED budget.')]) + sources([
-      ('https://frankfurter.dev/', 'Frankfurter: API, methodology and reference-rate limitations'),
-      ('https://frankfurter.dev/methodology/', 'How Frankfurter blends reference observations')],
-      'The converter uses blended reference observations. Recent saved observations are a fallback; data older than eight days is rejected by the interactive tool. History connects available daily observations. No personal transfer inputs are sent to the data provider.')
-    page(f'/currency/aed-to-{code.lower()}/', f'AED to {code} Converter & Reference Exchange Rate', f'Convert UAE dirhams to {country["currency"]}, view reference-rate history and estimate the recipient amount after your quoted transfer fees.',
-      f'AED to {code}: dirham to {country["singular"]}', f'Convert in either direction, check the reference observation date and compare what a transfer to {country["country"]} could deliver after entered fees.',
-      content, tool='currency', attrs=f'data-currency="{code}" data-initial-rate="{value}" data-initial-date="{e(observation["date"])}"', category='Currency UAE', image='currency.webp',
-      jumps=[('tool','Converter'),('amounts','Common amounts'),('guide','Transfer planning'),('fees','After-fee calculator'),('faq','Questions'),('sources','Sources')])
+currency_content = (ROOT / 'templates/currency-converter.html').read_text() + faq([
+    ('Can I convert between any two currencies?', 'Yes, choose any two currencies listed in the current feed. You can convert USD to EUR, INR to AED or another supported pair in the same tool.'),
+    ('How often do the exchange rates update?', 'The provider updates its reference rates once a day. The actual update time and next expected update are displayed in Gulf Standard Time. Rates can remain unchanged between updates.'),
+    ('Is this my bank or exchange-house rate?', 'This is an indicative reference conversion. Your provider can apply its own rate, exchange margin and fees. Confirm the final amount before making a transaction.'),
+    ('What happens if the feed is unavailable?', 'A recent saved feed can be used with its update time clearly displayed. Data older than 48 hours is rejected; if no usable rate is available the tool shows unavailable.')]) + sources([
+    ('https://www.exchangerate-api.com/docs/free', 'ExchangeRate-API: open-access daily rates and update timestamps'),
+    ('https://www.exchangerate-api.com/docs/supported-currencies', 'Supported currency codes')],
+    'Rates By Exchange Rate API. Data is fetched directly from the provider for this browser-based converter. Amounts are calculated locally; the amount you enter is not sent to the feed. No API key is required.')
+page('/currency/', 'Currency Converter: All Supported Currencies & Daily Rates', 'Convert between all supported world currencies with daily reference exchange rates, a searchable rate table and the provider update time in UAE time.',
+    'One converter for every currency you need', 'Convert AED or any other supported currency in either direction. Choose your amount, select both currencies and check the latest available daily reference rate.', currency_content,
+    tool='all-currencies', category='Currency UAE', image='currency.webp', module='currency.mjs', jumps=[('tool','Converter'),('rates','Daily rates'),('guide','How it works'),('faq','Questions'),('sources','Sources')])
 
 AIR_CITIES = {
   'dubai': ('Dubai', '25.2048, 55.2708', 'A Dubai city-centre reference does not establish the conditions outside a particular Marina tower, school or construction site. Use the reading time and concentration values together, and check official local information before changing outdoor plans.', '/parking/dubai-marina/', 'Plan a Marina visit'),
@@ -247,5 +192,50 @@ ev += faq([
 page('/transport/dubai-ev-charging-stations/','Dubai EV Charging Stations: Dated Directory & DEWA Map','Search a dated Dubai EV charger directory by location, connector and access, see source verification dates and open DEWA’s official map for current information.',
  'Dubai EV charging stations','Search listed locations, compare connectors and access conditions, and verify current information with the operator before setting off.',ev,tool='ev',category='Electric mobility UAE',image='mobility.webp',jumps=[('tool','Find a location'),('guide','Before you charge'),('faq','Questions'),('sources','Data sources')])
 
+parking_data = json.loads((ROOT / 'assets/uae-tools/data/uae-parking-directory.json').read_text())
+parking_cards = []
+for place in parking_data['locations']:
+    details = ''
+    for label, key in [('Free allowance / validation', 'freeAllowance'), ('Parking access hours', 'parkingHours'), ('Venue / shopping hours', 'venueHours')]:
+        details += f'<dt>{e(label)}</dt><dd>{e(place.get(key) or "Not published in the reviewed official source; confirm with the venue.")}</dd>'
+    rates = table(['Parking period / condition', 'Published charge'], [(e(row['label']),e(row['price'])) for row in place['tariffs']]) if place['tariffs'] else '<p class="small">No complete official tariff table was available in the reviewed sources. Confirm the charge before parking; this does not imply free parking.</p>'
+    phone = place.get('phone')
+    contact = '<p>No verified public number listed. Use the official venue contact page or a staffed guest-services desk.</p>'
+    if phone:
+        digits = ''.join(c for c in phone if c.isdigit() or c=='+')
+        if 'whatsapp' in place['contactLabel'].lower():
+            href = place.get('contactUrl') or 'https://api.whatsapp.com/send/?phone=' + ('971' + digits if digits.startswith('800') else digits.lstrip('+'))
+            contact = '<p>' + link(href, 'WhatsApp: ' + phone, 'action') + '</p>'
+        else: contact = '<p>' + link('tel:' + digits, 'Call ' + phone, 'action') + '</p>'
+        contact += '<p class="small">' + e(place['contactLabel']) + '</p>'
+    official = ''.join('<li>' + link(row['url'],row['title']) + '</li>' for row in place['sources'])
+    keywords = ' '.join(str(place.get(key,'')) for key in ['name','emirate','area','id','mapQuery']).lower()
+    parking_cards.append(f'<details class="parking-place panel" data-parking-place id="{e(place["id"])}" data-name="{e(place["name"])}" data-emirate="{e(place["emirate"])}" data-place-type="{e(place["type"])}" data-search="{e(keywords)}"><summary><span class="eyebrow">{e(place["emirate"])} · {e(place["type"])}</span><span class="place-name">{e(place["name"])}</span><span class="small">{e(place["area"])} · Open parking details and help</span></summary><div class="parking-body"><h3>Parking rates and time allowances</h3><p>{e(place["parkingSummary"])}</p>{rates}<dl class="parking-facts">{details}</dl><div class="parking-help"><h3>Help finding your parked car</h3><p>{e(place["lostCarHelp"])}</p><p><strong>Help point / kiosk:</strong> {e(place.get("helpPoint") or "Exact location not published in the reviewed sources. Ask a staffed guest-services desk.")}</p>{contact}</div><p class="small">{e(place.get("notes") or "Read the official parking terms for current conditions.")}</p><p>{link(place["officialUrl"],"Official venue information")} · {link("https://www.google.com/maps/search/?api=1&query=" + __import__("urllib.parse",fromlist=["quote"]).quote(place["mapQuery"]),"Find the venue on a map")}</p><details class="place-sources"><summary>Official sources · checked {e(place["checkedOn"])}</summary><ul>{official}</ul></details></div></details>')
+parking_content = (ROOT / 'templates/parking-directory-intro.html').read_text() + '<section class="parking-directory" aria-label="UAE parking places">' + ''.join(parking_cards) + '</section>' + faq([
+    ('Can this page track my car?', 'No. It provides official help contacts and venue-published car-finding services. A venue may use your number plate, parking ticket or app to help locate the vehicle. No live tracking is provided by IonicRide.'),
+    ('Are all the listed contacts security hotlines?', 'No. Each contact is labelled as security, guest services, a general enquiry line or a parking operator, as published by the source. Ask the team to connect you with parking assistance.'),
+    ('Why are some charges or kiosk locations not shown?', 'Some venues do not publish the details in an accessible official source. They are marked unverified instead of being assumed free or given an invented location.')]) + sources([
+    ('https://www.thedubaimall.com/en/plan-your-visit','Dubai Mall visitor information'),
+    ('https://www.dubaiairports.ae/','Dubai Airports'),
+    ('https://www.yasmall.ae/en/services/ticketless-parking','Yas Mall parking policy')],
+    'The 64 location cards each include their own official sources and a check date. Charges, closures, event conditions and help desks may change. This is a selected directory, not an exhaustive list of every UAE venue. Unpublished details are marked explicitly.')
+page('/parking/', 'UAE Parking: 50 Malls, Airports, Fees & Lost Car Help', 'Find parking fees, free hours and official help contacts for 50 UAE malls, five airports and nine landmarks. Search your venue for lost-car assistance and published kiosk locations.',
+    'UAE parking, without the guesswork', 'One page for parking rates, time allowances and official help finding your car at 50 malls, major airports and well-known UAE destinations.', parking_content,
+    tool='parking-directory', category='UAE parking', module='parking-directory.mjs', jumps=[('find-car','Find my parked car'),('directory','Search 64 places'),('faq','Questions'),('sources','Sources')])
+
+marine_content = (ROOT / 'templates/marine.html').read_text() + faq([
+    ('Are high and low tide times connected for every UAE city?', 'No. This page links to official port tide tables where verified, including named RAK ports. It does not invent a high/low table for cities without a verified feed.'),
+    ('Does a small wave forecast mean it is safe to go out?', 'No. Check official warnings, local harbour information, your vessel and skipper capability, and current charts. Conditions can differ from the offshore forecast point.'),
+    ('Are the figures observations?', 'They are model forecasts for a stated offshore coordinate, supplied by Xweather when available. Missing measurements remain unavailable. Provider or account restrictions can prevent a feed from loading.')]) + sources([
+    ('https://www.xweather.com/docs/weather-api/endpoints/maritime','Xweather maritime forecast fields and coverage'),
+    ('https://www.xweather.com/docs/weather-api/endpoints/forecasts','Xweather wind forecast fields'),
+    ('https://albahar.ncm.gov.ae/?lang=en','National Center of Meteorology: Al Bahar'),
+    ('https://www.rakports.ae/marine/','RAK Ports: tide tables and notices'),
+    ('https://www.dm.gov.ae/20-services-restructured-for-simpler-seamless-customer-experience/','Dubai Municipality: 2026 transfer of fishing permit services')],
+    'Seven representative offshore forecast points, with times in Asia/Dubai. Xweather marine forecasts update on the provider schedule; successful responses are cached for up to two hours. Forecast availability depends on provider coverage and account access. Model tides with an undocumented datum are not republished as official high/low tables.')
+page('/marine/', 'UAE Tides, Marine Weather & Fishing Trip Planner', 'Check UAE offshore wind, gusts, waves and water temperature, official port tide tables and marine warnings for fishing and yacht trip planning.',
+    'UAE tides and marine weather', 'Plan a fishing or yacht trip with coastal weather, official tide-table links and the information behind each forecast.', marine_content,
+    tool='marine', category='UAE marine', module='marine.mjs', jumps=[('tool','Marine forecast'),('tides','Official tides'),('outlook','24-hour outlook'),('guide','Fishing and yachts'),('sources','Sources')])
+
 (ROOT / 'docs/traffic-batch-pages.json').write_text(json.dumps(PAGES,indent=2)+'\n')
-print(f'Built {len(PAGES)} pages: three existing currency URLs upgraded; five new pages.')
+print(f'Built {len(PAGES)} utility pages with one all-currency converter.')

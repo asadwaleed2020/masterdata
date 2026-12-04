@@ -1,3 +1,24 @@
+# Consolidated currency converter: 4 December 2026
+/currency/aed-to-pkr/ /currency/?from=AED&to=PKR 301
+/currency/aed-to-pkr /currency/?from=AED&to=PKR 301
+/currency/aed-to-inr/ /currency/?from=AED&to=INR 301
+/currency/aed-to-inr /currency/?from=AED&to=INR 301
+/currency/aed-to-php/ /currency/?from=AED&to=PHP 301
+/currency/aed-to-php /currency/?from=AED&to=PHP 301
+/currency/aed-to-usd/ /currency/?from=AED&to=USD 301
+/currency/aed-to-usd /currency/?from=AED&to=USD 301
+/currency/aed-to-eur/ /currency/?from=AED&to=EUR 301
+/currency/aed-to-eur /currency/?from=AED&to=EUR 301
+/currency/aed-to-gbp/ /currency/?from=AED&to=GBP 301
+/currency/aed-to-gbp /currency/?from=AED&to=GBP 301
+/currency/aed-to-bdt/ /currency/?from=AED&to=BDT 301
+/currency/aed-to-bdt /currency/?from=AED&to=BDT 301
+/currency/aed-to-npr/ /currency/?from=AED&to=NPR 301
+/currency/aed-to-npr /currency/?from=AED&to=NPR 301
+/currency/aed-to-egp/ /currency/?from=AED&to=EGP 301
+/currency/aed-to-egp /currency/?from=AED&to=EGP 301
+/currency/aed-to-lkr/ /currency/?from=AED&to=LKR 301
+/currency/aed-to-lkr /currency/?from=AED&to=LKR 301
 # 2026-11-27 consolidation: merged duplicate tool pages
 /parking/dubai-zone-a/ /parking/dubai/#zone-a 301
 /parking/dubai-zone-ap/ /parking/dubai/#zone-a 301

@@ -58,7 +58,8 @@ for page in pages:
 data=json.loads((ROOT/'assets/uae-tools/data/dubai-ev-chargers.json').read_text())
 if len({r['id'] for r in data['records']})!=len(data['records']):errors.append('Duplicate EV records')
 if not data['attribution'] or not data['sourceCommit'] or not data['sourceDate']:errors.append('Missing dataset provenance')
-if len(pages)!=8:errors.append('Expected exactly eight selected pages')
+if len(pages)<6:errors.append('Expected at least six selected utility pages')
+if sum(p['tool']=='all-currencies' for p in pages)!=1:errors.append('Expected one consolidated currency converter')
 if errors:
     print('\n'.join(errors));raise SystemExit(1)
 print(f'Validated {len(pages)} pages: canonical URLs, structured data, unique IDs, anchors, local links and assets; {len(data["records"])} attributed EV records.')
