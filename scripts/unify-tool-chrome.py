@@ -169,7 +169,11 @@ def patch(content: str, section: str, header: str, footer: str, href: str) -> st
     content, linked = re.subn(r'(<link rel="stylesheet" href=")/assets/ionicride-tools\.v[0-9a-f]+\.css(">)', lambda m: m[1] + href + m[2], content, count=1)
     if not linked:
         content = re.sub(r'</head>',lambda _:f'<link rel="stylesheet" href="{href}">\n</head>',content,count=1,flags=re.I)
-    if not re.search(r'<a\b[^>]*(?:class="(?:skip|ir-skip)"|href="#main")[^>]*>\s*Skip to content\s*</a>', content, flags=re.I):
+    skip = re.compile(r'<a\b[^>]*\bhref="#main"[^>]*>\s*Skip to (?:main )?content\s*</a>', re.I)
+    existing = list(skip.finditer(content))
+    for extra in reversed(existing[1:]):
+        content = content[:extra.start()] + content[extra.end():]
+    if not existing:
         content = re.sub(r'<body\b[^>]*>',lambda m:m[0]+'\n<a class="ir-skip" href="#main">Skip to content</a>',content,count=1,flags=re.I)
     content = re.sub(r'<main\b([^>]*)>',lambda m:m[0] if re.search(r"\bid=",m[1]) else f'<main{m[1]} id="main">',content,count=1,flags=re.I)
     return content
