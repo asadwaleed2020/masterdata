@@ -1,0 +1,29 @@
+.parking-directory{display:grid;gap:1rem;margin:1rem 0 2rem}
+.parking-place{padding:0!important;scroll-margin-top:1rem}
+.parking-place[hidden]{display:none}
+.parking-place>summary{padding:1.1rem;min-height:44px;cursor:pointer;list-style-position:inside}
+.parking-place>summary strong{font-size:1.14rem}
+.parking-place>summary .eyebrow,.parking-place>summary .small{display:block}
+.parking-body{padding:1rem 1.15rem 1.5rem;border-top:1px solid var(--line)}
+.parking-facts{display:grid;grid-template-columns:minmax(7rem,1fr) minmax(0,3fr);gap:.65rem}
+.parking-facts dt{font-weight:700}
+.parking-facts dd{margin:0;overflow-wrap:anywhere}
+.parking-help{padding:.6rem 1rem;background:#fbf4ee;border-radius:.7rem}
+.parking-help a{overflow-wrap:anywhere}
+.parking-body ul{padding-inline-start:1.3rem}
+#directory .fields,.dest-fields{display:grid;gap:1rem;grid-template-columns:repeat(2,minmax(0,1fr));margin-block:.8rem}
+#directory .fields label,.dest-fields label{display:grid;gap:.3rem}
+#directory .fields .full,.dest-fields .full{grid-column:1/-1}
+#directory .fields input,#directory .fields select,.dest-fields input,.dest-fields select{width:100%;min-width:0}
+.parking-destinations{display:flex;flex-wrap:wrap;gap:.7rem;margin:1rem 0}
+.parking-destinations a{display:inline-flex;align-items:center;min-height:44px}
+.parking-destination-content .grid.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.parking-destination-content .actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.parking-destination-content .actions a{display:inline-flex;align-items:center;min-height:44px}
+.parking-destination-content .table-wrap{overflow-x:auto}
+.parking-destination-content .result .total{display:block;font-size:1.75rem}
+@media(max-width:730px){.parking-facts,#directory .fields,.dest-fields,.parking-destination-content .grid.columns{grid-template-columns:1fr}.parking-facts dd{margin-block-end:.55rem}}
+
+.parking-body .table-wrap{overflow-x:auto}.parking-place .place-name{display:block}
+.parking-directory{grid-template-columns:minmax(0,1fr)}
+.parking-place,.parking-body{min-width:0;overflow-wrap:anywhere}

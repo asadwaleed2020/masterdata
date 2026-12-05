@@ -1,0 +1,10 @@
+#universal-converter {display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:1rem;margin:1.25rem 0}
+#universal-converter .fields {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+#universal-converter .fields label {display:grid;gap:.3rem;min-width:0}
+#universal-converter .fields input,#universal-converter .fields select {width:100%;min-width:0}
+#universal-converter .fields .full {grid-column:1/-1}
+#universal-converter .presets {display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0}
+#universal-converter .universal-result {border:1px solid var(--line);border-radius:.75rem;margin-block:.75rem;padding:1rem;background:#fff}
+#universal-converter .universal-result span,#universal-converter .universal-result strong {display:block}
+#universal-converter .universal-result strong {font-size:clamp(1.4rem,3vw,2.25rem);overflow-wrap:anywhere}
+@media(max-width:730px){#universal-converter{grid-template-columns:1fr}}
