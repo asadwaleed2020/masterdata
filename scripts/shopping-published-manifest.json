@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-05",
+  "guides": [
+    {
+      "url": "/shopping/kitchen/best-air-fryers-uae/",
+      "title": "Best Air Fryers in UAE 2026: Single Basket vs Dual Zone",
+      "image": "/shopping/assets/air-fryers/cover.webp",
+      "category": "kitchen"
+    },
+    {
+      "url": "/shopping/kitchen/best-blenders-uae/",
+      "title": "Best Blenders in UAE 2026: Jug, Personal and High-Power",
+      "image": "/shopping/assets/blenders/cover.webp",
+      "category": "kitchen"
+    },
+    {
+      "url": "/shopping/car/best-car-air-fresheners-uae/",
+      "title": "Best Car Air Fresheners in UAE 2026: Hanging, Gel and Hidden",
+      "image": "/shopping/assets/car-air-fresheners/cover.webp",
+      "category": "car"
+    },
+    {
+      "url": "/shopping/car/best-car-jump-starters-uae/",
+      "title": "Best Car Jump Starters in UAE 2026: Match Your Engine",
+      "image": "/shopping/assets/car-jump-starters/cover.webp",
+      "category": "car"
+    },
+    {
+      "url": "/shopping/car/best-car-phone-mounts-uae/",
+      "title": "Best Car Phone Mounts in UAE 2026 & the AED 800 Phone Fine",
+      "image": "/shopping/assets/car-phone-mounts/cover.webp",
+      "category": "car"
+    },
+    {
+      "url": "/shopping/car/best-car-vacuum-cleaners-uae/",
+      "title": "Best Car Vacuum Cleaners in UAE 2026: Sand, Heat & Runtime",
+      "image": "/shopping/assets/car-vacuum-cleaners/cover.webp",
+      "category": "car"
+    },
+    {
+      "url": "/shopping/home/best-carpet-cleaners-uae/",
+      "title": "Best Carpet Cleaning Machines in UAE 2026: Spot vs Upright",
+      "image": "/shopping/assets/carpet-cleaning-machines/cover.webp",
+      "category": "home"
+    },
+    {
+      "url": "/shopping/home/best-clothes-dryers-uae/",
+      "title": "Best Clothes Dryers in UAE 2026: Heat Pump Picks",
+      "image": "/shopping/assets/clothes-dryers/cover.webp",
+      "category": "home"
+    },
+    {
+      "url": "/shopping/kitchen/best-coffee-machines-uae/",
+      "title": "Best Coffee Machines in UAE 2026: Capsule, Manual or Bean-to-Cup",
+      "image": "/shopping/assets/coffee-machines/cover.webp",
+      "category": "kitchen"
+    },
+    {
+      "url": "/shopping/home/best-cordless-vacuum-cleaners-uae/",
+      "title": "Best Cordless Vacuums in UAE 2026: Real Run Times Explained",
+      "image": "/shopping/assets/cordless-vacuum-cleaners/cover.webp",
+      "category": "home"
+    },
+    {
+      "url": "/shopping/car/best-dash-cams-uae/",
+      "title": "Best Dash Cams in UAE 2026: Heat-Ready Picks & the Law",
+      "image": "/shopping/assets/dash-cams/cover.webp",
+      "category": "car"
+    },
+    {
+      "url": "/shopping/home/best-dishwashers-uae/",
+      "title": "Best Dishwashers in UAE 2026: Countertop to 14-Place",
+      "image": "/shopping/assets/dishwashers/cover.webp",
+      "category": "home"
+    },
+    {
+      "url": "/shopping/personal-care/best-electric-shavers-uae/",
+      "title": "Best Electric Shavers in UAE 2026: Philips vs Braun",
+      "image": "/shopping/assets/electric-shavers/cover.webp",
+      "category": "personal-care"
+    },
+    {
+      "url": "/shopping/home/best-garment-steamers-uae/",
+      "title": "Best Garment Steamers in UAE 2026: Handheld vs Upright",
+      "image": "/shopping/assets/garment-steamers/cover.webp",
+      "category": "home"
+    },
+    {
+      "url": "/shopping/home/best-home-security-cameras-uae/",
+      "title": "Best Home Security Cameras in UAE 2026: Heat & Privacy",
+      "image": "/shopping/assets/home-security-cameras/cover.webp",
+      "category": "home"
+    },
+    {
+      "url": "/shopping/home/best-mattresses-uae/",
+      "title": "Best Mattresses in UAE 2026: IKEA, Kurlon and Silentnight Compared",
+      "image": "/shopping/assets/mattresses/cover.webp",
+      "category": "home"
+    },
+    {
+      "url": "/shopping/personal-care/best-mens-perfumes-uae/",
+      "title": "Best Men's Perfumes in UAE 2026: Fresh, Spicy and Sweet",
+      "image": "/shopping/assets/mens-perfumes/cover.webp",
+      "category": "personal-care"
+    },
+    {
+      "url": "/shopping/home/best-office-chairs-uae/",
+      "title": "Best Office Chairs in UAE 2026: Fit, Lumbar & Warranty",
+      "image": "/shopping/assets/office-chairs/cover.webp",
+      "category": "home"
+    },
+    {
+      "url": "/shopping/outdoor/best-portable-power-stations-uae/",
+      "title": "Best Portable Power Stations in UAE 2026: Heat Limits Explained",
+      "image": "/shopping/assets/portable-power-stations/cover.webp",
+      "category": "outdoor"
+    },
+    {
+      "url": "/shopping/outdoor/best-pressure-washers-uae/",
+      "title": "Best Pressure Washers in UAE 2026: Kärcher vs Bosch",
+      "image": "/shopping/assets/pressure-washers/cover.webp",
+      "category": "outdoor"
+    },
+    {
+      "url": "/shopping/home/best-refrigerators-uae/",
+      "title": "Best Refrigerators in UAE 2026: Net Capacity Explained",
+      "image": "/shopping/assets/refrigerators/cover.webp",
+      "category": "home"
+    },
+    {
+      "url": "/shopping/outdoor/best-robot-lawn-mowers-uae/",
+      "title": "Best Robot Lawn Mowers in UAE 2026: Wired vs Wire-Free",
+      "image": "/shopping/assets/robot-lawn-mowers/cover.webp",
+      "category": "outdoor"
+    },
+    {
+      "url": "/shopping/outdoor/best-robot-pool-cleaners-uae/",
+      "title": "Best Robot Pool Cleaners in UAE 2026: Cordless vs Corded",
+      "image": "/shopping/assets/robot-pool-cleaners/cover.webp",
+      "category": "outdoor"
+    },
+    {
+      "url": "/shopping/home/best-steam-cleaners-uae/",
+      "title": "Best Steam Cleaners in UAE 2026: Kärcher vs BLACK+DECKER",
+      "image": "/shopping/assets/steam-cleaners/cover.webp",
+      "category": "home"
+    },
+    {
+      "url": "/shopping/travel/best-suitcases-uae/",
+      "title": "Best Suitcases in UAE 2026: Cabin Size Rules and Picks",
+      "image": "/shopping/assets/travel-suitcases/cover.webp",
+      "category": "travel"
+    },
+    {
+      "url": "/shopping/car/best-tyre-inflators-uae/",
+      "title": "Best Tyre Inflators in UAE 2026: Cars, Bikes & E-Scooters",
+      "image": "/shopping/assets/tyre-inflators/cover.webp",
+      "category": "car"
+    },
+    {
+      "url": "/shopping/home/best-walking-pads-uae/",
+      "title": "Best Walking Pads in UAE 2026: Under-Desk and Walk-Run",
+      "image": "/shopping/assets/walking-pads/cover.webp",
+      "category": "home"
+    },
+    {
+      "url": "/shopping/home/best-washing-machines-uae/",
+      "title": "Best Washing Machines in UAE 2026: Size, Space & Abaya Care",
+      "image": "/shopping/assets/washing-machines/cover.webp",
+      "category": "home"
+    },
+    {
+      "url": "/shopping/home/best-wet-dry-vacuums-uae/",
+      "title": "Best Wet and Dry Vacuums in UAE 2026: Floor Washers and Shop Vacs",
+      "image": "/shopping/assets/wet-dry-vacuum-cleaners/cover.webp",
+      "category": "home"
+    },
+    {
+      "url": "/shopping/personal-care/best-womens-perfumes-uae/",
+      "title": "Best Perfumes for Women in UAE 2026: 8 Picks by Style",
+      "image": "/shopping/assets/womens-perfumes/cover.webp",
+      "category": "personal-care"
+    },
+    {
+      "url": "/shopping/home/best-air-purifiers-uae/",
+      "title": "Best Air Purifiers in UAE 2026: Pick by Room Size",
+      "image": "/shopping/assets/air-purifiers/cover.webp",
+      "category": "home"
+    },
+    {
+      "url": "/shopping/kitchen/best-bread-makers-uae/",
+      "title": "Best Bread Makers in UAE 2026: Panasonic, Moulinex, Kenwood",
+      "image": "/shopping/assets/bread-makers/cover.webp",
+      "category": "kitchen"
+    },
+    {
+      "url": "/shopping/kitchen/best-cooking-ranges-uae/",
+      "title": "Best Cooking Ranges in UAE 2026: Gas, Electric and Dual-Fuel",
+      "image": "/shopping/assets/cooking-ranges/cover.webp",
+      "category": "kitchen"
+    },
+    {
+      "url": "/shopping/home/best-dehumidifiers-uae/",
+      "title": "Best Dehumidifiers in UAE 2026: Bedrooms, Laundry & Damp",
+      "image": "/shopping/assets/dehumidifiers/cover.webp",
+      "category": "home"
+    },
+    {
+      "url": "/shopping/kitchen/best-electric-grills-uae/",
+      "title": "Best Electric Grills in UAE 2026: Indoor BBQ & Contact Grills",
+      "image": "/shopping/assets/electric-grills/cover.webp",
+      "category": "kitchen"
+    },
+    {
+      "url": "/shopping/kitchen/best-electric-kettles-uae/",
+      "title": "Best Electric Kettles in UAE 2026: Tefal vs Philips",
+      "image": "/shopping/assets/electric-kettles/cover.webp",
+      "category": "kitchen"
+    },
+    {
+      "url": "/shopping/kitchen/best-electric-pressure-cookers-uae/",
+      "title": "Best Electric Pressure Cookers in UAE 2026: Instant Pot, Ninja & More",
+      "image": "/shopping/assets/electric-pressure-cookers/cover.webp",
+      "category": "kitchen"
+    },
+    {
+      "url": "/shopping/kitchen/best-food-processors-uae/",
+      "title": "Best Food Processors in UAE 2026: Kenwood, Braun, Philips, Ninja",
+      "image": "/shopping/assets/food-processors/cover.webp",
+      "category": "kitchen"
+    },
+    {
+      "url": "/shopping/home/best-humidifiers-uae/",
+      "title": "Best Humidifiers in UAE 2026: For Dry AC Air",
+      "image": "/shopping/assets/humidifiers/cover.webp",
+      "category": "home"
+    },
+    {
+      "url": "/shopping/kitchen/best-ice-cream-makers-uae/",
+      "title": "Best Ice Cream Makers in UAE 2026: Cuisinart vs Ninja CREAMi",
+      "image": "/shopping/assets/ice-cream-makers/cover.webp",
+      "category": "kitchen"
+    },
+    {
+      "url": "/shopping/kitchen/best-juicers-uae/",
+      "title": "Best Juicers in UAE 2026: Centrifugal, Slow & Citrus",
+      "image": "/shopping/assets/juicers/cover.webp",
+      "category": "kitchen"
+    },
+    {
+      "url": "/shopping/kitchen/best-microwave-ovens-uae/",
+      "title": "Best Microwave Ovens in UAE 2026: 23 L to 42 L",
+      "image": "/shopping/assets/microwave-ovens/cover.webp",
+      "category": "kitchen"
+    },
+    {
+      "url": "/shopping/kitchen/best-rice-cookers-uae/",
+      "title": "Best Rice Cookers in UAE 2026: 1.8 L to 2.8 L",
+      "image": "/shopping/assets/rice-cookers/cover.webp",
+      "category": "kitchen"
+    },
+    {
+      "url": "/shopping/home/best-robot-vacuum-cleaners-uae/",
+      "title": "Best Robot Vacuums in UAE 2026: From Studios to Villas",
+      "image": "/shopping/assets/robot-vacuums/cover.webp",
+      "category": "home"
+    },
+    {
+      "url": "/shopping/kitchen/best-sandwich-makers-uae/",
+      "title": "Best Sandwich Makers & Panini Grills in UAE 2026",
+      "image": "/shopping/assets/sandwich-makers/cover.webp",
+      "category": "kitchen"
+    },
+    {
+      "url": "/shopping/kitchen/best-stand-mixers-uae/",
+      "title": "Best Stand Mixers in UAE 2026: Kenwood vs KitchenAid",
+      "image": "/shopping/assets/stand-mixers/cover.webp",
+      "category": "kitchen"
+    },
+    {
+      "url": "/shopping/kitchen/best-toasters-uae/",
+      "title": "Best Toasters in UAE 2026: 2-Slice vs 4-Slice",
+      "image": "/shopping/assets/toasters/cover.webp",
+      "category": "kitchen"
+    },
+    {
+      "url": "/shopping/home/best-water-dispensers-uae/",
+      "title": "Best Water Dispensers in UAE 2026: Bottom-Loading, UV & Ice-Cold",
+      "image": "/shopping/assets/water-dispensers/cover.webp",
+      "category": "home"
+    },
+    {
+      "url": "/shopping/home/best-water-purifiers-uae/",
+      "title": "Best Water Purifiers in UAE 2026: Tap, Under-Sink or RO?",
+      "image": "/shopping/assets/water-purifiers/cover.webp",
+      "category": "home"
+    }
+  ]
+}
