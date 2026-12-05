@@ -1,0 +1,50 @@
+/* IonicRide tool design system. File is bundled by unify-tool-chrome.py. */
+@font-face{font-family:"DM Sans";src:url("/assets/tool-fonts/dm-sans-v17.woff2") format("woff2");font-style:normal;font-weight:400 800;font-display:swap}
+@font-face{font-family:Fraunces;src:url("/assets/tool-fonts/fraunces-v38.woff2") format("woff2");font-style:normal;font-weight:400 800;font-display:swap}
+html[data-ir-tool]{--ir-accent:#e8533f;--ir-accent-ink:#a42f20;--ir-ink:#17282c;--ir-muted:#56686a;--ir-line:#e0e4df;--ir-base:"DM Sans",system-ui,sans-serif;--ir-editorial:Fraunces,Georgia,serif}
+html[data-ir-tool] body{font-family:var(--ir-base)}
+html[data-ir-tool] :is(h1,h2,h3,.hero h1,.intro h1){font-family:var(--ir-editorial)}
+html[data-ir-tool] :is(input,select,textarea){font-family:var(--ir-base);font-size:16px!important}
+html[data-ir-tool] :is(input,select,textarea,button,a,summary):focus-visible{outline:3px solid var(--ir-accent-ink);outline-offset:3px}
+html[data-ir-tool] main :is(.eyebrow,.kicker){color:var(--ir-accent-ink)}
+html[data-ir-tool] main .button.primary{background:var(--ir-accent);border-color:var(--ir-accent);color:#151313}
+html[data-ir-tool] main .button.primary:hover:not(:disabled){background:#f36b5a;border-color:#f36b5a}
+html[data-ir-tool] main .button.primary:active:not(:disabled){background:#f77b6a;border-color:#f77b6a}
+html[data-ir-tool="directory"] main .hero .eyebrow{color:#f4c992}
+html[data-ir-tool] .ir-tool-wrap{width:min(1230px,calc(100% - 48px));margin-inline:auto}
+html[data-ir-tool] .ir-skip{position:absolute;left:12px;top:8px;z-index:100;background:#fff;color:var(--ir-ink);padding:12px 16px;border-radius:8px;transform:translateY(-200%)}
+html[data-ir-tool] .ir-skip:focus{transform:none}
+html[data-ir-tool] .ir-tool-header{position:static;inset:auto;z-index:auto;background:#fff;color:var(--ir-ink);border:0;border-bottom:1px solid var(--ir-line);font-family:var(--ir-base);font-size:15px}
+html[data-ir-tool] .ir-tool-top{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:24px}
+html[data-ir-tool] .ir-tool-header a,html[data-ir-tool] .ir-tool-footer a{color:inherit;text-decoration:none}
+html[data-ir-tool] .ir-tool-header a:hover,html[data-ir-tool] .ir-tool-footer a:hover{text-decoration:underline;text-underline-offset:4px}
+html[data-ir-tool] .ir-tool-brand{display:inline-flex;align-items:center;gap:9px;padding:8px 0;font-size:30px;font-weight:800;letter-spacing:-1.8px;line-height:1;white-space:nowrap}
+html[data-ir-tool] .ir-tool-brand b,html[data-ir-tool] .ir-foot-brand b{color:var(--ir-accent-ink)}
+html[data-ir-tool] .ir-tool-brand small{display:block;margin-top:6px;color:var(--ir-muted);font-size:10px;letter-spacing:1.2px;text-transform:uppercase}
+html[data-ir-tool] .ir-tool-mark{display:grid;place-items:center;width:36px;height:36px;color:#151313;background:var(--ir-accent);border-radius:10px;font-size:24px}
+html[data-ir-tool] :is(.ir-tool-nav,.ir-tool-subnav,.ir-tool-section-nav){display:flex;align-items:center;gap:8px 20px;font-weight:700}
+html[data-ir-tool] :is(.ir-tool-subnav,.ir-tool-section-nav){border-top:1px solid var(--ir-line);font-size:13px;line-height:1.3}
+html[data-ir-tool] :is(.ir-tool-nav,.ir-tool-subnav,.ir-tool-section-nav) a{display:inline-flex;align-items:center;min-height:44px;font-size:inherit;padding:0 4px}
+html[data-ir-tool] .ir-tool-section-nav a[aria-current="page"]{color:var(--ir-accent-ink);text-decoration:underline;text-underline-offset:6px}
+html[data-ir-tool] .ir-tool-section-nav{flex-wrap:wrap}
+html[data-ir-tool] .ir-tool-footer{margin-top:34px;padding:30px 0 14px;background:#f1f4ef;border:0;border-top:1px solid var(--ir-line);color:var(--ir-ink);font-family:var(--ir-base);font-size:14px}
+html[data-ir-tool] .ir-foot{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:24px}
+html[data-ir-tool] .ir-foot-brand{font-size:24px;font-weight:800;line-height:1;letter-spacing:-1px;margin-bottom:10px}
+html[data-ir-tool] .ir-foot h3{font:700 14px/1.3 var(--ir-base);margin:0 0 6px}
+html[data-ir-tool] .ir-foot a{display:flex;align-items:center;min-height:44px;width:fit-content}
+html[data-ir-tool] .ir-foot p,html[data-ir-tool] .ir-foot-bottom{color:var(--ir-muted);font-size:13px;margin:0}
+html[data-ir-tool] .ir-foot-bottom{margin-top:20px;padding-top:14px;border-top:1px solid var(--ir-line)}
+html[data-ir-tool] .ir-tool-note{padding:12px 0 0;color:var(--ir-muted);font-size:13px}
+@media(max-width:800px){
+ html[data-ir-tool] .ir-tool-wrap{width:calc(100% - 28px)}
+ html[data-ir-tool] .ir-tool-top{display:block;padding-top:10px;min-height:0}
+ html[data-ir-tool] :is(.ir-tool-nav,.ir-tool-subnav,.ir-tool-section-nav){overflow:auto;padding-inline:3px;flex-wrap:nowrap;white-space:nowrap;scrollbar-width:thin;gap:12px}
+ html[data-ir-tool] .ir-foot{grid-template-columns:1fr 1fr;gap:18px}
+ html[data-ir-tool] .ir-foot>div:first-child{grid-column:1/-1}
+}
+@media(max-width:345px){
+ html[data-ir-tool] .ir-foot{grid-template-columns:1fr}
+}
+@media print{
+ html[data-ir-tool] :is(.ir-tool-header,.ir-tool-footer,.ir-skip){display:none!important}
+}

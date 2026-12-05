@@ -1,0 +1,44 @@
+.ride-finder {--ride-line:#e0e4df;--ride-ink:#17282c;--ride-green:#153e35;--ride-accent:#e8533f;--ride-focus:#ad3428;font-family:"DM Sans",system-ui,sans-serif}
+.ride-main h1,.ride-main h2 {font-family:Fraunces,Georgia,serif}
+.ride-main {padding-bottom:48px}
+.ride-main [hidden] {display:none!important}
+.ride-main :focus-visible {outline:3px solid var(--ride-focus);outline-offset:3px}
+.ride-breadcrumbs {display:flex;align-items:center;flex-wrap:wrap;gap:8px;color:#56686a;margin:10px 0;font-size:.9rem}
+.ride-breadcrumbs a,.ride-note a,.ride-related a {display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:3px;color:#923326;font-weight:700}
+.ride-hero {background:var(--ride-green);border-radius:22px;padding:clamp(24px,6vw,62px);color:#fff}
+.ride-hero h1 {max-width:17ch;font-size:clamp(2.3rem,7vw,4.4rem);line-height:1.08;margin-bottom:12px}
+.ride-hero p {max-width:58ch;color:#e7efe9}
+.ride-hero .ride-label {font-size:.78rem;letter-spacing:.14em;font-weight:700;color:#ffd2c4;margin-bottom:10px}
+.ride-hero-link {display:inline-flex;align-items:center;gap:12px;padding:0 14px;min-height:44px;border-radius:8px;background:var(--ride-accent);color:#17282c;font-weight:700;margin-top:19px}
+.ride-note {background:#fff7f3;border-inline-start:3px solid var(--ride-accent);padding:14px 16px;border-radius:8px;margin:20px 0}
+.ride-note p {color:var(--ride-ink)}
+.ride-note a {margin-inline-end:16px}
+.ride-filters {margin:0 0 23px;padding:15px;background:#fff;border:1px solid var(--ride-line);border-radius:15px}
+.ride-fields {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:end}
+.ride-fields label {display:grid;gap:5px;font-size:.875rem;font-weight:700;color:var(--ride-ink)}
+.ride-fields input,.ride-fields select,.ride-fields button {font-family:inherit;font-size:16px;min-height:44px;border:1px solid #929d98;color:var(--ride-ink);background:#fff;border-radius:8px;padding:8px 10px;width:100%;min-width:0}
+.ride-fields button {background:#f2f6f3;font-weight:700;cursor:pointer}
+.ride-fields button:hover {background:#e4ede8}
+.ride-results-head {display:flex;gap:10px;align-items:center;justify-content:space-between;margin:15px 0}
+.ride-results-head h2,.ride-related h2 {font-size:clamp(1.65rem,4vw,2.2rem)}
+.ride-results-head p {font-variant-numeric:tabular-nums;font-weight:700;text-align:right}
+#ride-empty {padding:20px;background:#fff;border:1px solid var(--ride-line);border-radius:10px}
+.ride-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ride-card {display:flex;flex-direction:column;background:#fff;border:1px solid var(--ride-line);border-radius:15px;overflow:hidden;min-width:0}
+.ride-card-media {background:#f7f9f7;display:grid;place-items:center;min-width:0;height:172px;overflow:hidden}
+.ride-card-media img {width:100%;height:100%;max-height:172px;object-fit:contain}
+.ride-card-copy {padding:15px;display:flex;flex-direction:column;gap:10px;flex:1}
+.ride-kind {font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#6d564d}
+.ride-card h3 {font-size:1.15rem;line-height:1.25;overflow-wrap:anywhere}
+.ride-card h3 a:hover {color:#923326}
+.ride-specs {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:auto 0 0}
+.ride-specs div {padding:7px 5px;background:#f3f6f4;border-radius:8px;text-align:center}
+.ride-specs dt {font-size:.68rem;line-height:1.2;color:#425450}
+.ride-specs dd {margin:4px 0 0;font-weight:700;color:var(--ride-green);font-variant-numeric:tabular-nums}
+.ride-price {font-size:.875rem}
+.ride-card-link {min-height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 10px;background:#fff0ec;color:#923326;border-radius:8px;font-weight:700}
+.ride-related {margin-top:23px;padding:18px;background:#fff;border:1px solid var(--ride-line);border-radius:15px}
+.ride-related ul {margin:7px 0 0;padding-inline-start:18px}
+@media(max-width:900px){.ride-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ride-fields{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.ride-grid{grid-template-columns:1fr}.ride-card-media,.ride-card-media img{max-height:155px}.ride-main{width:calc(100% - 28px)}}
+@media(max-width:410px){.ride-fields{grid-template-columns:1fr}}

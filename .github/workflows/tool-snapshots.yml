@@ -1,0 +1,82 @@
+name: Refresh tool HTML snapshots
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ionicride-tool-snapshots-production
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    if: github.ref == 'refs/heads/main' && github.repository == 'asadwaleed2020/masterdata'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Validate and write the latest snapshots
+        run: |
+          python3 -B scripts/test-tool-snapshots.py
+          python3 -B scripts/update-tool-snapshots.py
+          git diff --check
+      - name: Save changed HTML to the production source branch
+        id: commit
+        run: |
+          set -euo pipefail
+          git add -- gold/index.html silver/index.html currency prayer
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git -c user.name='IonicRide snapshot bot' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh dated tool HTML snapshots [skip ci]'
+          git push origin HEAD:refs/heads/main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Queue a scoped Cloudflare Pages rebuild
+        env:
+          PAGES_DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_PAGES_DEPLOY_HOOK }}
+          DEPLOY_INTERVAL_HOURS: ${{ vars.CLOUDFLARE_PAGES_HOOK_INTERVAL_HOURS }}
+          RUN_EVENT: ${{ github.event_name }}
+          NEW_SNAPSHOT: ${{ steps.commit.outputs.changed }}
+        run: |
+          set -euo pipefail
+          if [[ -z "$PAGES_DEPLOY_HOOK" ]]; then
+            echo "::notice::HTML was saved to GitHub. No Cloudflare deploy hook is configured."
+            exit 0
+          fi
+          # Free Pages allows 500 monthly account-wide builds. Default to at most
+          # 372 scheduled builds/month; choose 1 only with sufficient quota.
+          interval="${DEPLOY_INTERVAL_HOURS:-2}"
+          [[ "$interval" =~ ^(1|2|3|4|6|8|12|24)$ ]] || { echo "::error::Invalid Pages hook interval"; exit 1; }
+          hour=$(TZ=Asia/Dubai date +%H)
+          if [[ "$RUN_EVENT" == "schedule" ]] && (( 10#$hour % interval != 0 )); then
+            echo "Repository snapshot is saved; next delivery window will publish it if production is behind."
+            exit 0
+          fi
+          # An earlier run may have committed during an odd hour without a build.
+          # Compare the deployed public HTML even when this run did not commit.
+          if [[ "$RUN_EVENT" == "schedule" && "$NEW_SNAPSHOT" != "true" ]]; then
+            set +e
+            python3 -B scripts/update-tool-snapshots.py --check-production
+            production_status=$?
+            set -e
+            if [[ "$production_status" -eq 0 ]]; then exit 0; fi
+            if [[ "$production_status" -ne 3 ]]; then
+              echo "::warning::Could not verify the currently published snapshot; skipping duplicate build."
+              exit 0
+            fi
+          fi
+          [[ "$PAGES_DEPLOY_HOOK" =~ ^https://api\.cloudflare\.com/client/v4/pages/webhooks/deploy_hooks/[A-Za-z0-9_-]+$ ]] || { echo "::error::Expected a Cloudflare Pages deploy hook URL"; exit 1; }
+          curl --fail --silent --max-time 30 --request POST --output "$RUNNER_TEMP/pages-hook-result.json" "$PAGES_DEPLOY_HOOK" || { echo "::error::Cloudflare did not accept the deployment request"; exit 1; }
+          python3 - "$RUNNER_TEMP/pages-hook-result.json" <<'PY'
+          import json, sys
+          from pathlib import Path
+          result = json.loads(Path(sys.argv[1]).read_text())
+          if result.get('success') is not True:
+              raise SystemExit('Cloudflare did not confirm a queued deployment')
+          print('Cloudflare accepted a Pages deployment request; verify completion in the dashboard.')
+          PY
