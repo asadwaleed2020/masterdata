@@ -1,0 +1,12 @@
+[data-ir-hijri][hidden]{display:none!important}
+.ir-news-edition>.ir-news-wrap>span.ir-news-datepair{display:flex;align-items:center;justify-content:center;gap:.5rem .7rem;flex-wrap:wrap;min-width:0;font-weight:500;letter-spacing:normal;text-transform:none;white-space:normal;text-align:center}
+.ir-news-datepair [data-news-date]{white-space:nowrap}
+.ir-hijri-home{display:inline-flex;align-items:center;gap:.28rem;white-space:nowrap;color:#ffdf9b;font-weight:750;font-variant-numeric:tabular-nums}
+.ir-hijri-home svg{width:1em;height:1em;flex:none}
+.ir-hijri-prayer{display:inline-flex;align-items:center;gap:.32rem .65rem;flex-wrap:wrap;margin:.15rem 0 .75rem;padding:.45rem .68rem;border:1px solid #d5e1d6;border-radius:.65rem;background:#f0f6ee;color:#204739;font-size:.89rem;line-height:1.35}
+.ir-hijri-prayer strong{font-variant-numeric:tabular-nums}
+.ir-hijri-prayer small{font-size:.75rem;color:#40594d}
+@media(max-width:620px){.ir-news-edition>.ir-news-wrap>span.ir-news-datepair{justify-content:flex-end;gap:.1rem .43rem}.ir-hijri-home{font-size:.68rem}}
+@media(max-width:350px){.ir-hijri-home{font-size:.62rem;gap:.16rem}}
+
+.ir-hijri-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
