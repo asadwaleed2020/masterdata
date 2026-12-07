@@ -15,3 +15,9 @@
 .live-q-dial figcaption{font-weight:700;color:#24483b}
 .live-qibla .result{overflow-wrap:anywhere}
 @media(max-width:680px){.live-qibla{grid-template-columns:1fr}.live-q-dial svg{width:min(100%,16rem)}}
+.live-qibla [hidden],.live-q-dial[hidden]{display:none}
+.live-q-dial[data-aligned] .live-q-top{fill:#247047}
+.live-q-dial[data-aligned] figcaption{color:#247047}
+.live-q-dial .live-q-marker-ring{fill:#fff8e7;stroke:#9b6926;stroke-width:1.5}
+.live-q-dial[data-aligned] .live-q-marker-ring{fill:#e0f6e7;stroke:#247047}
+.live-qibla:has(.live-q-dial[hidden]){grid-template-columns:1fr}
