@@ -1,0 +1,29 @@
+.live-qibla{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.88fr);grid-template-areas:"copy dial" "detail dial";column-gap:clamp(1rem,5vw,3.6rem);align-items:center;background:linear-gradient(125deg,#fffdf7,#f2f5ed);border:1px solid #dce3d6;border-radius:22px;padding:clamp(1.1rem,4vw,2.5rem)}
+.live-q-copy{grid-area:copy;align-self:end}
+.live-q-kicker{display:inline-block;margin-bottom:.35rem;color:#456553;font-size:.72rem;font-weight:800;letter-spacing:.16em}
+.live-qibla h2{margin:.1rem 0 .55rem;color:#192f27;font-size:clamp(1.45rem,3.2vw,2.35rem);line-height:1.12}
+.live-q-copy p{line-height:1.5;color:#364c41;margin:0 0 .9rem}
+.live-q-button{appearance:none;min-height:46px;padding:.6rem 1.15rem;border:1px solid #193c30;border-radius:9px;background:#193c30;color:#fff;font:inherit;font-weight:750;cursor:pointer}
+.live-q-button:is(:hover,:focus-visible){background:#2b5746}
+.live-q-button:focus-visible{outline:3px solid #1553a6;outline-offset:3px}
+.live-q-button[hidden]{display:none}
+.live-q-detail{grid-area:detail;align-self:start}
+.live-q-status{margin:.8rem 0 .25rem;color:#214537;font-weight:700;min-height:1.6em;line-height:1.4}
+.live-q-privacy{margin:.35rem 0 0;color:#405848;font-size:.88rem;line-height:1.45}
+.live-q-dial{grid-area:dial;min-width:0;margin:0;text-align:center}
+.live-q-dial svg{display:block;width:min(100%,21rem);height:auto;margin:auto;filter:drop-shadow(0 9px 12px #253c3226)}
+.live-q-dial figcaption{display:inline-flex;gap:.48rem;align-items:center;justify-content:center;margin:.55rem 0 0;padding:.28rem .72rem;border:1px solid #cfd8c9;border-radius:30px;background:#fffdf7;font-size:.84rem;font-weight:750;color:#344e3f;line-height:1.35}
+.live-q-dot{width:.5rem;height:.5rem;background:#76887b;border-radius:50%}
+.live-q-ticks{stroke:#668174;stroke-width:.95;stroke-linecap:round}
+.live-q-ticks .live-q-major{stroke:#315748;stroke-width:1.8}
+.live-q-cardinals,.live-q-idle-title{fill:#315548;text-anchor:middle;font:800 12px system-ui,sans-serif}
+.live-q-idle-title{letter-spacing:2.6px}
+.live-q-layer{visibility:hidden}
+.live-q-dial[data-live] .live-q-layer{visibility:visible}
+.live-q-dial[data-live] .live-q-idle{visibility:hidden}
+.live-q-dial[data-live] .live-q-dot{background:#247047}
+.live-q-dial[data-aligned] .live-q-top{fill:#9be3ad}
+.live-q-dial .live-q-marker-ring{fill:#fff8e7;stroke:#9b6926;stroke-width:1.5}
+.live-q-dial[data-aligned] .live-q-marker-ring{fill:#e0f6e7;stroke:#247047;stroke-width:2}
+.live-q-dial[data-aligned] figcaption{color:#205f39;border-color:#88bd96;background:#e9faeb}
+@media(max-width:680px){.live-qibla{grid-template-columns:minmax(0,1fr);grid-template-areas:"copy" "dial" "detail";gap:.9rem}.live-q-dial svg{width:min(100%,16rem)}.live-q-status{margin-top:0}}

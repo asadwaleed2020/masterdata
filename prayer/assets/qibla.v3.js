@@ -13,14 +13,22 @@
   }
   function tell(message) { if (status.textContent !== message) status.textContent = message; }
   function paint() {
-    if (!active || target === null || !latest || heading === null) { dial.hidden = true; return; }
+    const live = active && target !== null && latest && heading !== null;
+    dial.toggleAttribute('data-live',live);
+    if (!live) {
+      dial.removeAttribute('data-aligned');
+      face.removeAttribute('transform');
+      el('badge').textContent = active ? 'Waiting for a reading' : 'Compass off';
+      return;
+    }
     const angle = delta(target,heading), r = angle*Math.PI/180;
-    const aligned = Math.abs(angle) <= 5;
+    const aligned = Math.abs(angle) <= (dial.hasAttribute('data-aligned') ? 8 : 5);
     face.setAttribute('transform','rotate('+(-heading)+' 150 150)');
     needle.setAttribute('transform','rotate('+angle+' 150 150)');
     marker.setAttribute('transform','translate('+(150+86*Math.sin(r))+' '+(150-86*Math.cos(r))+')');
     dial.toggleAttribute('data-aligned',aligned);
-    dial.hidden = false;
+    const badge = aligned ? 'Approximately aligned' : 'Live compass';
+    if (el('badge').textContent !== badge) el('badge').textContent = badge;
     tell(aligned ? 'Approximately aligned with Qibla.' : 'Turn until the Kaaba icon meets the top marker.');
   }
   function stale(ms, callback) { clearTimeout(timer); timer = setTimeout(callback, ms); }
@@ -62,6 +70,7 @@
     active = true;
     start.textContent = 'Stop compass';
     start.setAttribute('aria-pressed','true');
+    paint();
     tell('Waiting for your location and compass…');
     // Ask for motion from the button gesture. Ask for location after the motion prompt.
     let permission;
