@@ -14,6 +14,10 @@ class ParserTests(unittest.TestCase):
         self.assertEqual(len(r["data"]),8)
         self.assertEqual(r["dataDate"],"2026-11-13")
         self.assertEqual(r["data"][0][2][0],[5,10])
+    def test_mismatched_unit_quarantined(self):
+        r=parse(self.fixture().replace("5.00 KG","5.00 L",1))
+        self.assertIsNone(r["data"][0][2][0])
+        self.assertEqual(len(r["excluded"]),1)
     def test_reject_invalid(self):
         with self.assertRaises(ValueError): parse(self.fixture().replace("10.00 AED","invalid"))
     def test_reject_missing_date(self):
