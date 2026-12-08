@@ -1,5 +1,5 @@
 # IonicRide Grocery Saver — development branch
-Status: prototype only. No government product records or price observations imported yet. Do not merge to main or publish as live data until the source is verified.
+Status: prototype only. Limited Ministry commodity-level research sample is embedded in the preview (8 commodities, 6 retailers, 46 non-missing price/pack examples); no exact-product/branch records imported. Do not merge to main or publish as live data until the source is verified.
 
 ## Scope
 37 starter grocery comparison groups based on common household purchases (not a verified Ministry product inventory). Keep only frequently purchased essentials such as eggs, milk, rice, oil, poultry, vegetables and water. Within a group, match exact brand, pack size, variant and specification before comparing prices. For fresh goods, use matching origin/grade/specification when available.
@@ -8,7 +8,7 @@ Official source: https://www.moet.gov.ae/en/essential-goods-prices-platform
 Open data policy: https://www.moet.gov.ae/en/open-data-policy
 Terms: https://www.moet.gov.ae/en/web/guest/terms-of-use
 
-The government dashboard publishes price information, but a downloadable dataset/API and dataset-specific reuse conditions have not been confirmed. No automated requests to the government or retailers are enabled. Do not infer permission from public visibility.
+The public dashboard at https://www.moet.gov.ae/en/web/guest/essential-goods-prices-platform was retrieved on 2026-12-08. It shows commodity/retailer price and package quantity, with page update 2026-12-07 21:07:49 UAE time. Individual observation dates, exact product IDs and branch details are not available in the summary. The small research sample supports package-size filters and price-per-unit comparisons, not same-brand or same-branch baskets. A downloadable dataset/API and dataset-specific commercial reuse conditions remain unconfirmed. General open-data reuse policy and separate website copyright restrictions both need consideration. Do not treat the sample as a licensed feed. No automated requests to the government or retailers are enabled. Do not infer permission from public visibility.
 
 ## Import format
 Create a CSV with these headers:
