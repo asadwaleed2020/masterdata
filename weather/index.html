@@ -1,4 +1,4 @@
-<!doctype html><html lang="en-AE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UAE Weather Today, Hourly &amp; 7-Day Forecast | IonicRide</title><meta name="description" content="Check UAE weather by city: current temperature, feels-like, wind, humidity, hourly rain and a seven-day forecast for all seven emirates."><link rel="canonical" href="https://ionicride.com/weather/"><meta name="theme-color" content="#102335"><link rel="stylesheet" href="/assets/newsroom.v1.css"><link rel="stylesheet" href="/assets/newsroom-shortcuts.v1.css"><script src="/assets/newsroom.v1.js" defer></script><link rel="stylesheet" href="/assets/uae-tools/weather-desk.v1.css"><script src="/assets/uae-tools/weather-desk.v1.js" defer></script></head><body class="ir-news-front"><a class="ir-news-skip" href="#main">Skip to content</a><!-- newsroom:header:start -->
+<!doctype html><html lang="en-AE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UAE Weather, Air Quality &amp; Tide Tables | IonicRide</title><meta name="description" content="Check UAE weather across all seven emirates, with an hourly and seven-day forecast, monthly climate averages, Dubai and Abu Dhabi air quality, and port tide tables."><link rel="canonical" href="https://ionicride.com/weather/"><meta name="theme-color" content="#102335"><link rel="stylesheet" href="/assets/newsroom.v1.css"><link rel="stylesheet" href="/assets/newsroom-shortcuts.v1.css"><script src="/assets/newsroom.v1.js" defer></script><link rel="stylesheet" href="/assets/uae-tools/weather-desk.v2.css"><script src="/assets/uae-tools/weather-desk.v1.js" defer></script><script src="/assets/uae-tools/weather-extras.v1.js" defer></script></head><body class="ir-news-front"><a class="ir-news-skip" href="#main">Skip to content</a><!-- newsroom:header:start -->
 <header class="ir-news-header">
   <div class="ir-news-edition"><div class="ir-news-wrap"><span><i></i> UAE edition</span><time data-news-date hidden></time><div><a href="/about-us/">About</a><a href="/editorial-policy/">Editorial standards</a></div></div></div>
   <div class="ir-news-mast ir-news-wrap">
@@ -24,11 +24,12 @@
       <option value="fujairah">Fujairah</option><option value="umm-al-quwain">Umm Al Quwain</option>
     </select></div>
   </div>
+  <nav class="wx-jump" aria-label="On this page"><a href="#weather-now">Now</a><a href="#weekly">7-day forecast</a><a href="#monthly">Monthly averages</a><a href="#air-quality">Air quality</a><a href="#tides">Tides</a></nav>
   <p class="wx-status" id="wx-status" role="status">Loading the Dubai forecast…</p>
   <noscript><p>Enable JavaScript to select a city and view its forecast.</p></noscript>
   <button type="button" class="wx-retry" id="wx-retry" hidden>Try again</button>
   <div id="wx-data" hidden>
-    <section class="wx-current" aria-labelledby="wx-location" id="wx-current">
+    <section class="wx-current" aria-labelledby="wx-location" id="wx-current"><span id="weather-now" aria-hidden="true"></span>
       <svg class="wx-horizon" viewBox="0 0 900 160" preserveAspectRatio="none" aria-hidden="true"><path d="M0 133Q100 106 182 130T342 133Q390 116 428 121L428 111H450V96H466V115H492V73H505V98H521V63H535V99H557V44H566V32H573L577 5L581 32H587V57H594V99H618V77H634V113H650V95H664V110H686V122Q753 100 805 123T900 126V160H0Z" fill="currentColor"/><path d="M0 144Q188 111 358 150T710 138T900 148" fill="none" stroke="currentColor" stroke-width="2"/></svg>
       <div class="wx-current-top"><div><p class="wx-current-kicker">CURRENT-HOUR FORECAST</p><h2 id="wx-location"></h2><p id="wx-time"></p></div><span id="wx-hero-icon" class="wx-hero-icon" aria-hidden="true"></span></div>
       <div class="wx-main-reading"><div id="wx-temp"></div><div><strong id="wx-condition"></strong><p id="wx-feels"></p></div></div>
@@ -39,15 +40,38 @@
       <ol id="wx-hours" class="wx-hours" tabindex="0" aria-label="Scrollable hourly forecast"></ol>
       <p class="wx-hint" id="wx-hour-note">Swipe or scroll to see later hours. Rain is shown only where a one-hour amount is available.</p>
     </section>
-    <section class="wx-panel" aria-labelledby="wx-days-title">
+    <section class="wx-panel" id="weekly" aria-labelledby="wx-days-title">
       <div class="wx-panel-head"><div><p class="wx-eyebrow">STARTING TOMORROW</p><h2 id="wx-days-title">7-day outlook</h2></div><span>Daily low and high</span></div>
       <ol id="wx-days" class="wx-days"></ol>
       <p class="wx-hint">Daily ranges use available forecast points. The icon represents conditions near midday.</p>
     </section>
   </div>
-  <section class="wx-below" aria-labelledby="wx-below-title"><div><p class="wx-eyebrow">PLAN AHEAD</p><h2 id="wx-below-title">More local tools</h2></div>
-    <div class="wx-tool-links"><a href="/air-quality/"><span aria-hidden="true">◎</span><div><strong>Air quality</strong><small>Dubai and Abu Dhabi readings</small></div><b aria-hidden="true">↗</b></a>
-    <a href="/marine/"><span aria-hidden="true">≋</span><div><strong>Marine and tides</strong><small>Coastal outlook and tide sources</small></div><b aria-hidden="true">↗</b></a></div>
+  <section class="wx-panel" id="monthly" aria-labelledby="wx-month-title">
+    <div class="wx-panel-head"><div><p class="wx-eyebrow">1991–2020 CLIMATE AVERAGES</p><h2 id="wx-month-title">Month by month</h2></div><span>Not a 30-day forecast</span></div>
+    <p id="wx-climate-status" role="status">Loading climate averages…</p>
+    <div id="wx-climate" hidden>
+      <div class="wx-month-focus"><div><span class="wx-mini">TYPICAL WEATHER</span><strong id="wx-month-name"></strong></div><div><span class="wx-mini">AVERAGE TEMP.</span><strong id="wx-month-temp"></strong></div><div><span class="wx-mini">DAILY RAINFALL AVG.</span><strong id="wx-month-rain"></strong></div></div>
+      <details class="wx-climate-details"><summary>Compare all 12 months</summary><table class="wx-climate-table"><caption class="wx-sr" id="wx-month-caption">Monthly climate averages</caption><thead><tr><th scope="col">Month</th><th scope="col">Avg. temp.</th><th scope="col">Avg. rain per day</th></tr></thead><tbody id="wx-month-rows"></tbody></table></details>
+    </div>
+    <p class="wx-hint">Source: <a href="https://power.larc.nasa.gov/docs/services/api/temporal/climatology/">NASA POWER / MERRA-2</a>. These are long-term averages for a grid near each city, not predictions. Nearby cities may share the same grid data; rainfall averages include dry days.</p>
+  </section>
+  <section class="wx-panel" id="air-quality" aria-labelledby="wx-air-title">
+    <div class="wx-panel-head"><div><p class="wx-eyebrow">CITY-CENTRE READINGS</p><h2 id="wx-air-title">Air quality</h2></div><span>Dubai and Abu Dhabi</span></div>
+    <div class="wx-air-grid">
+      <article class="wx-air-card" data-wx-air="dubai"><h3>Dubai</h3><p aria-live="polite" data-air-state>Checking current data…</p><dl hidden data-air-data><div><dt>PM2.5</dt><dd data-air-pm25></dd></div><div><dt>PM10</dt><dd data-air-pm10></dd></div></dl><p data-air-note class="wx-hint"></p><a href="/air-quality/dubai/">Dubai air quality details ↗</a></article>
+      <article class="wx-air-card" data-wx-air="abu-dhabi"><h3>Abu Dhabi</h3><p aria-live="polite" data-air-state>Checking current data…</p><dl hidden data-air-data><div><dt>PM2.5</dt><dd data-air-pm25></dd></div><div><dt>PM10</dt><dd data-air-pm10></dd></div></dl><p data-air-note class="wx-hint"></p><a href="/air-quality/abu-dhabi/">Abu Dhabi air quality details ↗</a></article>
+    </div>
+    <p class="wx-hint">Data: <a href="https://www.weatherapi.com/">WeatherAPI.com</a> or <a href="https://www.xweather.com/">Vaisala Xweather</a>, as shown. Third-party estimates may not match your exact location or time. For safety decisions and emergencies, consult official monitoring and relevant authorities.</p>
+  </section>
+  <section class="wx-panel wx-tide" id="tides" aria-labelledby="wx-tide-title">
+    <div class="wx-panel-head"><div><p class="wx-eyebrow">PORT-BY-PORT</p><h2 id="wx-tide-title">Tides</h2></div><span>Official port tables</span></div>
+    <p>Pick the exact port and year for published high and low water predictions. These are port tables, not a live tide gauge.</p>
+    <div class="wx-tide-grid" id="wx-port-grid">
+<article><h3>Saqr Port</h3><p><a href="https://rakports.ae/wp-content/uploads/2025/10/Saqr-Port-Tide-Prediction-for-2026.pdf" aria-label="Saqr Port 2026 tide table PDF">2026 PDF ↗</a><a href="https://www.rakports.ae/wp-content/uploads/2026/12/Saqr-Port-Tide-Prediction-for-2027.pdf" aria-label="Saqr Port 2027 tide table PDF">2027 PDF ↗</a></p></article>
+<article><h3>Ras Al Khaimah Port</h3><p><a href="https://rakports.ae/wp-content/uploads/2025/10/Ras-Al-Khaimah-Port-Tide-Table-for-2026.pdf" aria-label="Ras Al Khaimah Port 2026 tide table PDF">2026 PDF ↗</a><a href="https://www.rakports.ae/wp-content/uploads/2026/12/Ras-Al-Khaimah-Port-Tide-Prediction-for-2027.pdf" aria-label="Ras Al Khaimah Port 2027 tide table PDF">2027 PDF ↗</a></p></article>
+<article><h3>Al Jazeera Port</h3><p><a href="https://rakports.ae/wp-content/uploads/2025/10/Al-Jazeera-Port-Tide-Table-for-2026.pdf" aria-label="Al Jazeera Port 2026 tide table PDF">2026 PDF ↗</a><a href="https://www.rakports.ae/wp-content/uploads/2026/12/Al-Jazeera-Port-Tide-Table-for-2027.pdf" aria-label="Al Jazeera Port 2027 tide table PDF">2027 PDF ↗</a></p></article>
+    </div>
+    <p class="wx-hint">Other locations: <a href="https://www.dm.gov.ae/survey-department/permanent-tidal-station/">Dubai Municipality tidal station</a> · <a href="https://fujairahport.ae/marine-centre/navigational-information/">Fujairah Port tidal reference</a>. These references are not daily high/low tables. Use the local chart datum and the latest port notices before navigating. <a href="/marine/">Marine planning and sources ↗</a></p>
   </section>
   <p class="wx-source">Forecast data: <a href="https://api.met.no/weatherapi/locationforecast/2.0/documentation">MET Norway</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Temperatures are rounded; IonicRide estimates feels-like in the shade using wind and humidity. This is a city-centre model forecast, not a station reading or an emergency alert. <span id="wx-model"></span></p>
 </main><!-- newsroom:footer:start -->
