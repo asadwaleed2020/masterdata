@@ -1,0 +1,6 @@
+[data-home-weather][hidden]{display:none!important}
+.ir-news-edition .ir-home-wx{display:inline-flex;gap:.12em .35em;align-items:center;justify-content:flex-end;flex-wrap:wrap;max-width:100%;text-decoration:none;font-weight:700;font-variant-numeric:tabular-nums}
+.ir-home-wx .ir-home-wx-reading,.ir-home-wx [data-wx-feels]{white-space:nowrap}
+.ir-home-wx [data-wx-feels]{font-weight:500;font-size:.92em}
+.ir-home-wx [data-wx-feels]:empty{display:none}
+@media(max-width:390px){.ir-news-edition .ir-home-wx{font-size:.68rem}}
