@@ -1,0 +1,7 @@
+[data-dubai-weather][hidden],[data-wx-fallback][hidden]{display:none!important}
+.ir-news-edition .ir-home-wx{display:inline-flex;gap:.3em;align-items:center;text-decoration:none;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ir-home-wx [data-wx-feels]{font-weight:500;font-size:.92em}
+.ir-home-wx [data-wx-feels]:empty{display:none}
+.ir-weather-now{display:grid;gap:.35rem;margin:1rem 0;padding:1rem 1.25rem;border:1px solid #d7e6e1;border-radius:1rem;background:#f4f8f6}
+.ir-weather-now strong{font-size:1.55rem}.ir-weather-now h2,.ir-weather-now p{margin:0}
+@media(max-width:390px){.ir-news-edition .ir-home-wx{font-size:.68rem}}
