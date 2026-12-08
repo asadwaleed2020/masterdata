@@ -1,4 +1,4 @@
-<!doctype html><html lang="en-AE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UAE Weather, Air Quality &amp; Tide Tables | IonicRide</title><meta name="description" content="Check UAE weather across all seven emirates, with an hourly and seven-day forecast, monthly climate averages, Dubai and Abu Dhabi air quality, and port tide tables."><link rel="canonical" href="https://ionicride.com/weather/"><meta name="theme-color" content="#102335"><link rel="stylesheet" href="/assets/newsroom.v1.css"><link rel="stylesheet" href="/assets/newsroom-shortcuts.v1.css"><script src="/assets/newsroom.v1.js" defer></script><link rel="stylesheet" href="/assets/uae-tools/weather-desk.v2.css"><script src="/assets/uae-tools/weather-desk.v1.js" defer></script><script src="/assets/uae-tools/weather-extras.v1.js" defer></script></head><body class="ir-news-front"><a class="ir-news-skip" href="#main">Skip to content</a><!-- newsroom:header:start -->
+<!doctype html><html lang="en-AE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UAE Weather, Air Quality &amp; Tide Tables | IonicRide</title><meta name="description" content="Check UAE weather across all seven emirates, with an hourly and seven-day forecast, monthly climate averages, Dubai and Abu Dhabi air quality, and port tide tables."><link rel="canonical" href="https://ionicride.com/weather/"><meta name="theme-color" content="#102335"><link rel="stylesheet" href="/assets/newsroom.v1.css"><link rel="stylesheet" href="/assets/newsroom-shortcuts.v1.css"><script src="/assets/newsroom.v1.js" defer></script><link rel="stylesheet" href="/assets/uae-tools/weather-desk.v3.css"><script type="module" src="/assets/uae-tools/weather-desk.v3.mjs"></script><script src="/assets/uae-tools/weather-extras.v2.js" defer></script></head><body class="ir-news-front"><a class="ir-news-skip" href="#main">Skip to content</a><!-- newsroom:header:start -->
 <header class="ir-news-header">
   <div class="ir-news-edition"><div class="ir-news-wrap"><span><i></i> UAE edition</span><time data-news-date hidden></time><div><a href="/about-us/">About</a><a href="/editorial-policy/">Editorial standards</a></div></div></div>
   <div class="ir-news-mast ir-news-wrap">
@@ -22,10 +22,10 @@
       <option value="dubai">Dubai</option><option value="abu-dhabi">Abu Dhabi</option><option value="sharjah">Sharjah</option>
       <option value="ajman">Ajman</option><option value="ras-al-khaimah">Ras Al Khaimah</option>
       <option value="fujairah">Fujairah</option><option value="umm-al-quwain">Umm Al Quwain</option>
-    </select></div>
+    </select><button type="button" class="wx-locate" id="wx-locate">Use my location</button><p class="wx-loc-note" id="wx-loc-note" role="status"></p></div>
   </div>
   <nav class="wx-jump" aria-label="On this page"><a href="#weather-now">Now</a><a href="#weekly">7-day forecast</a><a href="#monthly">Monthly averages</a><a href="#air-quality">Air quality</a><a href="#tides">Tides</a></nav>
-  <p class="wx-status" id="wx-status" role="status">Loading the Dubai forecast…</p>
+  <p class="wx-status" id="wx-status" role="status">Finding your forecast…</p>
   <noscript><p>Enable JavaScript to select a city and view its forecast.</p></noscript>
   <button type="button" class="wx-retry" id="wx-retry" hidden>Try again</button>
   <div id="wx-data" hidden>
@@ -73,7 +73,7 @@
     </div>
     <p class="wx-hint">Other locations: <a href="https://www.dm.gov.ae/survey-department/permanent-tidal-station/">Dubai Municipality tidal station</a> · <a href="https://fujairahport.ae/marine-centre/navigational-information/">Fujairah Port tidal reference</a>. These references are not daily high/low tables. Use the local chart datum and the latest port notices before navigating. <a href="/marine/">Marine planning and sources ↗</a></p>
   </section>
-  <p class="wx-source">Forecast data: <a href="https://api.met.no/weatherapi/locationforecast/2.0/documentation">MET Norway</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Temperatures are rounded; IonicRide estimates feels-like in the shade using wind and humidity. This is a city-centre model forecast, not a station reading or an emergency alert. <span id="wx-model"></span></p>
+  <p class="wx-source">Forecast data: <a href="https://api.met.no/weatherapi/locationforecast/2.0/documentation">MET Norway</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Temperatures are rounded; IonicRide estimates feels-like in the shade using wind and humidity. This is a city-centre model forecast, not a station reading or an emergency alert. Network location is approximate. If you use device location, coordinates stay in your browser; only the matched forecast city is requested. <span id="wx-model"></span></p>
 </main><!-- newsroom:footer:start -->
 <footer class="ir-news-footer"><div class="ir-news-wrap">
   <div class="ir-news-footgrid"><div><a class="ir-news-wordmark" href="/" aria-label="IonicRide home">IonicRide<span>.</span></a><p>Independent guides, calculators and research for everyday life in the UAE.</p></div>
