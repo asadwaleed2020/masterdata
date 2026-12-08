@@ -25,7 +25,7 @@ def parse(html):
     if table is None: raise ValueError("Ministry commodity table missing")
     stores=cols[3:]
     if len(set(stores))!=len(stores): raise ValueError("Duplicate retailer headings")
-    data=[];seen=set()
+    data=[];seen=set();excluded=[]
     for row in table.find_all("tr")[1:]:
         cells=[c.get_text(" ",strip=True) for c in row.find_all(["td","th"])]
         if len(cells)<2 or not ESSENTIAL.search(cells[1]): continue
@@ -33,13 +33,16 @@ def parse(html):
         name=cells[1];unit=UNITS.get(cells[2].lower())
         if not unit or name in seen: raise ValueError("Unexpected unit or duplicate commodity")
         seen.add(name);prices=[]
-        for raw in cells[3:]:
+        for retailer, raw in zip(stores,cells[3:]):
             if raw.strip() in ("","-","—","N/A"): prices.append(None);continue
             m=PAIR.fullmatch(raw)
             if not m: raise ValueError("Unrecognized price/pack: "+raw[:100])
             price,qty=(float(x.replace(",","")) for x in m.groups()[:2])
-            if UNITS[m[3].lower()]!=unit or not 0<price<=100000 or not 0<qty<=10000:
-                raise ValueError("Invalid price or unit")
+            if not 0<price<=100000 or not 0<qty<=10000:
+                raise ValueError("Invalid price or quantity")
+            if UNITS[m[3].lower()]!=unit:
+                excluded.append({"commodity":name,"retailer":retailer,"reason":"incompatible unit","raw":raw})
+                prices.append(None);continue
             prices.append([qty,price])
         data.append([name,unit,prices])
     if len(data)<8 or sum(sum(x is not None for x in d[2]) for d in data)<40:
@@ -51,7 +54,8 @@ def parse(html):
         try: date=datetime.strptime(dates[0],fmt).date().isoformat();break
         except ValueError: pass
     if not date: raise ValueError("Unknown data date")
-    return {"source":SOURCE,"dataDate":date,"retrievedAt":datetime.now(timezone.utc).isoformat(),"scope":"commodity-summary; no brand or branch","stores":stores,"data":data}
+    if date>datetime.now(timezone.utc).date().isoformat(): raise ValueError("Future source data date")
+    return {"source":SOURCE,"dataDate":date,"retrievedAt":datetime.now(timezone.utc).isoformat(),"scope":"commodity-summary; no brand or branch","stores":stores,"data":data,"excluded":excluded}
 def fetch():
     robots="https://www.moet.gov.ae/robots.txt"
     with urlopen(Request(robots,headers={"User-Agent":UA}),timeout=20) as r:
