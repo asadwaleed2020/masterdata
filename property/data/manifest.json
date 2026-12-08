@@ -1,0 +1,16 @@
+{
+  "asOf": "2026-12-04",
+  "source": "Data Dubai (datadubai.ae), Continental Club Property — based on Dubai Land Department open data",
+  "license": "CC BY 4.0",
+  "sourceUrl": "https://github.com/datadubai/dubai-real-estate-dld",
+  "methodology": "https://datadubai.ae/methodology/",
+  "blobs": {
+    "rents_by_community": "a8c1bc70350972ce2d44561d2ee99ddefb2466d0",
+    "community_bedrooms": "9f2cd400844902e8541ed4679e39e8c7d770a6d5",
+    "market_monthly": "7c0518d199c093b149761644afbeaef53cd8c3e0",
+    "projects": "b09873896b475b324364c45b34ac0f6f3fe750c8",
+    "communities": "1e60c6765274db1ecc7cd05ff107fc21572f03f9",
+    "yields_by_community": "f5fdc1b840b61ee1711260600ba572b4a65a2497",
+    "community_monthly": "100b5d6c6ffa978464a89a47b11303c257b42d8e"
+  }
+}
