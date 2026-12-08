@@ -1,0 +1,46 @@
+name: Grocery Saver validation and refresh
+on:
+  push:
+    branches: ['feature/ionicride-grocery-saver-v1']
+    paths: ['grocery-saver/**', 'tools/grocery-saver/**', '.github/workflows/grocery-saver.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '30 2 * * *'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4
+      - run: python tools/grocery-saver/test_refresh.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node tools/grocery-saver/test_browser.cjs
+  refresh:
+    if: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && vars.MOET_REUSE_BASIS != '' }}
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4
+      - run: python tools/grocery-saver/refresh_ministry.py --reuse-basis "$MOET_REUSE_BASIS" --output /tmp/ministry-snapshot.json
+        env:
+          MOET_REUSE_BASIS: ${{ vars.MOET_REUSE_BASIS }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ministry-validated-snapshot
+          path: /tmp/ministry-snapshot.json
+          retention-days: 7
