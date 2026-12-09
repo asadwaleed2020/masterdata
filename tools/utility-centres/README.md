@@ -1,0 +1,12 @@
+# UAE utility centres — development only, 2026-12-09
+No paid API purchased. No production merge or navigation changes. All pages noindex. 
+- Fuel: verified official December 2026 WAM committee rates in utility-centres/data.json; monthly freshness label, no automatic collection. Review WAM announcement each month and update month, announced, rates, and source link in HTML and JSON. Never silently carry last month forward as current.
+- Traffic: TomTom adapter at functions/api/utility-route.js. Fixed routes, secret server-side, explicitly disabled until commercial terms/quotas reviewed and UTILITY_ROUTE_ENABLED=true, TOMTOM_API_KEY and UTILITY_ROUTE_LIMITER (compatible rate limit binding) configured. Per-client limiter is not an overall spend cap: configure provider quota and billing protection before enabling. No live call made. Manual calculator works without key.
+- Flights: Aviationstack commercial licence required; free tier noncommercial. Adapter at functions/api/utility-flights.js requires UTILITY_FLIGHT_ENABLED=true, AVIATIONSTACK_KEY, UTILITY_FLIGHT_LIMITER, and provider quota. 50 records max, no claim complete. Official airport links available.
+- Money transfer: six providers, twelve currencies, rank only entered same-budget quotes; no provider rates or fees invented. Need authorized actual quotes/feed with amount, corridor, method, expiry, fee and timestamp.
+- Amazon and Noon: compare user-entered checkout totals; no merchant price scraping, price history or affiliate feed integration. Amazon policy restricts caching to 24 hours; determine exact permission before tracking historical prices. https://affiliate-program.amazon.ae/help/operating/policies/
+- Dining: six date-specific offers from original venue sites; expire automatically using UAE date, no bookings or affiliate feeds. Review terms before public publishing.
+- Car: user-entered comparable asking prices median and interquartile range, no independent market valuation data. Licensed feed needed; GCC Car Deals commercial data option https://gcccardeals.com/en-ae/business.
+- Marine: official marine warning and port references; existing site marine page needs separate integration audit. Free Open-Meteo API is noncommercial https://open-meteo.com/en/pricing. No live tide data added.
+- Grocery/property remain in separate development branches, not included in this suite.
+- Tests use static HTTP and mocked unavailable API responses, not live integrations. Check CI before release.
