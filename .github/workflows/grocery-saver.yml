@@ -25,6 +25,11 @@ jobs:
       - run: npm install --no-save --package-lock=false playwright
       - run: npx playwright install --with-deps chromium
       - run: node tools/grocery-saver/test_browser.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: grocery-saver-browser-test-pack
+          path: grocery-test-pack/
+          retention-days: 7
   refresh:
     if: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && vars.MOET_REUSE_BASIS != '' }}
     needs: validate
