@@ -1,5 +1,9 @@
 const {chromium}=require("playwright");
 const assert=require("node:assert/strict");
+const fs=require("node:fs");
+const preview="grocery-test-pack";
+fs.mkdirSync(preview,{recursive:true});
+fs.copyFileSync("grocery-saver/index.html",preview+"/index.html");
 (async()=>{
  const browser=await chromium.launch({headless:true});
  try{
@@ -10,6 +14,9 @@ const assert=require("node:assert/strict");
  assert.equal(await page.locator("#catalog article").count(),200);
  assert.equal(await page.locator("#category option").count(),13);
  assert.equal(await page.locator("#moet-product option").count(),18);
+ await page.selectOption("#moet-product",{label:"White eggs"});
+ assert.match(await page.locator("#moet-summary").innerText(),/Carrefour/);
+ await page.screenshot({path:preview+"/ministry-"+viewport.width+".png",fullPage:false});
  await page.selectOption("#moet-product",{label:"Powdered milk"});
  assert.equal(await page.locator("#moet-results tr").count(),11);
  await page.selectOption("#moet-product",{label:"Red lentils (dry and canned)"});
@@ -34,6 +41,7 @@ const assert=require("node:assert/strict");
  const stale=new Date(Date.now()-10*86400000).toISOString().slice(0,10);
  const record=(groupId,productName,retailer,price,observedAt=day)=>({groupId,productId:groupId+"--synthetic-test",productName,retailer,emirate:"Dubai",branch:"Synthetic branch",price,observedAt,sourceUrl:"https://example.com/test-fixture",rights:"own-observation",rightsEvidence:"Synthetic fixture, no publication"});
  const fixture=[record("milk-2-l","Test milk 2 L","Test A",10),record("milk-2-l","Test milk 2 L","Test B",12),record("milk-2-l","Test milk 2 L","Test C",1),record("milk-2-l","Test milk 2 L","Test D",1,stale),record("eggs-30-pcs","Test eggs 30 pcs","Test A",15),record("eggs-30-pcs","Test eggs 30 pcs","Test B",20),record("eggs-30-pcs","Test eggs 30 pcs","Test D",1,stale)];
+ fs.writeFileSync(preview+"/synthetic-test-basket.json",JSON.stringify(fixture,null,2)+"\n");
  await page.locator("#file").setInputFiles({name:"fixture.json",mimeType:"application/json",buffer:Buffer.from(JSON.stringify(fixture))});
  await page.waitForFunction(()=>document.getElementById("importmsg").textContent.includes("Loaded 7"));
  await page.selectOption("#area","Dubai");
@@ -46,8 +54,11 @@ const assert=require("node:assert/strict");
  assert.match(totals,/7\.00/);
  assert.match(totals,/Test C[^\n]*1\/2 items, incomplete/);
  assert.doesNotMatch(totals,/Test D/);
+ await page.locator("#totals").scrollIntoViewIfNeeded();
+ await page.screenshot({path:preview+"/basket-"+viewport.width+".png",fullPage:false});
  assert.deepEqual(errors,[]);
 
+ fs.writeFileSync(preview+"/READ-ME.txt","GROCERY SAVER DEVELOPMENT TEST ONLY\nOpen index.html in your browser after unzipping.\nThe Ministry table contains historical commodity-level prices, not live store quotations.\nTo test the basket, import synthetic-test-basket.json, select Dubai, and add Test milk 2 L and Test eggs 30 pcs. Test A totals AED 25, Test B AED 32. Test C is incomplete; stale Test D must not rank. All test brands, stores and prices in the JSON are invented only for testing. The fixture expires after seven days under the freshness rule. Do not publish it.\n");
  console.log("PASS",viewport);
  await page.close();
  }
