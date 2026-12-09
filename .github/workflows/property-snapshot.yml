@@ -1,0 +1,21 @@
+name: Property snapshot review
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 3 * * 1'
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          minimum=$(python3 -c 'import json; print(json.load(open("property/data/manifest.json"))["asOf"])')
+          python3 tools/property/refresh_snapshot.py --minimum-date "$minimum" --output /tmp/property-review
+      - uses: actions/upload-artifact@v4
+        with:
+          name: property-reviewed-candidate
+          path: /tmp/property-review/
+          retention-days: 14
