@@ -1,0 +1,139 @@
+{
+  "fuel": {
+    "month": "2026-12",
+    "announced": "2026-11-30",
+    "source": "https://www.wam.ae/en/article/c3ilgt6-uae-petrol-diesel-prices-for-december-2026",
+    "rates": {
+      "E-Plus 91": 3.09,
+      "Special 95": 3.16,
+      "Super 98": 3.28,
+      "Diesel": 4.24
+    }
+  },
+  "providers": [
+    [
+      "Al Ansari Exchange",
+      "https://alansariexchange.com/"
+    ],
+    [
+      "LuLu Exchange",
+      "https://luluexchange.com/"
+    ],
+    [
+      "Al Fardan Exchange",
+      "https://alfardanexchange.com/"
+    ],
+    [
+      "du Pay",
+      "https://dupay.ae/en/help/articles/how-much-time-does-it-take-for-my-transfer-to-reach-the-beneficiary"
+    ],
+    [
+      "e& money",
+      "https://www.eandmoney.com/en/send-abroad.html"
+    ],
+    [
+      "Taptap Send",
+      "https://support.taptapsend.com/en/sending-countries/how-do-i-send-money-from-the-uae/taptap-send-is-now-licensed-by-the-central-bank-of-the-uae"
+    ]
+  ],
+  "airports": [
+    [
+      "DXB · Dubai International",
+      "https://dubaiairports.ae/flight-status?type=arrivals",
+      "https://dubaiairports.ae/flight-status"
+    ],
+    [
+      "DWC · Al Maktoum",
+      "https://dwc.dubaiairports.ae/flight-status?type=arrivals",
+      "https://dwc.dubaiairports.ae/flight-status?type=departures"
+    ],
+    [
+      "AUH · Zayed International",
+      "https://www.zayedinternationalairport.ae/en/flights-and-check-in/flight-status/arrivals",
+      "https://www.zayedinternationalairport.ae/flights-and-check-in/flight-status/departures"
+    ],
+    [
+      "SHJ · Sharjah",
+      "https://www.sharjahairport.ae/en/traveller/flight-information/passenger-arrivals/",
+      "https://www.sharjahairport.ae/en/traveller/flight-information/passenger-departures/"
+    ]
+  ],
+  "deals": [
+    {
+      "venue": "Open Sesame · Hotel Indigo",
+      "area": "Dubai Downtown",
+      "name": "Seafood buffet, soft package",
+      "date": "2026-12-18",
+      "price": 329,
+      "source": "https://www.hotelindigodubai.com/dining-offers/",
+      "checked": "2026-12-09"
+    },
+    {
+      "venue": "Farmers Commons · Hotel Local",
+      "area": "Dubai",
+      "name": "Festive carvery, soft package",
+      "date": "2026-12-24",
+      "price": 275,
+      "source": "https://restaurants.thefirstgroup.com/special-offers/",
+      "checked": "2026-12-09"
+    },
+    {
+      "venue": "Farmers Commons · Hotel Local",
+      "area": "Dubai",
+      "name": "Festive carvery, soft package",
+      "date": "2026-12-25",
+      "price": 275,
+      "source": "https://restaurants.thefirstgroup.com/special-offers/",
+      "checked": "2026-12-09"
+    },
+    {
+      "venue": "Farmers Commons · Hotel Local",
+      "area": "Dubai",
+      "name": "Festive carvery, soft package",
+      "date": "2026-12-26",
+      "price": 275,
+      "source": "https://restaurants.thefirstgroup.com/special-offers/",
+      "checked": "2026-12-09"
+    },
+    {
+      "venue": "Farmers Commons & Neighbourhood Brew",
+      "area": "Dubai",
+      "name": "NYE buffet, soft package",
+      "date": "2026-12-31",
+      "price": 445,
+      "source": "https://restaurants.thefirstgroup.com/special-offers/",
+      "checked": "2026-12-09"
+    },
+    {
+      "venue": "Sofia's Kitchen",
+      "area": "Business Bay",
+      "name": "NYE buffet, soft package",
+      "date": "2026-12-31",
+      "price": 400,
+      "source": "https://restaurants.thefirstgroup.com/special-offers/",
+      "checked": "2026-12-09"
+    }
+  ],
+  "marine": [
+    [
+      "All UAE waters",
+      "NCM marine warnings",
+      "https://albahar.ncm.gov.ae/marine-warnings?lang=en"
+    ],
+    [
+      "Fujairah",
+      "Port navigational information and tide datum",
+      "https://fujairahport.ae/marine-centre/navigational-information/"
+    ],
+    [
+      "Fujairah",
+      "Notices to mariners",
+      "https://fujairahport.ae/marine-centre/notice-to-mariner/"
+    ],
+    [
+      "Ras Al Khaimah",
+      "RAK Ports marine information",
+      "https://www.rakports.ae/marine/"
+    ]
+  ]
+}
