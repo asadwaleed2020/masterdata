@@ -15,6 +15,7 @@ fs.copyFileSync("grocery-saver/index.html",preview+"/index.html");
  assert.equal(await page.locator("#category option").count(),13);
  assert.equal(await page.locator("#moet-product option").count(),18);
  await page.selectOption("#moet-product",{label:"White eggs"});
+ await page.selectOption("#moet-pack","30");
  assert.match(await page.locator("#moet-summary").innerText(),/Carrefour/);
  await page.screenshot({path:preview+"/ministry-"+viewport.width+".png",fullPage:false});
  await page.selectOption("#moet-product",{label:"Powdered milk"});
