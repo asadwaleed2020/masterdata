@@ -8,7 +8,7 @@ from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 from datetime import datetime
 
-FIELDS = ("groupId", "productId", "productName", "retailer", "emirate", "branch", "price", "observedAt", "sourceUrl", "rights", "rightsEvidence")
+FIELDS = ("groupId", "productId", "productName", "brand", "packSize", "channel", "retailer", "emirate", "branch", "price", "observedAt", "sourceUrl", "rights", "rightsEvidence")
 EMIRATES = {"Dubai","Abu Dhabi","Sharjah","Ajman","Fujairah","Ras Al Khaimah","Umm Al Quwain"}
 RIGHTS = {"own-observation","licensed-open-data","licensed-feed"}
 
@@ -31,6 +31,10 @@ def convert(catalog_path, input_path, output_path):
                     raise ValueError("empty required field")
                 if not r["productId"].startswith(r["groupId"]+"--") or r["productId"].endswith("--"):
                     raise ValueError("invalid exact product ID")
+                if r["channel"] not in {"physical-branch", "online", "historical"}:
+                    raise ValueError("invalid observation channel")
+                if r["channel"] == "physical-branch" and r["branch"].casefold() in {"online", "unknown", "n/a", "all", "unspecified"}:
+                    raise ValueError("specific physical branch required")
                 if r["emirate"] not in EMIRATES or r["rights"] not in RIGHTS:
                     raise ValueError("invalid emirate or rights basis")
                 source = urlparse(r["sourceUrl"])
@@ -43,11 +47,11 @@ def convert(catalog_path, input_path, output_path):
                 if not p.is_finite() or p <= 0 or p > 100000 or p != p.quantize(Decimal("0.01")):
                     raise ValueError("invalid AED price")
                 r["price"] = float(p)
-                identity = (r["groupId"], r["productName"])
+                identity = (r["groupId"], r["productName"], r["brand"], r["packSize"])
                 if r["productId"] in identities and identities[r["productId"]] != identity:
                     raise ValueError("conflicting product identity")
                 identities[r["productId"]] = identity
-                key = tuple(r[k] for k in ("productId","retailer","emirate","branch","observedAt"))
+                key = tuple(r[k] for k in ("productId","retailer","emirate","branch","channel","observedAt"))
                 if key in seen:
                     raise ValueError("duplicate observation")
                 seen.add(key)
