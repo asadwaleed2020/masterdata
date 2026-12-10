@@ -12,9 +12,9 @@ The public dashboard at https://www.moet.gov.ae/en/web/guest/essential-goods-pri
 
 ## Import format
 Create a CSV with these headers:
-groupId,productId,productName,retailer,emirate,branch,price,observedAt,sourceUrl,rights,rightsEvidence
+groupId,productId,productName,brand,packSize,channel,retailer,emirate,branch,price,observedAt,sourceUrl,rights,rightsEvidence
 
-groupId must match a starter catalog ID downloaded from the preview. productId must be groupId followed by -- and a stable exact product identifier (barcode preferred). Use a different ID for each variant. observedAt is the observation date, not the import date. price is AED per exact pack, not a min/max category range. rights is own-observation, licensed-open-data or licensed-feed. rightsEvidence identifies the actual source and reuse basis. A label alone is not proof of permission.
+groupId must match a starter catalog ID downloaded from the preview. productId must be groupId followed by -- and a stable exact product identifier (barcode preferred). Use a different ID for each variant. observedAt is the observation date, not the import date. price is AED per exact pack, not a min/max category range. rights is own-observation, licensed-open-data or licensed-feed. rightsEvidence identifies the actual source and reuse basis. A label alone is not proof of permission. brand and packSize must be explicitly recorded from the original source. channel must be physical-branch, online or historical. Physical-branch observations require a specific branch; never infer it from a delivery area. Online and historical records must not be used as current physical-branch prices. The importer validates structure, not the truth of source evidence; review every observation before use. Older CSV files lacking these three columns must be reverified, not filled with guesses.
 
 Run:
 python3 tools/grocery-saver/import_prices.py catalog.json observations.csv observations.json
