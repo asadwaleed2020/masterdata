@@ -1,0 +1,3631 @@
+{
+  "format": "IonicRide model illustrations v1",
+  "model_count": 403,
+  "angle_set_count": 50,
+  "frames_per_set": 8,
+  "models": [
+    {
+      "make": "Toyota",
+      "model": "Land Cruiser",
+      "image": "models/toyota-land-cruiser.webp",
+      "source_sheet": "car-sheet-01",
+      "illustration": true,
+      "angle_set": "toyota-land-cruiser"
+    },
+    {
+      "make": "Nissan",
+      "model": "Patrol",
+      "image": "models/nissan-patrol.webp",
+      "source_sheet": "car-sheet-01",
+      "illustration": true,
+      "angle_set": "nissan-patrol"
+    },
+    {
+      "make": "Toyota",
+      "model": "Land Cruiser Prado",
+      "image": "models/toyota-land-cruiser-prado.webp",
+      "source_sheet": "car-sheet-01",
+      "illustration": true,
+      "angle_set": "toyota-land-cruiser-prado"
+    },
+    {
+      "make": "Toyota",
+      "model": "Camry",
+      "image": "models/toyota-camry.webp",
+      "source_sheet": "car-sheet-01",
+      "illustration": true,
+      "angle_set": "toyota-camry"
+    },
+    {
+      "make": "Toyota",
+      "model": "Corolla",
+      "image": "models/toyota-corolla.webp",
+      "source_sheet": "car-sheet-01",
+      "illustration": true,
+      "angle_set": "toyota-corolla"
+    },
+    {
+      "make": "Nissan",
+      "model": "Sunny",
+      "image": "models/nissan-sunny.webp",
+      "source_sheet": "car-sheet-01",
+      "illustration": true,
+      "angle_set": "nissan-sunny"
+    },
+    {
+      "make": "Toyota",
+      "model": "Yaris",
+      "image": "models/toyota-yaris.webp",
+      "source_sheet": "car-sheet-01",
+      "illustration": true,
+      "angle_set": "toyota-yaris"
+    },
+    {
+      "make": "Toyota",
+      "model": "Hilux",
+      "image": "models/toyota-hilux.webp",
+      "source_sheet": "car-sheet-01",
+      "illustration": true,
+      "angle_set": "toyota-hilux"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Pajero Sport",
+      "image": "models/mitsubishi-pajero-sport.webp",
+      "source_sheet": "car-sheet-01",
+      "illustration": true,
+      "angle_set": "mitsubishi-pajero-sport"
+    },
+    {
+      "make": "Tesla",
+      "model": "Model 3",
+      "image": "models/tesla-model-3.webp",
+      "source_sheet": "car-sheet-01",
+      "illustration": true,
+      "angle_set": "tesla-model-3"
+    },
+    {
+      "make": "Nissan",
+      "model": "X-Trail",
+      "image": "models/nissan-x-trail.webp",
+      "source_sheet": "car-sheet-02",
+      "illustration": true,
+      "angle_set": "nissan-x-trail"
+    },
+    {
+      "make": "Nissan",
+      "model": "Kicks",
+      "image": "models/nissan-kicks.webp",
+      "source_sheet": "car-sheet-02",
+      "illustration": true,
+      "angle_set": "nissan-kicks"
+    },
+    {
+      "make": "Toyota",
+      "model": "RAV4",
+      "image": "models/toyota-rav4.webp",
+      "source_sheet": "car-sheet-02",
+      "illustration": true,
+      "angle_set": "toyota-rav4"
+    },
+    {
+      "make": "Toyota",
+      "model": "Fortuner",
+      "image": "models/toyota-fortuner.webp",
+      "source_sheet": "car-sheet-02",
+      "illustration": true,
+      "angle_set": "toyota-fortuner"
+    },
+    {
+      "make": "Toyota",
+      "model": "Highlander",
+      "image": "models/toyota-highlander.webp",
+      "source_sheet": "car-sheet-02",
+      "illustration": true,
+      "angle_set": "toyota-highlander"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Outlander",
+      "image": "models/mitsubishi-outlander.webp",
+      "source_sheet": "car-sheet-02",
+      "illustration": true,
+      "angle_set": "mitsubishi-outlander"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Tucson",
+      "image": "models/hyundai-tucson.webp",
+      "source_sheet": "car-sheet-02",
+      "illustration": true,
+      "angle_set": "hyundai-tucson"
+    },
+    {
+      "make": "Kia",
+      "model": "Sportage",
+      "image": "models/kia-sportage.webp",
+      "source_sheet": "car-sheet-02",
+      "illustration": true,
+      "angle_set": "kia-sportage"
+    },
+    {
+      "make": "Honda",
+      "model": "CR-V",
+      "image": "models/honda-cr-v.webp",
+      "source_sheet": "car-sheet-02",
+      "illustration": true,
+      "angle_set": "honda-cr-v"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-5",
+      "image": "models/mazda-cx-5.webp",
+      "source_sheet": "car-sheet-02",
+      "illustration": true,
+      "angle_set": "mazda-cx-5"
+    },
+    {
+      "make": "Lexus",
+      "model": "LX",
+      "image": "models/lexus-lx.webp",
+      "source_sheet": "car-sheet-03",
+      "illustration": true,
+      "angle_set": "lexus-lx"
+    },
+    {
+      "make": "Lexus",
+      "model": "RX",
+      "image": "models/lexus-rx.webp",
+      "source_sheet": "car-sheet-03",
+      "illustration": true,
+      "angle_set": "lexus-rx"
+    },
+    {
+      "make": "Lexus",
+      "model": "ES",
+      "image": "models/lexus-es.webp",
+      "source_sheet": "car-sheet-03",
+      "illustration": true
+    },
+    {
+      "make": "Honda",
+      "model": "Civic",
+      "image": "models/honda-civic.webp",
+      "source_sheet": "car-sheet-03",
+      "illustration": true,
+      "angle_set": "honda-civic"
+    },
+    {
+      "make": "Honda",
+      "model": "Accord",
+      "image": "models/honda-accord.webp",
+      "source_sheet": "car-sheet-03",
+      "illustration": true,
+      "angle_set": "honda-accord"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Elantra",
+      "image": "models/hyundai-elantra.webp",
+      "source_sheet": "car-sheet-03",
+      "illustration": true
+    },
+    {
+      "make": "Kia",
+      "model": "K5",
+      "image": "models/kia-k5.webp",
+      "source_sheet": "car-sheet-03",
+      "illustration": true
+    },
+    {
+      "make": "Mazda",
+      "model": "Mazda 6",
+      "image": "models/mazda-6.webp",
+      "source_sheet": "car-sheet-03",
+      "illustration": true
+    },
+    {
+      "make": "Nissan",
+      "model": "Altima",
+      "image": "models/nissan-altima.webp",
+      "source_sheet": "car-sheet-03",
+      "illustration": true,
+      "angle_set": "nissan-altima"
+    },
+    {
+      "make": "Tesla",
+      "model": "Model Y",
+      "image": "models/tesla-model-y.webp",
+      "source_sheet": "car-sheet-03",
+      "illustration": true,
+      "angle_set": "tesla-model-y"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "C-Class",
+      "image": "models/mercedes-benz-c-class.webp",
+      "source_sheet": "car-sheet-04",
+      "illustration": true,
+      "angle_set": "mercedes-benz-c-class"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "E-Class",
+      "image": "models/mercedes-benz-e-class.webp",
+      "source_sheet": "car-sheet-04",
+      "illustration": true,
+      "angle_set": "mercedes-benz-e-class"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "S-Class",
+      "image": "models/mercedes-benz-s-class.webp",
+      "source_sheet": "car-sheet-04",
+      "illustration": true,
+      "angle_set": "mercedes-benz-s-class"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "G-Class",
+      "image": "models/mercedes-benz-g-class.webp",
+      "source_sheet": "car-sheet-04",
+      "illustration": true,
+      "angle_set": "mercedes-benz-g-class"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "GLE",
+      "image": "models/mercedes-benz-gle.webp",
+      "source_sheet": "car-sheet-04",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "3 Series",
+      "image": "models/bmw-3-series.webp",
+      "source_sheet": "car-sheet-04",
+      "illustration": true,
+      "angle_set": "bmw-3-series"
+    },
+    {
+      "make": "BMW",
+      "model": "5 Series",
+      "image": "models/bmw-5-series.webp",
+      "source_sheet": "car-sheet-04",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "7 Series",
+      "image": "models/bmw-7-series.webp",
+      "source_sheet": "car-sheet-04",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "X3",
+      "image": "models/bmw-x3.webp",
+      "source_sheet": "car-sheet-04",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "image": "models/bmw-x5.webp",
+      "source_sheet": "car-sheet-04",
+      "illustration": true,
+      "angle_set": "bmw-x5"
+    },
+    {
+      "make": "Audi",
+      "model": "A3",
+      "image": "models/audi-a3.webp",
+      "source_sheet": "car-sheet-05",
+      "illustration": true
+    },
+    {
+      "make": "Audi",
+      "model": "A4",
+      "image": "models/audi-a4.webp",
+      "source_sheet": "car-sheet-05",
+      "illustration": true
+    },
+    {
+      "make": "Audi",
+      "model": "A6",
+      "image": "models/audi-a6.webp",
+      "source_sheet": "car-sheet-05",
+      "illustration": true
+    },
+    {
+      "make": "Audi",
+      "model": "Q5",
+      "image": "models/audi-q5.webp",
+      "source_sheet": "car-sheet-05",
+      "illustration": true
+    },
+    {
+      "make": "Audi",
+      "model": "Q7",
+      "image": "models/audi-q7.webp",
+      "source_sheet": "car-sheet-05",
+      "illustration": true
+    },
+    {
+      "make": "Audi",
+      "model": "Q8",
+      "image": "models/audi-q8.webp",
+      "source_sheet": "car-sheet-05",
+      "illustration": true
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Golf GTI",
+      "image": "models/volkswagen-golf-gti.webp",
+      "source_sheet": "car-sheet-05",
+      "illustration": true
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "image": "models/volkswagen-tiguan.webp",
+      "source_sheet": "car-sheet-05",
+      "illustration": true
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Touareg",
+      "image": "models/volkswagen-touareg.webp",
+      "source_sheet": "car-sheet-05",
+      "illustration": true
+    },
+    {
+      "make": "Porsche",
+      "model": "Macan",
+      "image": "models/porsche-macan.webp",
+      "source_sheet": "car-sheet-05",
+      "illustration": true
+    },
+    {
+      "make": "Ford",
+      "model": "Mustang",
+      "image": "models/ford-mustang.webp",
+      "source_sheet": "car-sheet-06",
+      "illustration": true,
+      "angle_set": "ford-mustang"
+    },
+    {
+      "make": "Ford",
+      "model": "Explorer",
+      "image": "models/ford-explorer.webp",
+      "source_sheet": "car-sheet-06",
+      "illustration": true
+    },
+    {
+      "make": "Ford",
+      "model": "Expedition",
+      "image": "models/ford-expedition.webp",
+      "source_sheet": "car-sheet-06",
+      "illustration": true
+    },
+    {
+      "make": "Ford",
+      "model": "Ranger",
+      "image": "models/ford-ranger.webp",
+      "source_sheet": "car-sheet-06",
+      "illustration": true,
+      "angle_set": "ford-ranger"
+    },
+    {
+      "make": "Ford",
+      "model": "F-150",
+      "image": "models/ford-f-150.webp",
+      "source_sheet": "car-sheet-06",
+      "illustration": true
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Tahoe",
+      "image": "models/chevrolet-tahoe.webp",
+      "source_sheet": "car-sheet-06",
+      "illustration": true,
+      "angle_set": "chevrolet-tahoe"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Suburban",
+      "image": "models/chevrolet-suburban.webp",
+      "source_sheet": "car-sheet-06",
+      "illustration": true
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Silverado",
+      "image": "models/chevrolet-silverado.webp",
+      "source_sheet": "car-sheet-06",
+      "illustration": true,
+      "angle_set": "chevrolet-silverado"
+    },
+    {
+      "make": "GMC",
+      "model": "Yukon",
+      "image": "models/gmc-yukon.webp",
+      "source_sheet": "car-sheet-06",
+      "illustration": true
+    },
+    {
+      "make": "GMC",
+      "model": "Sierra",
+      "image": "models/gmc-sierra.webp",
+      "source_sheet": "car-sheet-06",
+      "illustration": true
+    },
+    {
+      "make": "Toyota",
+      "model": "Crown",
+      "image": "models/toyota-crown.webp",
+      "source_sheet": "car-sheet-07",
+      "illustration": true
+    },
+    {
+      "make": "Toyota",
+      "model": "Raize",
+      "image": "models/toyota-raize.webp",
+      "source_sheet": "car-sheet-07",
+      "illustration": true
+    },
+    {
+      "make": "Toyota",
+      "model": "Veloz",
+      "image": "models/toyota-veloz.webp",
+      "source_sheet": "car-sheet-07",
+      "illustration": true
+    },
+    {
+      "make": "Toyota",
+      "model": "Rush",
+      "image": "models/toyota-rush.webp",
+      "source_sheet": "car-sheet-07",
+      "illustration": true
+    },
+    {
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "image": "models/toyota-corolla-cross.webp",
+      "source_sheet": "car-sheet-07",
+      "illustration": true,
+      "angle_set": "toyota-corolla-cross"
+    },
+    {
+      "make": "Toyota",
+      "model": "C-HR",
+      "image": "models/toyota-c-hr.webp",
+      "source_sheet": "car-sheet-07",
+      "illustration": true
+    },
+    {
+      "make": "Toyota",
+      "model": "FJ Cruiser",
+      "image": "models/toyota-fj-cruiser.webp",
+      "source_sheet": "car-sheet-07",
+      "illustration": true,
+      "angle_set": "toyota-fj-cruiser"
+    },
+    {
+      "make": "Toyota",
+      "model": "Land Cruiser 70",
+      "image": "models/toyota-land-cruiser-70.webp",
+      "source_sheet": "car-sheet-07",
+      "illustration": true,
+      "angle_set": "toyota-land-cruiser-70"
+    },
+    {
+      "make": "Toyota",
+      "model": "Sequoia",
+      "image": "models/toyota-sequoia.webp",
+      "source_sheet": "car-sheet-07",
+      "illustration": true
+    },
+    {
+      "make": "Toyota",
+      "model": "Tundra",
+      "image": "models/toyota-tundra.webp",
+      "source_sheet": "car-sheet-07",
+      "illustration": true,
+      "angle_set": "toyota-tundra"
+    },
+    {
+      "make": "Nissan",
+      "model": "Magnite",
+      "image": "models/nissan-magnite.webp",
+      "source_sheet": "car-sheet-08",
+      "illustration": true
+    },
+    {
+      "make": "Nissan",
+      "model": "Sentra",
+      "image": "models/nissan-sentra.webp",
+      "source_sheet": "car-sheet-08",
+      "illustration": true
+    },
+    {
+      "make": "Nissan",
+      "model": "Maxima",
+      "image": "models/nissan-maxima.webp",
+      "source_sheet": "car-sheet-08",
+      "illustration": true,
+      "angle_set": "nissan-maxima"
+    },
+    {
+      "make": "Nissan",
+      "model": "Qashqai",
+      "image": "models/nissan-qashqai.webp",
+      "source_sheet": "car-sheet-08",
+      "illustration": true
+    },
+    {
+      "make": "Nissan",
+      "model": "X-Terra",
+      "image": "models/nissan-x-terra.webp",
+      "source_sheet": "car-sheet-08",
+      "illustration": true
+    },
+    {
+      "make": "Nissan",
+      "model": "Pathfinder",
+      "image": "models/nissan-pathfinder.webp",
+      "source_sheet": "car-sheet-08",
+      "illustration": true,
+      "angle_set": "nissan-pathfinder"
+    },
+    {
+      "make": "Nissan",
+      "model": "Patrol Nismo",
+      "image": "models/nissan-patrol-nismo.webp",
+      "source_sheet": "car-sheet-08",
+      "illustration": true,
+      "angle_set": "nissan-patrol-nismo"
+    },
+    {
+      "make": "Nissan",
+      "model": "Navara",
+      "image": "models/nissan-navara.webp",
+      "source_sheet": "car-sheet-08",
+      "illustration": true
+    },
+    {
+      "make": "Nissan",
+      "model": "Z",
+      "image": "models/nissan-z.webp",
+      "source_sheet": "car-sheet-08",
+      "illustration": true
+    },
+    {
+      "make": "Nissan",
+      "model": "Urvan",
+      "image": "models/nissan-urvan.webp",
+      "source_sheet": "car-sheet-08",
+      "illustration": true
+    },
+    {
+      "make": "Lexus",
+      "model": "IS",
+      "image": "models/lexus-is.webp",
+      "source_sheet": "car-sheet-09",
+      "illustration": true
+    },
+    {
+      "make": "Lexus",
+      "model": "LS",
+      "image": "models/lexus-ls.webp",
+      "source_sheet": "car-sheet-09",
+      "illustration": true
+    },
+    {
+      "make": "Lexus",
+      "model": "RC",
+      "image": "models/lexus-rc.webp",
+      "source_sheet": "car-sheet-09",
+      "illustration": true
+    },
+    {
+      "make": "Lexus",
+      "model": "LC",
+      "image": "models/lexus-lc.webp",
+      "source_sheet": "car-sheet-09",
+      "illustration": true
+    },
+    {
+      "make": "Lexus",
+      "model": "UX",
+      "image": "models/lexus-ux.webp",
+      "source_sheet": "car-sheet-09",
+      "illustration": true
+    },
+    {
+      "make": "Lexus",
+      "model": "NX",
+      "image": "models/lexus-nx.webp",
+      "source_sheet": "car-sheet-09",
+      "illustration": true
+    },
+    {
+      "make": "Lexus",
+      "model": "GX",
+      "image": "models/lexus-gx.webp",
+      "source_sheet": "car-sheet-09",
+      "illustration": true
+    },
+    {
+      "make": "Lexus",
+      "model": "TX",
+      "image": "models/lexus-tx.webp",
+      "source_sheet": "car-sheet-09",
+      "illustration": true
+    },
+    {
+      "make": "Lexus",
+      "model": "LM",
+      "image": "models/lexus-lm.webp",
+      "source_sheet": "car-sheet-09",
+      "illustration": true
+    },
+    {
+      "make": "Infiniti",
+      "model": "QX80",
+      "image": "models/infiniti-qx80.webp",
+      "source_sheet": "car-sheet-09",
+      "illustration": true
+    },
+    {
+      "make": "Ford",
+      "model": "Territory",
+      "image": "models/ford-territory.webp",
+      "source_sheet": "car-sheet-10",
+      "illustration": true
+    },
+    {
+      "make": "Ford",
+      "model": "Escape",
+      "image": "models/ford-escape.webp",
+      "source_sheet": "car-sheet-10",
+      "illustration": true
+    },
+    {
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "image": "models/ford-bronco-sport.webp",
+      "source_sheet": "car-sheet-10",
+      "illustration": true
+    },
+    {
+      "make": "Ford",
+      "model": "Edge",
+      "image": "models/ford-edge.webp",
+      "source_sheet": "car-sheet-10",
+      "illustration": true
+    },
+    {
+      "make": "Ford",
+      "model": "Everest",
+      "image": "models/ford-everest.webp",
+      "source_sheet": "car-sheet-10",
+      "illustration": true
+    },
+    {
+      "make": "Ford",
+      "model": "Bronco",
+      "image": "models/ford-bronco.webp",
+      "source_sheet": "car-sheet-10",
+      "illustration": true
+    },
+    {
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "image": "models/ford-mustang-mach-e.webp",
+      "source_sheet": "car-sheet-10",
+      "illustration": true
+    },
+    {
+      "make": "Ford",
+      "model": "F-150 Raptor",
+      "image": "models/ford-f-150-raptor.webp",
+      "source_sheet": "car-sheet-10",
+      "illustration": true
+    },
+    {
+      "make": "Ford",
+      "model": "Transit",
+      "image": "models/ford-transit.webp",
+      "source_sheet": "car-sheet-10",
+      "illustration": true
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Camaro",
+      "image": "models/chevrolet-camaro.webp",
+      "source_sheet": "car-sheet-10",
+      "illustration": true
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Groove",
+      "image": "models/chevrolet-groove.webp",
+      "source_sheet": "car-sheet-11",
+      "illustration": true
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Captiva",
+      "image": "models/chevrolet-captiva.webp",
+      "source_sheet": "car-sheet-11",
+      "illustration": true
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Malibu",
+      "image": "models/chevrolet-malibu.webp",
+      "source_sheet": "car-sheet-11",
+      "illustration": true
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "image": "models/chevrolet-trailblazer.webp",
+      "source_sheet": "car-sheet-11",
+      "illustration": true
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "image": "models/chevrolet-equinox.webp",
+      "source_sheet": "car-sheet-11",
+      "illustration": true
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "image": "models/chevrolet-traverse.webp",
+      "source_sheet": "car-sheet-11",
+      "illustration": true
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "image": "models/chevrolet-colorado.webp",
+      "source_sheet": "car-sheet-11",
+      "illustration": true
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Corvette",
+      "image": "models/chevrolet-corvette.webp",
+      "source_sheet": "car-sheet-11",
+      "illustration": true
+    },
+    {
+      "make": "GMC",
+      "model": "Terrain",
+      "image": "models/gmc-terrain.webp",
+      "source_sheet": "car-sheet-11",
+      "illustration": true
+    },
+    {
+      "make": "GMC",
+      "model": "Acadia",
+      "image": "models/gmc-acadia.webp",
+      "source_sheet": "car-sheet-11",
+      "illustration": true
+    },
+    {
+      "make": "Honda",
+      "model": "City",
+      "image": "models/honda-city.webp",
+      "source_sheet": "car-sheet-12",
+      "illustration": true
+    },
+    {
+      "make": "Honda",
+      "model": "HR-V",
+      "image": "models/honda-hr-v.webp",
+      "source_sheet": "car-sheet-12",
+      "illustration": true
+    },
+    {
+      "make": "Honda",
+      "model": "ZR-V",
+      "image": "models/honda-zr-v.webp",
+      "source_sheet": "car-sheet-12",
+      "illustration": true
+    },
+    {
+      "make": "Honda",
+      "model": "Pilot",
+      "image": "models/honda-pilot.webp",
+      "source_sheet": "car-sheet-12",
+      "illustration": true
+    },
+    {
+      "make": "Honda",
+      "model": "Odyssey",
+      "image": "models/honda-odyssey.webp",
+      "source_sheet": "car-sheet-12",
+      "illustration": true
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Mirage",
+      "image": "models/mitsubishi-mirage.webp",
+      "source_sheet": "car-sheet-12",
+      "illustration": true
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Attrage",
+      "image": "models/mitsubishi-attrage.webp",
+      "source_sheet": "car-sheet-12",
+      "illustration": true
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "ASX",
+      "image": "models/mitsubishi-asx.webp",
+      "source_sheet": "car-sheet-12",
+      "illustration": true
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Xpander",
+      "image": "models/mitsubishi-xpander.webp",
+      "source_sheet": "car-sheet-12",
+      "illustration": true
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Pajero",
+      "image": "models/mitsubishi-pajero.webp",
+      "source_sheet": "car-sheet-12",
+      "illustration": true,
+      "angle_set": "mitsubishi-pajero"
+    },
+    {
+      "make": "Hyundai",
+      "model": "i10",
+      "image": "models/hyundai-i10.webp",
+      "source_sheet": "car-sheet-13",
+      "illustration": true
+    },
+    {
+      "make": "Hyundai",
+      "model": "Accent",
+      "image": "models/hyundai-accent.webp",
+      "source_sheet": "car-sheet-13",
+      "illustration": true
+    },
+    {
+      "make": "Hyundai",
+      "model": "Sonata",
+      "image": "models/hyundai-sonata.webp",
+      "source_sheet": "car-sheet-13",
+      "illustration": true
+    },
+    {
+      "make": "Hyundai",
+      "model": "Venue",
+      "image": "models/hyundai-venue.webp",
+      "source_sheet": "car-sheet-13",
+      "illustration": true
+    },
+    {
+      "make": "Hyundai",
+      "model": "Creta",
+      "image": "models/hyundai-creta.webp",
+      "source_sheet": "car-sheet-13",
+      "illustration": true
+    },
+    {
+      "make": "Hyundai",
+      "model": "Kona",
+      "image": "models/hyundai-kona.webp",
+      "source_sheet": "car-sheet-13",
+      "illustration": true
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "image": "models/hyundai-santa-fe.webp",
+      "source_sheet": "car-sheet-13",
+      "illustration": true
+    },
+    {
+      "make": "Hyundai",
+      "model": "Palisade",
+      "image": "models/hyundai-palisade.webp",
+      "source_sheet": "car-sheet-13",
+      "illustration": true
+    },
+    {
+      "make": "Hyundai",
+      "model": "Staria",
+      "image": "models/hyundai-staria.webp",
+      "source_sheet": "car-sheet-13",
+      "illustration": true
+    },
+    {
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "image": "models/hyundai-ioniq-5.webp",
+      "source_sheet": "car-sheet-13",
+      "illustration": true
+    },
+    {
+      "make": "Toyota",
+      "model": "Granvia",
+      "image": "models/toyota-granvia.webp",
+      "source_sheet": "car-sheet-14",
+      "illustration": true
+    },
+    {
+      "make": "Toyota",
+      "model": "Hiace",
+      "image": "models/toyota-hiace.webp",
+      "source_sheet": "car-sheet-14",
+      "illustration": true
+    },
+    {
+      "make": "Toyota",
+      "model": "Coaster",
+      "image": "models/toyota-coaster.webp",
+      "source_sheet": "car-sheet-14",
+      "illustration": true
+    },
+    {
+      "make": "Toyota",
+      "model": "Innova",
+      "image": "models/toyota-innova.webp",
+      "source_sheet": "car-sheet-14",
+      "illustration": true
+    },
+    {
+      "make": "Toyota",
+      "model": "Supra",
+      "image": "models/toyota-supra.webp",
+      "source_sheet": "car-sheet-14",
+      "illustration": true,
+      "angle_set": "toyota-supra"
+    },
+    {
+      "make": "Toyota",
+      "model": "GR86",
+      "image": "models/toyota-gr86.webp",
+      "source_sheet": "car-sheet-14",
+      "illustration": true
+    },
+    {
+      "make": "Toyota",
+      "model": "bZ4X",
+      "image": "models/toyota-bz4x.webp",
+      "source_sheet": "car-sheet-14",
+      "illustration": true
+    },
+    {
+      "make": "Infiniti",
+      "model": "Q50",
+      "image": "models/infiniti-q50.webp",
+      "source_sheet": "car-sheet-14",
+      "illustration": true
+    },
+    {
+      "make": "Infiniti",
+      "model": "QX50",
+      "image": "models/infiniti-qx50.webp",
+      "source_sheet": "car-sheet-14",
+      "illustration": true
+    },
+    {
+      "make": "Infiniti",
+      "model": "QX55",
+      "image": "models/infiniti-qx55.webp",
+      "source_sheet": "car-sheet-14",
+      "illustration": true
+    },
+    {
+      "make": "Infiniti",
+      "model": "QX60",
+      "image": "models/infiniti-qx60.webp",
+      "source_sheet": "car-sheet-15",
+      "illustration": true
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "L200",
+      "image": "models/mitsubishi-l200.webp",
+      "source_sheet": "car-sheet-15",
+      "illustration": true
+    },
+    {
+      "make": "Mazda",
+      "model": "Mazda 2",
+      "image": "models/mazda-2.webp",
+      "source_sheet": "car-sheet-15",
+      "illustration": true
+    },
+    {
+      "make": "Mazda",
+      "model": "Mazda 3",
+      "image": "models/mazda-3.webp",
+      "source_sheet": "car-sheet-15",
+      "illustration": true
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-3",
+      "image": "models/mazda-cx-3.webp",
+      "source_sheet": "car-sheet-15",
+      "illustration": true
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-30",
+      "image": "models/mazda-cx-30.webp",
+      "source_sheet": "car-sheet-15",
+      "illustration": true
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-60",
+      "image": "models/mazda-cx-60.webp",
+      "source_sheet": "car-sheet-15",
+      "illustration": true
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-9",
+      "image": "models/mazda-cx-9.webp",
+      "source_sheet": "car-sheet-15",
+      "illustration": true
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-90",
+      "image": "models/mazda-cx-90.webp",
+      "source_sheet": "car-sheet-15",
+      "illustration": true
+    },
+    {
+      "make": "Mazda",
+      "model": "MX-5",
+      "image": "models/mazda-mx-5.webp",
+      "source_sheet": "car-sheet-15",
+      "illustration": true
+    },
+    {
+      "make": "Suzuki",
+      "model": "Celerio",
+      "image": "models/suzuki-celerio.webp",
+      "source_sheet": "car-sheet-16",
+      "illustration": true
+    },
+    {
+      "make": "Suzuki",
+      "model": "Swift",
+      "image": "models/suzuki-swift.webp",
+      "source_sheet": "car-sheet-16",
+      "illustration": true
+    },
+    {
+      "make": "Suzuki",
+      "model": "Dzire",
+      "image": "models/suzuki-dzire.webp",
+      "source_sheet": "car-sheet-16",
+      "illustration": true
+    },
+    {
+      "make": "Suzuki",
+      "model": "Ciaz",
+      "image": "models/suzuki-ciaz.webp",
+      "source_sheet": "car-sheet-16",
+      "illustration": true
+    },
+    {
+      "make": "Suzuki",
+      "model": "Baleno",
+      "image": "models/suzuki-baleno.webp",
+      "source_sheet": "car-sheet-16",
+      "illustration": true
+    },
+    {
+      "make": "Suzuki",
+      "model": "Fronx",
+      "image": "models/suzuki-fronx.webp",
+      "source_sheet": "car-sheet-16",
+      "illustration": true
+    },
+    {
+      "make": "Suzuki",
+      "model": "Ertiga",
+      "image": "models/suzuki-ertiga.webp",
+      "source_sheet": "car-sheet-16",
+      "illustration": true
+    },
+    {
+      "make": "Suzuki",
+      "model": "Vitara",
+      "image": "models/suzuki-vitara.webp",
+      "source_sheet": "car-sheet-16",
+      "illustration": true
+    },
+    {
+      "make": "Suzuki",
+      "model": "Grand Vitara",
+      "image": "models/suzuki-grand-vitara.webp",
+      "source_sheet": "car-sheet-16",
+      "illustration": true
+    },
+    {
+      "make": "Suzuki",
+      "model": "Jimny",
+      "image": "models/suzuki-jimny.webp",
+      "source_sheet": "car-sheet-16",
+      "illustration": true
+    },
+    {
+      "make": "Hyundai",
+      "model": "Ioniq 6",
+      "image": "models/hyundai-ioniq-6.webp",
+      "source_sheet": "car-sheet-17",
+      "illustration": true
+    },
+    {
+      "make": "Kia",
+      "model": "Picanto",
+      "image": "models/kia-picanto.webp",
+      "source_sheet": "car-sheet-17",
+      "illustration": true
+    },
+    {
+      "make": "Kia",
+      "model": "Pegas",
+      "image": "models/kia-pegas.webp",
+      "source_sheet": "car-sheet-17",
+      "illustration": true
+    },
+    {
+      "make": "Kia",
+      "model": "Soluto",
+      "image": "models/kia-soluto.webp",
+      "source_sheet": "car-sheet-17",
+      "illustration": true
+    },
+    {
+      "make": "Kia",
+      "model": "K4 / Cerato",
+      "image": "models/kia-k4-cerato.webp",
+      "source_sheet": "car-sheet-17",
+      "illustration": true
+    },
+    {
+      "make": "Kia",
+      "model": "Sonet",
+      "image": "models/kia-sonet.webp",
+      "source_sheet": "car-sheet-17",
+      "illustration": true
+    },
+    {
+      "make": "Kia",
+      "model": "Seltos",
+      "image": "models/kia-seltos.webp",
+      "source_sheet": "car-sheet-17",
+      "illustration": true
+    },
+    {
+      "make": "Kia",
+      "model": "Sorento",
+      "image": "models/kia-sorento.webp",
+      "source_sheet": "car-sheet-17",
+      "illustration": true
+    },
+    {
+      "make": "Kia",
+      "model": "Telluride",
+      "image": "models/kia-telluride.webp",
+      "source_sheet": "car-sheet-17",
+      "illustration": true
+    },
+    {
+      "make": "Kia",
+      "model": "Carnival",
+      "image": "models/kia-carnival.webp",
+      "source_sheet": "car-sheet-17",
+      "illustration": true
+    },
+    {
+      "make": "Subaru",
+      "model": "Impreza",
+      "image": "models/subaru-impreza.webp",
+      "source_sheet": "car-sheet-18",
+      "illustration": true
+    },
+    {
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "image": "models/subaru-crosstrek.webp",
+      "source_sheet": "car-sheet-18",
+      "illustration": true
+    },
+    {
+      "make": "Subaru",
+      "model": "Forester",
+      "image": "models/subaru-forester.webp",
+      "source_sheet": "car-sheet-18",
+      "illustration": true
+    },
+    {
+      "make": "Subaru",
+      "model": "Outback",
+      "image": "models/subaru-outback.webp",
+      "source_sheet": "car-sheet-18",
+      "illustration": true
+    },
+    {
+      "make": "Subaru",
+      "model": "WRX",
+      "image": "models/subaru-wrx.webp",
+      "source_sheet": "car-sheet-18",
+      "illustration": true
+    },
+    {
+      "make": "Isuzu",
+      "model": "D-Max",
+      "image": "models/isuzu-d-max.webp",
+      "source_sheet": "car-sheet-18",
+      "illustration": true
+    },
+    {
+      "make": "Isuzu",
+      "model": "MU-X",
+      "image": "models/isuzu-mu-x.webp",
+      "source_sheet": "car-sheet-18",
+      "illustration": true
+    },
+    {
+      "make": "Kia",
+      "model": "EV6",
+      "image": "models/kia-ev6.webp",
+      "source_sheet": "car-sheet-18",
+      "illustration": true
+    },
+    {
+      "make": "Kia",
+      "model": "EV9",
+      "image": "models/kia-ev9.webp",
+      "source_sheet": "car-sheet-18",
+      "illustration": true
+    },
+    {
+      "make": "Genesis",
+      "model": "G70",
+      "image": "models/genesis-g70.webp",
+      "source_sheet": "car-sheet-18",
+      "illustration": true
+    },
+    {
+      "make": "Genesis",
+      "model": "G80",
+      "image": "models/genesis-g80.webp",
+      "source_sheet": "car-sheet-19",
+      "illustration": true
+    },
+    {
+      "make": "Genesis",
+      "model": "G90",
+      "image": "models/genesis-g90.webp",
+      "source_sheet": "car-sheet-19",
+      "illustration": true
+    },
+    {
+      "make": "Genesis",
+      "model": "GV70",
+      "image": "models/genesis-gv70.webp",
+      "source_sheet": "car-sheet-19",
+      "illustration": true
+    },
+    {
+      "make": "Genesis",
+      "model": "GV80",
+      "image": "models/genesis-gv80.webp",
+      "source_sheet": "car-sheet-19",
+      "illustration": true
+    },
+    {
+      "make": "GMC",
+      "model": "Canyon",
+      "image": "models/gmc-canyon.webp",
+      "source_sheet": "car-sheet-19",
+      "illustration": true
+    },
+    {
+      "make": "GMC",
+      "model": "Yukon XL",
+      "image": "models/gmc-yukon-xl.webp",
+      "source_sheet": "car-sheet-19",
+      "illustration": true
+    },
+    {
+      "make": "GMC",
+      "model": "Hummer EV",
+      "image": "models/gmc-hummer-ev.webp",
+      "source_sheet": "car-sheet-19",
+      "illustration": true
+    },
+    {
+      "make": "Cadillac",
+      "model": "CT4",
+      "image": "models/cadillac-ct4.webp",
+      "source_sheet": "car-sheet-19",
+      "illustration": true
+    },
+    {
+      "make": "Cadillac",
+      "model": "CT5",
+      "image": "models/cadillac-ct5.webp",
+      "source_sheet": "car-sheet-19",
+      "illustration": true
+    },
+    {
+      "make": "Cadillac",
+      "model": "XT4",
+      "image": "models/cadillac-xt4.webp",
+      "source_sheet": "car-sheet-19",
+      "illustration": true
+    },
+    {
+      "make": "Cadillac",
+      "model": "XT5",
+      "image": "models/cadillac-xt5.webp",
+      "source_sheet": "car-sheet-20",
+      "illustration": true
+    },
+    {
+      "make": "Cadillac",
+      "model": "XT6",
+      "image": "models/cadillac-xt6.webp",
+      "source_sheet": "car-sheet-20",
+      "illustration": true
+    },
+    {
+      "make": "Cadillac",
+      "model": "Escalade",
+      "image": "models/cadillac-escalade.webp",
+      "source_sheet": "car-sheet-20",
+      "illustration": true
+    },
+    {
+      "make": "Cadillac",
+      "model": "Lyriq",
+      "image": "models/cadillac-lyriq.webp",
+      "source_sheet": "car-sheet-20",
+      "illustration": true
+    },
+    {
+      "make": "Lincoln",
+      "model": "Corsair",
+      "image": "models/lincoln-corsair.webp",
+      "source_sheet": "car-sheet-20",
+      "illustration": true
+    },
+    {
+      "make": "Lincoln",
+      "model": "Nautilus",
+      "image": "models/lincoln-nautilus.webp",
+      "source_sheet": "car-sheet-20",
+      "illustration": true
+    },
+    {
+      "make": "Lincoln",
+      "model": "Aviator",
+      "image": "models/lincoln-aviator.webp",
+      "source_sheet": "car-sheet-20",
+      "illustration": true
+    },
+    {
+      "make": "Lincoln",
+      "model": "Navigator",
+      "image": "models/lincoln-navigator.webp",
+      "source_sheet": "car-sheet-20",
+      "illustration": true
+    },
+    {
+      "make": "Jeep",
+      "model": "Compass",
+      "image": "models/jeep-compass.webp",
+      "source_sheet": "car-sheet-20",
+      "illustration": true
+    },
+    {
+      "make": "Jeep",
+      "model": "Cherokee",
+      "image": "models/jeep-cherokee.webp",
+      "source_sheet": "car-sheet-20",
+      "illustration": true
+    },
+    {
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "image": "models/jeep-grand-cherokee.webp",
+      "source_sheet": "car-sheet-21",
+      "illustration": true
+    },
+    {
+      "make": "Jeep",
+      "model": "Grand Cherokee L",
+      "image": "models/jeep-grand-cherokee-l.webp",
+      "source_sheet": "car-sheet-21",
+      "illustration": true
+    },
+    {
+      "make": "Jeep",
+      "model": "Wrangler",
+      "image": "models/jeep-wrangler.webp",
+      "source_sheet": "car-sheet-21",
+      "illustration": true
+    },
+    {
+      "make": "Jeep",
+      "model": "Gladiator",
+      "image": "models/jeep-gladiator.webp",
+      "source_sheet": "car-sheet-21",
+      "illustration": true
+    },
+    {
+      "make": "Jeep",
+      "model": "Wagoneer",
+      "image": "models/jeep-wagoneer.webp",
+      "source_sheet": "car-sheet-21",
+      "illustration": true
+    },
+    {
+      "make": "Jeep",
+      "model": "Grand Wagoneer",
+      "image": "models/jeep-grand-wagoneer.webp",
+      "source_sheet": "car-sheet-21",
+      "illustration": true
+    },
+    {
+      "make": "Dodge",
+      "model": "Hornet",
+      "image": "models/dodge-hornet.webp",
+      "source_sheet": "car-sheet-21",
+      "illustration": true
+    },
+    {
+      "make": "Dodge",
+      "model": "Charger",
+      "image": "models/dodge-charger.webp",
+      "source_sheet": "car-sheet-21",
+      "illustration": true,
+      "angle_set": "dodge-charger"
+    },
+    {
+      "make": "Dodge",
+      "model": "Challenger",
+      "image": "models/dodge-challenger.webp",
+      "source_sheet": "car-sheet-21",
+      "illustration": true
+    },
+    {
+      "make": "Dodge",
+      "model": "Durango",
+      "image": "models/dodge-durango.webp",
+      "source_sheet": "car-sheet-21",
+      "illustration": true
+    },
+    {
+      "make": "RAM",
+      "model": "RAM 1500",
+      "image": "models/ram-1500.webp",
+      "source_sheet": "car-sheet-22",
+      "illustration": true
+    },
+    {
+      "make": "RAM",
+      "model": "RAM 2500",
+      "image": "models/ram-2500.webp",
+      "source_sheet": "car-sheet-22",
+      "illustration": true
+    },
+    {
+      "make": "RAM",
+      "model": "RAM TRX",
+      "image": "models/ram-trx.webp",
+      "source_sheet": "car-sheet-22",
+      "illustration": true
+    },
+    {
+      "make": "Tesla",
+      "model": "Model S",
+      "image": "models/tesla-model-s.webp",
+      "source_sheet": "car-sheet-22",
+      "illustration": true
+    },
+    {
+      "make": "Tesla",
+      "model": "Model X",
+      "image": "models/tesla-model-x.webp",
+      "source_sheet": "car-sheet-22",
+      "illustration": true
+    },
+    {
+      "make": "Tesla",
+      "model": "Cybertruck",
+      "image": "models/tesla-cybertruck.webp",
+      "source_sheet": "car-sheet-22",
+      "illustration": true
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "A-Class",
+      "image": "models/mercedes-benz-a-class.webp",
+      "source_sheet": "car-sheet-22",
+      "illustration": true
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "CLA",
+      "image": "models/mercedes-benz-cla.webp",
+      "source_sheet": "car-sheet-22",
+      "illustration": true
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "CLE",
+      "image": "models/mercedes-benz-cle.webp",
+      "source_sheet": "car-sheet-22",
+      "illustration": true
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "Maybach S-Class",
+      "image": "models/mercedes-benz-maybach-s-class.webp",
+      "source_sheet": "car-sheet-22",
+      "illustration": true
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "AMG GT",
+      "image": "models/mercedes-benz-amg-gt.webp",
+      "source_sheet": "car-sheet-23",
+      "illustration": true
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "GLA",
+      "image": "models/mercedes-benz-gla.webp",
+      "source_sheet": "car-sheet-23",
+      "illustration": true
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "GLB",
+      "image": "models/mercedes-benz-glb.webp",
+      "source_sheet": "car-sheet-23",
+      "illustration": true
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "GLC",
+      "image": "models/mercedes-benz-glc.webp",
+      "source_sheet": "car-sheet-23",
+      "illustration": true
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "GLC Coupe",
+      "image": "models/mercedes-benz-glc-coupe.webp",
+      "source_sheet": "car-sheet-23",
+      "illustration": true
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "GLE Coupe",
+      "image": "models/mercedes-benz-gle-coupe.webp",
+      "source_sheet": "car-sheet-23",
+      "illustration": true
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "GLS",
+      "image": "models/mercedes-benz-gls.webp",
+      "source_sheet": "car-sheet-23",
+      "illustration": true
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "EQE",
+      "image": "models/mercedes-benz-eqe.webp",
+      "source_sheet": "car-sheet-23",
+      "illustration": true
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "EQS",
+      "image": "models/mercedes-benz-eqs.webp",
+      "source_sheet": "car-sheet-23",
+      "illustration": true
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "V-Class",
+      "image": "models/mercedes-benz-v-class.webp",
+      "source_sheet": "car-sheet-23",
+      "illustration": true
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "Sprinter",
+      "image": "models/mercedes-benz-sprinter.webp",
+      "source_sheet": "car-sheet-24",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "2 Series",
+      "image": "models/bmw-2-series.webp",
+      "source_sheet": "car-sheet-24",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "4 Series",
+      "image": "models/bmw-4-series.webp",
+      "source_sheet": "car-sheet-24",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "8 Series",
+      "image": "models/bmw-8-series.webp",
+      "source_sheet": "car-sheet-24",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "X1",
+      "image": "models/bmw-x1.webp",
+      "source_sheet": "car-sheet-24",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "X2",
+      "image": "models/bmw-x2.webp",
+      "source_sheet": "car-sheet-24",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "X4",
+      "image": "models/bmw-x4.webp",
+      "source_sheet": "car-sheet-24",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "X6",
+      "image": "models/bmw-x6.webp",
+      "source_sheet": "car-sheet-24",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "X7",
+      "image": "models/bmw-x7.webp",
+      "source_sheet": "car-sheet-24",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "XM",
+      "image": "models/bmw-xm.webp",
+      "source_sheet": "car-sheet-24",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "M2",
+      "image": "models/bmw-m2.webp",
+      "source_sheet": "car-sheet-25",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "M3",
+      "image": "models/bmw-m3.webp",
+      "source_sheet": "car-sheet-25",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "M4",
+      "image": "models/bmw-m4.webp",
+      "source_sheet": "car-sheet-25",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "M5",
+      "image": "models/bmw-m5.webp",
+      "source_sheet": "car-sheet-25",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "Z4",
+      "image": "models/bmw-z4.webp",
+      "source_sheet": "car-sheet-25",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "i4",
+      "image": "models/bmw-i4.webp",
+      "source_sheet": "car-sheet-25",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "i5",
+      "image": "models/bmw-i5.webp",
+      "source_sheet": "car-sheet-25",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "i7",
+      "image": "models/bmw-i7.webp",
+      "source_sheet": "car-sheet-25",
+      "illustration": true
+    },
+    {
+      "make": "BMW",
+      "model": "iX",
+      "image": "models/bmw-ix.webp",
+      "source_sheet": "car-sheet-25",
+      "illustration": true
+    },
+    {
+      "make": "Audi",
+      "model": "A5",
+      "image": "models/audi-a5.webp",
+      "source_sheet": "car-sheet-25",
+      "illustration": true
+    },
+    {
+      "make": "Audi",
+      "model": "A8",
+      "image": "models/audi-a8.webp",
+      "source_sheet": "car-sheet-26",
+      "illustration": true
+    },
+    {
+      "make": "Audi",
+      "model": "RS 6",
+      "image": "models/audi-rs-6.webp",
+      "source_sheet": "car-sheet-26",
+      "illustration": true
+    },
+    {
+      "make": "Audi",
+      "model": "Q3",
+      "image": "models/audi-q3.webp",
+      "source_sheet": "car-sheet-26",
+      "illustration": true
+    },
+    {
+      "make": "Audi",
+      "model": "RS Q8",
+      "image": "models/audi-rs-q8.webp",
+      "source_sheet": "car-sheet-26",
+      "illustration": true
+    },
+    {
+      "make": "Audi",
+      "model": "Q8 e-tron",
+      "image": "models/audi-q8-e-tron.webp",
+      "source_sheet": "car-sheet-26",
+      "illustration": true
+    },
+    {
+      "make": "Audi",
+      "model": "e-tron GT",
+      "image": "models/audi-e-tron-gt.webp",
+      "source_sheet": "car-sheet-26",
+      "illustration": true
+    },
+    {
+      "make": "Audi",
+      "model": "R8",
+      "image": "models/audi-r8.webp",
+      "source_sheet": "car-sheet-26",
+      "illustration": true
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "image": "models/volkswagen-jetta.webp",
+      "source_sheet": "car-sheet-26",
+      "illustration": true
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Passat",
+      "image": "models/volkswagen-passat.webp",
+      "source_sheet": "car-sheet-26",
+      "illustration": true
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Golf R",
+      "image": "models/volkswagen-golf-r.webp",
+      "source_sheet": "car-sheet-26",
+      "illustration": true
+    },
+    {
+      "make": "Volkswagen",
+      "model": "T-Roc",
+      "image": "models/volkswagen-t-roc.webp",
+      "source_sheet": "car-sheet-27",
+      "illustration": true
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Teramont",
+      "image": "models/volkswagen-teramont.webp",
+      "source_sheet": "car-sheet-27",
+      "illustration": true
+    },
+    {
+      "make": "Volkswagen",
+      "model": "ID.4",
+      "image": "models/volkswagen-id-4.webp",
+      "source_sheet": "car-sheet-27",
+      "illustration": true
+    },
+    {
+      "make": "Porsche",
+      "model": "718 Cayman / Boxster",
+      "image": "models/porsche-718-cayman-boxster.webp",
+      "source_sheet": "car-sheet-27",
+      "illustration": true
+    },
+    {
+      "make": "Porsche",
+      "model": "911",
+      "image": "models/porsche-911.webp",
+      "source_sheet": "car-sheet-27",
+      "illustration": true
+    },
+    {
+      "make": "Porsche",
+      "model": "Taycan",
+      "image": "models/porsche-taycan.webp",
+      "source_sheet": "car-sheet-27",
+      "illustration": true
+    },
+    {
+      "make": "Porsche",
+      "model": "Panamera",
+      "image": "models/porsche-panamera.webp",
+      "source_sheet": "car-sheet-27",
+      "illustration": true
+    },
+    {
+      "make": "Porsche",
+      "model": "Cayenne",
+      "image": "models/porsche-cayenne.webp",
+      "source_sheet": "car-sheet-27",
+      "illustration": true,
+      "angle_set": "porsche-cayenne"
+    },
+    {
+      "make": "Porsche",
+      "model": "Cayenne Coupe",
+      "image": "models/porsche-cayenne-coupe.webp",
+      "source_sheet": "car-sheet-27",
+      "illustration": true
+    },
+    {
+      "make": "Volvo",
+      "model": "S60",
+      "image": "models/volvo-s60.webp",
+      "source_sheet": "car-sheet-27",
+      "illustration": true
+    },
+    {
+      "make": "Volvo",
+      "model": "S90",
+      "image": "models/volvo-s90.webp",
+      "source_sheet": "car-sheet-28",
+      "illustration": true
+    },
+    {
+      "make": "Volvo",
+      "model": "XC40",
+      "image": "models/volvo-xc40.webp",
+      "source_sheet": "car-sheet-28",
+      "illustration": true
+    },
+    {
+      "make": "Volvo",
+      "model": "XC60",
+      "image": "models/volvo-xc60.webp",
+      "source_sheet": "car-sheet-28",
+      "illustration": true
+    },
+    {
+      "make": "Volvo",
+      "model": "XC90",
+      "image": "models/volvo-xc90.webp",
+      "source_sheet": "car-sheet-28",
+      "illustration": true
+    },
+    {
+      "make": "Volvo",
+      "model": "EX30",
+      "image": "models/volvo-ex30.webp",
+      "source_sheet": "car-sheet-28",
+      "illustration": true
+    },
+    {
+      "make": "Mini",
+      "model": "Cooper",
+      "image": "models/mini-cooper.webp",
+      "source_sheet": "car-sheet-28",
+      "illustration": true
+    },
+    {
+      "make": "Mini",
+      "model": "Countryman",
+      "image": "models/mini-countryman.webp",
+      "source_sheet": "car-sheet-28",
+      "illustration": true
+    },
+    {
+      "make": "Land Rover",
+      "model": "Defender",
+      "image": "models/land-rover-defender.webp",
+      "source_sheet": "car-sheet-28",
+      "illustration": true,
+      "angle_set": "land-rover-defender"
+    },
+    {
+      "make": "Land Rover",
+      "model": "Discovery",
+      "image": "models/land-rover-discovery.webp",
+      "source_sheet": "car-sheet-28",
+      "illustration": true
+    },
+    {
+      "make": "Land Rover",
+      "model": "Discovery Sport",
+      "image": "models/land-rover-discovery-sport.webp",
+      "source_sheet": "car-sheet-28",
+      "illustration": true
+    },
+    {
+      "make": "Land Rover",
+      "model": "Range Rover Evoque",
+      "image": "models/land-rover-range-rover-evoque.webp",
+      "source_sheet": "car-sheet-29",
+      "illustration": true
+    },
+    {
+      "make": "Land Rover",
+      "model": "Range Rover Velar",
+      "image": "models/land-rover-range-rover-velar.webp",
+      "source_sheet": "car-sheet-29",
+      "illustration": true
+    },
+    {
+      "make": "Land Rover",
+      "model": "Range Rover Sport",
+      "image": "models/land-rover-range-rover-sport.webp",
+      "source_sheet": "car-sheet-29",
+      "illustration": true
+    },
+    {
+      "make": "Land Rover",
+      "model": "Range Rover",
+      "image": "models/land-rover-range-rover.webp",
+      "source_sheet": "car-sheet-29",
+      "illustration": true,
+      "angle_set": "land-rover-range-rover"
+    },
+    {
+      "make": "Jaguar",
+      "model": "XE",
+      "image": "models/jaguar-xe.webp",
+      "source_sheet": "car-sheet-29",
+      "illustration": true
+    },
+    {
+      "make": "Jaguar",
+      "model": "XF",
+      "image": "models/jaguar-xf.webp",
+      "source_sheet": "car-sheet-29",
+      "illustration": true
+    },
+    {
+      "make": "Jaguar",
+      "model": "E-Pace",
+      "image": "models/jaguar-e-pace.webp",
+      "source_sheet": "car-sheet-29",
+      "illustration": true
+    },
+    {
+      "make": "Jaguar",
+      "model": "F-Pace",
+      "image": "models/jaguar-f-pace.webp",
+      "source_sheet": "car-sheet-29",
+      "illustration": true
+    },
+    {
+      "make": "Jaguar",
+      "model": "F-Type",
+      "image": "models/jaguar-f-type.webp",
+      "source_sheet": "car-sheet-29",
+      "illustration": true
+    },
+    {
+      "make": "Jaguar",
+      "model": "I-Pace",
+      "image": "models/jaguar-i-pace.webp",
+      "source_sheet": "car-sheet-29",
+      "illustration": true
+    },
+    {
+      "make": "Alfa Romeo",
+      "model": "Giulia",
+      "image": "models/alfa-romeo-giulia.webp",
+      "source_sheet": "car-sheet-30",
+      "illustration": true
+    },
+    {
+      "make": "Alfa Romeo",
+      "model": "Stelvio",
+      "image": "models/alfa-romeo-stelvio.webp",
+      "source_sheet": "car-sheet-30",
+      "illustration": true
+    },
+    {
+      "make": "Alfa Romeo",
+      "model": "Tonale",
+      "image": "models/alfa-romeo-tonale.webp",
+      "source_sheet": "car-sheet-30",
+      "illustration": true
+    },
+    {
+      "make": "Maserati",
+      "model": "Ghibli",
+      "image": "models/maserati-ghibli.webp",
+      "source_sheet": "car-sheet-30",
+      "illustration": true
+    },
+    {
+      "make": "Maserati",
+      "model": "Quattroporte",
+      "image": "models/maserati-quattroporte.webp",
+      "source_sheet": "car-sheet-30",
+      "illustration": true
+    },
+    {
+      "make": "Maserati",
+      "model": "Grecale",
+      "image": "models/maserati-grecale.webp",
+      "source_sheet": "car-sheet-30",
+      "illustration": true
+    },
+    {
+      "make": "Maserati",
+      "model": "Levante",
+      "image": "models/maserati-levante.webp",
+      "source_sheet": "car-sheet-30",
+      "illustration": true
+    },
+    {
+      "make": "Maserati",
+      "model": "MC20",
+      "image": "models/maserati-mc20.webp",
+      "source_sheet": "car-sheet-30",
+      "illustration": true
+    },
+    {
+      "make": "Bentley",
+      "model": "Bentayga",
+      "image": "models/bentley-bentayga.webp",
+      "source_sheet": "car-sheet-30",
+      "illustration": true
+    },
+    {
+      "make": "Bentley",
+      "model": "Continental GT",
+      "image": "models/bentley-continental-gt.webp",
+      "source_sheet": "car-sheet-30",
+      "illustration": true
+    },
+    {
+      "make": "Bentley",
+      "model": "Flying Spur",
+      "image": "models/bentley-flying-spur.webp",
+      "source_sheet": "car-sheet-31",
+      "illustration": true
+    },
+    {
+      "make": "Rolls-Royce",
+      "model": "Ghost",
+      "image": "models/rolls-royce-ghost.webp",
+      "source_sheet": "car-sheet-31",
+      "illustration": true
+    },
+    {
+      "make": "Rolls-Royce",
+      "model": "Wraith / Dawn",
+      "image": "models/rolls-royce-wraith-dawn.webp",
+      "source_sheet": "car-sheet-31",
+      "illustration": true
+    },
+    {
+      "make": "Rolls-Royce",
+      "model": "Cullinan",
+      "image": "models/rolls-royce-cullinan.webp",
+      "source_sheet": "car-sheet-31",
+      "illustration": true
+    },
+    {
+      "make": "Rolls-Royce",
+      "model": "Phantom",
+      "image": "models/rolls-royce-phantom.webp",
+      "source_sheet": "car-sheet-31",
+      "illustration": true
+    },
+    {
+      "make": "Rolls-Royce",
+      "model": "Spectre",
+      "image": "models/rolls-royce-spectre.webp",
+      "source_sheet": "car-sheet-31",
+      "illustration": true
+    },
+    {
+      "make": "Aston Martin",
+      "model": "Vantage",
+      "image": "models/aston-martin-vantage.webp",
+      "source_sheet": "car-sheet-31",
+      "illustration": true
+    },
+    {
+      "make": "Aston Martin",
+      "model": "DB12",
+      "image": "models/aston-martin-db12.webp",
+      "source_sheet": "car-sheet-31",
+      "illustration": true
+    },
+    {
+      "make": "Aston Martin",
+      "model": "DBX",
+      "image": "models/aston-martin-dbx.webp",
+      "source_sheet": "car-sheet-31",
+      "illustration": true
+    },
+    {
+      "make": "McLaren",
+      "model": "GT",
+      "image": "models/mclaren-gt.webp",
+      "source_sheet": "car-sheet-31",
+      "illustration": true
+    },
+    {
+      "make": "McLaren",
+      "model": "Artura",
+      "image": "models/mclaren-artura.webp",
+      "source_sheet": "car-sheet-32",
+      "illustration": true
+    },
+    {
+      "make": "McLaren",
+      "model": "750S",
+      "image": "models/mclaren-750s.webp",
+      "source_sheet": "car-sheet-32",
+      "illustration": true
+    },
+    {
+      "make": "Ferrari",
+      "model": "Roma",
+      "image": "models/ferrari-roma.webp",
+      "source_sheet": "car-sheet-32",
+      "illustration": true
+    },
+    {
+      "make": "Ferrari",
+      "model": "Portofino M",
+      "image": "models/ferrari-portofino-m.webp",
+      "source_sheet": "car-sheet-32",
+      "illustration": true
+    },
+    {
+      "make": "Ferrari",
+      "model": "296 GTB",
+      "image": "models/ferrari-296-gtb.webp",
+      "source_sheet": "car-sheet-32",
+      "illustration": true
+    },
+    {
+      "make": "Ferrari",
+      "model": "F8 Tributo",
+      "image": "models/ferrari-f8-tributo.webp",
+      "source_sheet": "car-sheet-32",
+      "illustration": true
+    },
+    {
+      "make": "Ferrari",
+      "model": "812 Superfast",
+      "image": "models/ferrari-812-superfast.webp",
+      "source_sheet": "car-sheet-32",
+      "illustration": true
+    },
+    {
+      "make": "Ferrari",
+      "model": "12Cilindri",
+      "image": "models/ferrari-12cilindri.webp",
+      "source_sheet": "car-sheet-32",
+      "illustration": true
+    },
+    {
+      "make": "Ferrari",
+      "model": "SF90",
+      "image": "models/ferrari-sf90.webp",
+      "source_sheet": "car-sheet-32",
+      "illustration": true
+    },
+    {
+      "make": "Ferrari",
+      "model": "Purosangue",
+      "image": "models/ferrari-purosangue.webp",
+      "source_sheet": "car-sheet-32",
+      "illustration": true
+    },
+    {
+      "make": "Lamborghini",
+      "model": "Huracan",
+      "image": "models/lamborghini-huracan.webp",
+      "source_sheet": "car-sheet-33",
+      "illustration": true
+    },
+    {
+      "make": "Lamborghini",
+      "model": "Urus",
+      "image": "models/lamborghini-urus.webp",
+      "source_sheet": "car-sheet-33",
+      "illustration": true
+    },
+    {
+      "make": "Lamborghini",
+      "model": "Revuelto",
+      "image": "models/lamborghini-revuelto.webp",
+      "source_sheet": "car-sheet-33",
+      "illustration": true
+    },
+    {
+      "make": "Lotus",
+      "model": "Emira",
+      "image": "models/lotus-emira.webp",
+      "source_sheet": "car-sheet-33",
+      "illustration": true
+    },
+    {
+      "make": "Lotus",
+      "model": "Eletre",
+      "image": "models/lotus-eletre.webp",
+      "source_sheet": "car-sheet-33",
+      "illustration": true
+    },
+    {
+      "make": "Peugeot",
+      "model": "208",
+      "image": "models/peugeot-208.webp",
+      "source_sheet": "car-sheet-33",
+      "illustration": true
+    },
+    {
+      "make": "Peugeot",
+      "model": "2008",
+      "image": "models/peugeot-2008.webp",
+      "source_sheet": "car-sheet-33",
+      "illustration": true
+    },
+    {
+      "make": "Peugeot",
+      "model": "3008",
+      "image": "models/peugeot-3008.webp",
+      "source_sheet": "car-sheet-33",
+      "illustration": true
+    },
+    {
+      "make": "Peugeot",
+      "model": "5008",
+      "image": "models/peugeot-5008.webp",
+      "source_sheet": "car-sheet-33",
+      "illustration": true
+    },
+    {
+      "make": "Peugeot",
+      "model": "508",
+      "image": "models/peugeot-508.webp",
+      "source_sheet": "car-sheet-33",
+      "illustration": true
+    },
+    {
+      "make": "Peugeot",
+      "model": "Landtrek",
+      "image": "models/peugeot-landtrek.webp",
+      "source_sheet": "car-sheet-34",
+      "illustration": true
+    },
+    {
+      "make": "Renault",
+      "model": "Taliant",
+      "image": "models/renault-taliant.webp",
+      "source_sheet": "car-sheet-34",
+      "illustration": true
+    },
+    {
+      "make": "Renault",
+      "model": "Duster",
+      "image": "models/renault-duster.webp",
+      "source_sheet": "car-sheet-34",
+      "illustration": true
+    },
+    {
+      "make": "Renault",
+      "model": "Megane",
+      "image": "models/renault-megane.webp",
+      "source_sheet": "car-sheet-34",
+      "illustration": true
+    },
+    {
+      "make": "Renault",
+      "model": "Koleos",
+      "image": "models/renault-koleos.webp",
+      "source_sheet": "car-sheet-34",
+      "illustration": true
+    },
+    {
+      "make": "MG",
+      "model": "MG3",
+      "image": "models/mg-mg3.webp",
+      "source_sheet": "car-sheet-34",
+      "illustration": true
+    },
+    {
+      "make": "MG",
+      "model": "MG5",
+      "image": "models/mg-mg5.webp",
+      "source_sheet": "car-sheet-34",
+      "illustration": true
+    },
+    {
+      "make": "MG",
+      "model": "GT",
+      "image": "models/mg-gt.webp",
+      "source_sheet": "car-sheet-34",
+      "illustration": true
+    },
+    {
+      "make": "MG",
+      "model": "ZS",
+      "image": "models/mg-zs.webp",
+      "source_sheet": "car-sheet-34",
+      "illustration": true,
+      "angle_set": "mg-zs"
+    },
+    {
+      "make": "MG",
+      "model": "One",
+      "image": "models/mg-one.webp",
+      "source_sheet": "car-sheet-34",
+      "illustration": true
+    },
+    {
+      "make": "MG",
+      "model": "RX5",
+      "image": "models/mg-rx5.webp",
+      "source_sheet": "car-sheet-35",
+      "illustration": true
+    },
+    {
+      "make": "MG",
+      "model": "HS",
+      "image": "models/mg-hs.webp",
+      "source_sheet": "car-sheet-35",
+      "illustration": true
+    },
+    {
+      "make": "MG",
+      "model": "MG7",
+      "image": "models/mg-mg7.webp",
+      "source_sheet": "car-sheet-35",
+      "illustration": true
+    },
+    {
+      "make": "MG",
+      "model": "RX8",
+      "image": "models/mg-rx8.webp",
+      "source_sheet": "car-sheet-35",
+      "illustration": true
+    },
+    {
+      "make": "MG",
+      "model": "MG4 EV",
+      "image": "models/mg-mg4-ev.webp",
+      "source_sheet": "car-sheet-35",
+      "illustration": true
+    },
+    {
+      "make": "Geely",
+      "model": "Emgrand",
+      "image": "models/geely-emgrand.webp",
+      "source_sheet": "car-sheet-35",
+      "illustration": true
+    },
+    {
+      "make": "Geely",
+      "model": "Coolray",
+      "image": "models/geely-coolray.webp",
+      "source_sheet": "car-sheet-35",
+      "illustration": true
+    },
+    {
+      "make": "Geely",
+      "model": "Azkarra",
+      "image": "models/geely-azkarra.webp",
+      "source_sheet": "car-sheet-35",
+      "illustration": true
+    },
+    {
+      "make": "Geely",
+      "model": "Okavango",
+      "image": "models/geely-okavango.webp",
+      "source_sheet": "car-sheet-35",
+      "illustration": true
+    },
+    {
+      "make": "Geely",
+      "model": "Starray",
+      "image": "models/geely-starray.webp",
+      "source_sheet": "car-sheet-35",
+      "illustration": true
+    },
+    {
+      "make": "Geely",
+      "model": "Tugella",
+      "image": "models/geely-tugella.webp",
+      "source_sheet": "car-sheet-36",
+      "illustration": true
+    },
+    {
+      "make": "Geely",
+      "model": "Monjaro",
+      "image": "models/geely-monjaro.webp",
+      "source_sheet": "car-sheet-36",
+      "illustration": true
+    },
+    {
+      "make": "Chery",
+      "model": "Arrizo 5",
+      "image": "models/chery-arrizo-5.webp",
+      "source_sheet": "car-sheet-36",
+      "illustration": true
+    },
+    {
+      "make": "Chery",
+      "model": "Arrizo 8",
+      "image": "models/chery-arrizo-8.webp",
+      "source_sheet": "car-sheet-36",
+      "illustration": true
+    },
+    {
+      "make": "Chery",
+      "model": "Tiggo 2 Pro",
+      "image": "models/chery-tiggo-2-pro.webp",
+      "source_sheet": "car-sheet-36",
+      "illustration": true
+    },
+    {
+      "make": "Chery",
+      "model": "Tiggo 4 Pro",
+      "image": "models/chery-tiggo-4-pro.webp",
+      "source_sheet": "car-sheet-36",
+      "illustration": true
+    },
+    {
+      "make": "Chery",
+      "model": "Tiggo 7 Pro",
+      "image": "models/chery-tiggo-7-pro.webp",
+      "source_sheet": "car-sheet-36",
+      "illustration": true
+    },
+    {
+      "make": "Chery",
+      "model": "Tiggo 8 Pro",
+      "image": "models/chery-tiggo-8-pro.webp",
+      "source_sheet": "car-sheet-36",
+      "illustration": true
+    },
+    {
+      "make": "Chery",
+      "model": "Tiggo 9",
+      "image": "models/chery-tiggo-9.webp",
+      "source_sheet": "car-sheet-36",
+      "illustration": true
+    },
+    {
+      "make": "Changan",
+      "model": "Alsvin",
+      "image": "models/changan-alsvin.webp",
+      "source_sheet": "car-sheet-36",
+      "illustration": true
+    },
+    {
+      "make": "Changan",
+      "model": "Eado",
+      "image": "models/changan-eado.webp",
+      "source_sheet": "car-sheet-37",
+      "illustration": true
+    },
+    {
+      "make": "Changan",
+      "model": "CS35 Plus",
+      "image": "models/changan-cs35-plus.webp",
+      "source_sheet": "car-sheet-37",
+      "illustration": true
+    },
+    {
+      "make": "Changan",
+      "model": "UNI-T",
+      "image": "models/changan-uni-t.webp",
+      "source_sheet": "car-sheet-37",
+      "illustration": true
+    },
+    {
+      "make": "Changan",
+      "model": "CS75 Plus",
+      "image": "models/changan-cs75-plus.webp",
+      "source_sheet": "car-sheet-37",
+      "illustration": true
+    },
+    {
+      "make": "Changan",
+      "model": "CS85",
+      "image": "models/changan-cs85.webp",
+      "source_sheet": "car-sheet-37",
+      "illustration": true
+    },
+    {
+      "make": "Changan",
+      "model": "Hunter",
+      "image": "models/changan-hunter.webp",
+      "source_sheet": "car-sheet-37",
+      "illustration": true
+    },
+    {
+      "make": "Changan",
+      "model": "UNI-K",
+      "image": "models/changan-uni-k.webp",
+      "source_sheet": "car-sheet-37",
+      "illustration": true
+    },
+    {
+      "make": "Changan",
+      "model": "CS95",
+      "image": "models/changan-cs95.webp",
+      "source_sheet": "car-sheet-37",
+      "illustration": true
+    },
+    {
+      "make": "Jetour",
+      "model": "X70 Plus",
+      "image": "models/jetour-x70-plus.webp",
+      "source_sheet": "car-sheet-37",
+      "illustration": true
+    },
+    {
+      "make": "Jetour",
+      "model": "Dashing",
+      "image": "models/jetour-dashing.webp",
+      "source_sheet": "car-sheet-37",
+      "illustration": true
+    },
+    {
+      "make": "Jetour",
+      "model": "X90 Plus",
+      "image": "models/jetour-x90-plus.webp",
+      "source_sheet": "car-sheet-38",
+      "illustration": true
+    },
+    {
+      "make": "Jetour",
+      "model": "T1",
+      "image": "models/jetour-t1.webp",
+      "source_sheet": "car-sheet-38",
+      "illustration": true
+    },
+    {
+      "make": "Jetour",
+      "model": "T2",
+      "image": "models/jetour-t2.webp",
+      "source_sheet": "car-sheet-38",
+      "illustration": true
+    },
+    {
+      "make": "Haval / GWM",
+      "model": "Jolion",
+      "image": "models/haval-gwm-jolion.webp",
+      "source_sheet": "car-sheet-38",
+      "illustration": true
+    },
+    {
+      "make": "Haval / GWM",
+      "model": "H6",
+      "image": "models/haval-gwm-h6.webp",
+      "source_sheet": "car-sheet-38",
+      "illustration": true
+    },
+    {
+      "make": "Haval / GWM",
+      "model": "Dargo",
+      "image": "models/haval-gwm-dargo.webp",
+      "source_sheet": "car-sheet-38",
+      "illustration": true
+    },
+    {
+      "make": "Haval / GWM",
+      "model": "Poer",
+      "image": "models/haval-gwm-poer.webp",
+      "source_sheet": "car-sheet-38",
+      "illustration": true
+    },
+    {
+      "make": "Haval / GWM",
+      "model": "H9",
+      "image": "models/haval-gwm-h9.webp",
+      "source_sheet": "car-sheet-38",
+      "illustration": true
+    },
+    {
+      "make": "Haval / GWM",
+      "model": "Tank 300",
+      "image": "models/haval-gwm-tank-300.webp",
+      "source_sheet": "car-sheet-38",
+      "illustration": true
+    },
+    {
+      "make": "Haval / GWM",
+      "model": "Tank 500",
+      "image": "models/haval-gwm-tank-500.webp",
+      "source_sheet": "car-sheet-38",
+      "illustration": true
+    },
+    {
+      "make": "BYD",
+      "model": "Dolphin",
+      "image": "models/byd-dolphin.webp",
+      "source_sheet": "car-sheet-39",
+      "illustration": true
+    },
+    {
+      "make": "BYD",
+      "model": "Song Plus",
+      "image": "models/byd-song-plus.webp",
+      "source_sheet": "car-sheet-39",
+      "illustration": true
+    },
+    {
+      "make": "BYD",
+      "model": "Atto 3",
+      "image": "models/byd-atto-3.webp",
+      "source_sheet": "car-sheet-39",
+      "illustration": true
+    },
+    {
+      "make": "BYD",
+      "model": "Seal",
+      "image": "models/byd-seal.webp",
+      "source_sheet": "car-sheet-39",
+      "illustration": true
+    },
+    {
+      "make": "BYD",
+      "model": "Shark",
+      "image": "models/byd-shark.webp",
+      "source_sheet": "car-sheet-39",
+      "illustration": true
+    },
+    {
+      "make": "BYD",
+      "model": "Han",
+      "image": "models/byd-han.webp",
+      "source_sheet": "car-sheet-39",
+      "illustration": true
+    },
+    {
+      "make": "BYD",
+      "model": "Tang",
+      "image": "models/byd-tang.webp",
+      "source_sheet": "car-sheet-39",
+      "illustration": true
+    },
+    {
+      "make": "GAC",
+      "model": "GS3",
+      "image": "models/gac-gs3.webp",
+      "source_sheet": "car-sheet-39",
+      "illustration": true
+    },
+    {
+      "make": "GAC",
+      "model": "Empow",
+      "image": "models/gac-empow.webp",
+      "source_sheet": "car-sheet-39",
+      "illustration": true
+    },
+    {
+      "make": "GAC",
+      "model": "Emkoo",
+      "image": "models/gac-emkoo.webp",
+      "source_sheet": "car-sheet-39",
+      "illustration": true
+    },
+    {
+      "make": "GAC",
+      "model": "GS8",
+      "image": "models/gac-gs8.webp",
+      "source_sheet": "car-sheet-40",
+      "illustration": true
+    },
+    {
+      "make": "GAC",
+      "model": "GN8",
+      "image": "models/gac-gn8.webp",
+      "source_sheet": "car-sheet-40",
+      "illustration": true
+    },
+    {
+      "make": "Exeed",
+      "model": "LX",
+      "image": "models/exeed-lx.webp",
+      "source_sheet": "car-sheet-40",
+      "illustration": true
+    },
+    {
+      "make": "Exeed",
+      "model": "TXL",
+      "image": "models/exeed-txl.webp",
+      "source_sheet": "car-sheet-40",
+      "illustration": true
+    },
+    {
+      "make": "Exeed",
+      "model": "RX",
+      "image": "models/exeed-rx.webp",
+      "source_sheet": "car-sheet-40",
+      "illustration": true
+    },
+    {
+      "make": "Exeed",
+      "model": "VX",
+      "image": "models/exeed-vx.webp",
+      "source_sheet": "car-sheet-40",
+      "illustration": true
+    },
+    {
+      "make": "Hongqi",
+      "model": "H5",
+      "image": "models/hongqi-h5.webp",
+      "source_sheet": "car-sheet-40",
+      "illustration": true
+    },
+    {
+      "make": "Hongqi",
+      "model": "HS5",
+      "image": "models/hongqi-hs5.webp",
+      "source_sheet": "car-sheet-40",
+      "illustration": true
+    },
+    {
+      "make": "Hongqi",
+      "model": "HS7",
+      "image": "models/hongqi-hs7.webp",
+      "source_sheet": "car-sheet-40",
+      "illustration": true
+    },
+    {
+      "make": "Hongqi",
+      "model": "H9",
+      "image": "models/hongqi-h9.webp",
+      "source_sheet": "car-sheet-40",
+      "illustration": true
+    },
+    {
+      "make": "Hongqi",
+      "model": "E-HS9",
+      "image": "models/hongqi-e-hs9.webp",
+      "source_sheet": "car-sheet-41",
+      "illustration": true
+    },
+    {
+      "make": "Zeekr",
+      "model": "7X",
+      "image": "models/zeekr-7x.webp",
+      "source_sheet": "car-sheet-41",
+      "illustration": true
+    },
+    {
+      "make": "Zeekr",
+      "model": "001",
+      "image": "models/zeekr-001.webp",
+      "source_sheet": "car-sheet-41",
+      "illustration": true
+    }
+  ],
+  "angle_sets": [
+    {
+      "id": 1,
+      "slug": "toyota-land-cruiser",
+      "frames": [
+        "360/toyota-land-cruiser/01-front.webp",
+        "360/toyota-land-cruiser/02-front-left.webp",
+        "360/toyota-land-cruiser/03-left.webp",
+        "360/toyota-land-cruiser/04-rear-left.webp",
+        "360/toyota-land-cruiser/05-rear.webp",
+        "360/toyota-land-cruiser/06-rear-right.webp",
+        "360/toyota-land-cruiser/07-right.webp",
+        "360/toyota-land-cruiser/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 2,
+      "slug": "nissan-patrol",
+      "frames": [
+        "360/nissan-patrol/01-front.webp",
+        "360/nissan-patrol/02-front-left.webp",
+        "360/nissan-patrol/03-left.webp",
+        "360/nissan-patrol/04-rear-left.webp",
+        "360/nissan-patrol/05-rear.webp",
+        "360/nissan-patrol/06-rear-right.webp",
+        "360/nissan-patrol/07-right.webp",
+        "360/nissan-patrol/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 3,
+      "slug": "toyota-camry",
+      "frames": [
+        "360/toyota-camry/01-front.webp",
+        "360/toyota-camry/02-front-left.webp",
+        "360/toyota-camry/03-left.webp",
+        "360/toyota-camry/04-rear-left.webp",
+        "360/toyota-camry/05-rear.webp",
+        "360/toyota-camry/06-rear-right.webp",
+        "360/toyota-camry/07-right.webp",
+        "360/toyota-camry/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 4,
+      "slug": "toyota-land-cruiser-prado",
+      "frames": [
+        "360/toyota-land-cruiser-prado/01-front.webp",
+        "360/toyota-land-cruiser-prado/02-front-left.webp",
+        "360/toyota-land-cruiser-prado/03-left.webp",
+        "360/toyota-land-cruiser-prado/04-rear-left.webp",
+        "360/toyota-land-cruiser-prado/05-rear.webp",
+        "360/toyota-land-cruiser-prado/06-rear-right.webp",
+        "360/toyota-land-cruiser-prado/07-right.webp",
+        "360/toyota-land-cruiser-prado/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 5,
+      "slug": "toyota-hilux",
+      "frames": [
+        "360/toyota-hilux/01-front.webp",
+        "360/toyota-hilux/02-front-left.webp",
+        "360/toyota-hilux/03-left.webp",
+        "360/toyota-hilux/04-rear-left.webp",
+        "360/toyota-hilux/05-rear.webp",
+        "360/toyota-hilux/06-rear-right.webp",
+        "360/toyota-hilux/07-right.webp",
+        "360/toyota-hilux/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 6,
+      "slug": "toyota-corolla",
+      "frames": [
+        "360/toyota-corolla/01-front.webp",
+        "360/toyota-corolla/02-front-left.webp",
+        "360/toyota-corolla/03-left.webp",
+        "360/toyota-corolla/04-rear-left.webp",
+        "360/toyota-corolla/05-rear.webp",
+        "360/toyota-corolla/06-rear-right.webp",
+        "360/toyota-corolla/07-right.webp",
+        "360/toyota-corolla/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 7,
+      "slug": "nissan-sunny",
+      "frames": [
+        "360/nissan-sunny/01-front.webp",
+        "360/nissan-sunny/02-front-left.webp",
+        "360/nissan-sunny/03-left.webp",
+        "360/nissan-sunny/04-rear-left.webp",
+        "360/nissan-sunny/05-rear.webp",
+        "360/nissan-sunny/06-rear-right.webp",
+        "360/nissan-sunny/07-right.webp",
+        "360/nissan-sunny/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 8,
+      "slug": "toyota-rav4",
+      "frames": [
+        "360/toyota-rav4/01-front.webp",
+        "360/toyota-rav4/02-front-left.webp",
+        "360/toyota-rav4/03-left.webp",
+        "360/toyota-rav4/04-rear-left.webp",
+        "360/toyota-rav4/05-rear.webp",
+        "360/toyota-rav4/06-rear-right.webp",
+        "360/toyota-rav4/07-right.webp",
+        "360/toyota-rav4/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 9,
+      "slug": "nissan-x-trail",
+      "frames": [
+        "360/nissan-x-trail/01-front.webp",
+        "360/nissan-x-trail/02-front-left.webp",
+        "360/nissan-x-trail/03-left.webp",
+        "360/nissan-x-trail/04-rear-left.webp",
+        "360/nissan-x-trail/05-rear.webp",
+        "360/nissan-x-trail/06-rear-right.webp",
+        "360/nissan-x-trail/07-right.webp",
+        "360/nissan-x-trail/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 10,
+      "slug": "toyota-fortuner",
+      "frames": [
+        "360/toyota-fortuner/01-front.webp",
+        "360/toyota-fortuner/02-front-left.webp",
+        "360/toyota-fortuner/03-left.webp",
+        "360/toyota-fortuner/04-rear-left.webp",
+        "360/toyota-fortuner/05-rear.webp",
+        "360/toyota-fortuner/06-rear-right.webp",
+        "360/toyota-fortuner/07-right.webp",
+        "360/toyota-fortuner/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 11,
+      "slug": "toyota-yaris",
+      "frames": [
+        "360/toyota-yaris/01-front.webp",
+        "360/toyota-yaris/02-front-left.webp",
+        "360/toyota-yaris/03-left.webp",
+        "360/toyota-yaris/04-rear-left.webp",
+        "360/toyota-yaris/05-rear.webp",
+        "360/toyota-yaris/06-rear-right.webp",
+        "360/toyota-yaris/07-right.webp",
+        "360/toyota-yaris/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 12,
+      "slug": "hyundai-tucson",
+      "frames": [
+        "360/hyundai-tucson/01-front.webp",
+        "360/hyundai-tucson/02-front-left.webp",
+        "360/hyundai-tucson/03-left.webp",
+        "360/hyundai-tucson/04-rear-left.webp",
+        "360/hyundai-tucson/05-rear.webp",
+        "360/hyundai-tucson/06-rear-right.webp",
+        "360/hyundai-tucson/07-right.webp",
+        "360/hyundai-tucson/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 13,
+      "slug": "kia-sportage",
+      "frames": [
+        "360/kia-sportage/01-front.webp",
+        "360/kia-sportage/02-front-left.webp",
+        "360/kia-sportage/03-left.webp",
+        "360/kia-sportage/04-rear-left.webp",
+        "360/kia-sportage/05-rear.webp",
+        "360/kia-sportage/06-rear-right.webp",
+        "360/kia-sportage/07-right.webp",
+        "360/kia-sportage/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 14,
+      "slug": "tesla-model-3",
+      "frames": [
+        "360/tesla-model-3/01-front.webp",
+        "360/tesla-model-3/02-front-left.webp",
+        "360/tesla-model-3/03-left.webp",
+        "360/tesla-model-3/04-rear-left.webp",
+        "360/tesla-model-3/05-rear.webp",
+        "360/tesla-model-3/06-rear-right.webp",
+        "360/tesla-model-3/07-right.webp",
+        "360/tesla-model-3/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 15,
+      "slug": "honda-cr-v",
+      "frames": [
+        "360/honda-cr-v/01-front.webp",
+        "360/honda-cr-v/02-front-left.webp",
+        "360/honda-cr-v/03-left.webp",
+        "360/honda-cr-v/04-rear-left.webp",
+        "360/honda-cr-v/05-rear.webp",
+        "360/honda-cr-v/06-rear-right.webp",
+        "360/honda-cr-v/07-right.webp",
+        "360/honda-cr-v/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 16,
+      "slug": "nissan-kicks",
+      "frames": [
+        "360/nissan-kicks/01-front.webp",
+        "360/nissan-kicks/02-front-left.webp",
+        "360/nissan-kicks/03-left.webp",
+        "360/nissan-kicks/04-rear-left.webp",
+        "360/nissan-kicks/05-rear.webp",
+        "360/nissan-kicks/06-rear-right.webp",
+        "360/nissan-kicks/07-right.webp",
+        "360/nissan-kicks/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 17,
+      "slug": "toyota-corolla-cross",
+      "frames": [
+        "360/toyota-corolla-cross/01-front.webp",
+        "360/toyota-corolla-cross/02-front-left.webp",
+        "360/toyota-corolla-cross/03-left.webp",
+        "360/toyota-corolla-cross/04-rear-left.webp",
+        "360/toyota-corolla-cross/05-rear.webp",
+        "360/toyota-corolla-cross/06-rear-right.webp",
+        "360/toyota-corolla-cross/07-right.webp",
+        "360/toyota-corolla-cross/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 18,
+      "slug": "mitsubishi-outlander",
+      "frames": [
+        "360/mitsubishi-outlander/01-front.webp",
+        "360/mitsubishi-outlander/02-front-left.webp",
+        "360/mitsubishi-outlander/03-left.webp",
+        "360/mitsubishi-outlander/04-rear-left.webp",
+        "360/mitsubishi-outlander/05-rear.webp",
+        "360/mitsubishi-outlander/06-rear-right.webp",
+        "360/mitsubishi-outlander/07-right.webp",
+        "360/mitsubishi-outlander/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 19,
+      "slug": "mazda-cx-5",
+      "frames": [
+        "360/mazda-cx-5/01-front.webp",
+        "360/mazda-cx-5/02-front-left.webp",
+        "360/mazda-cx-5/03-left.webp",
+        "360/mazda-cx-5/04-rear-left.webp",
+        "360/mazda-cx-5/05-rear.webp",
+        "360/mazda-cx-5/06-rear-right.webp",
+        "360/mazda-cx-5/07-right.webp",
+        "360/mazda-cx-5/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 20,
+      "slug": "lexus-lx",
+      "frames": [
+        "360/lexus-lx/01-front.webp",
+        "360/lexus-lx/02-front-left.webp",
+        "360/lexus-lx/03-left.webp",
+        "360/lexus-lx/04-rear-left.webp",
+        "360/lexus-lx/05-rear.webp",
+        "360/lexus-lx/06-rear-right.webp",
+        "360/lexus-lx/07-right.webp",
+        "360/lexus-lx/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 21,
+      "slug": "mercedes-benz-g-class",
+      "frames": [
+        "360/mercedes-benz-g-class/01-front.webp",
+        "360/mercedes-benz-g-class/02-front-left.webp",
+        "360/mercedes-benz-g-class/03-left.webp",
+        "360/mercedes-benz-g-class/04-rear-left.webp",
+        "360/mercedes-benz-g-class/05-rear.webp",
+        "360/mercedes-benz-g-class/06-rear-right.webp",
+        "360/mercedes-benz-g-class/07-right.webp",
+        "360/mercedes-benz-g-class/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 22,
+      "slug": "bmw-x5",
+      "frames": [
+        "360/bmw-x5/01-front.webp",
+        "360/bmw-x5/02-front-left.webp",
+        "360/bmw-x5/03-left.webp",
+        "360/bmw-x5/04-rear-left.webp",
+        "360/bmw-x5/05-rear.webp",
+        "360/bmw-x5/06-rear-right.webp",
+        "360/bmw-x5/07-right.webp",
+        "360/bmw-x5/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 23,
+      "slug": "ford-mustang",
+      "frames": [
+        "360/ford-mustang/01-front.webp",
+        "360/ford-mustang/02-front-left.webp",
+        "360/ford-mustang/03-left.webp",
+        "360/ford-mustang/04-rear-left.webp",
+        "360/ford-mustang/05-rear.webp",
+        "360/ford-mustang/06-rear-right.webp",
+        "360/ford-mustang/07-right.webp",
+        "360/ford-mustang/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 24,
+      "slug": "ford-ranger",
+      "frames": [
+        "360/ford-ranger/01-front.webp",
+        "360/ford-ranger/02-front-left.webp",
+        "360/ford-ranger/03-left.webp",
+        "360/ford-ranger/04-rear-left.webp",
+        "360/ford-ranger/05-rear.webp",
+        "360/ford-ranger/06-rear-right.webp",
+        "360/ford-ranger/07-right.webp",
+        "360/ford-ranger/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 25,
+      "slug": "nissan-patrol-nismo",
+      "frames": [
+        "360/nissan-patrol-nismo/01-front.webp",
+        "360/nissan-patrol-nismo/02-front-left.webp",
+        "360/nissan-patrol-nismo/03-left.webp",
+        "360/nissan-patrol-nismo/04-rear-left.webp",
+        "360/nissan-patrol-nismo/05-rear.webp",
+        "360/nissan-patrol-nismo/06-rear-right.webp",
+        "360/nissan-patrol-nismo/07-right.webp",
+        "360/nissan-patrol-nismo/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 26,
+      "slug": "toyota-fj-cruiser",
+      "frames": [
+        "360/toyota-fj-cruiser/01-front.webp",
+        "360/toyota-fj-cruiser/02-front-left.webp",
+        "360/toyota-fj-cruiser/03-left.webp",
+        "360/toyota-fj-cruiser/04-rear-left.webp",
+        "360/toyota-fj-cruiser/05-rear.webp",
+        "360/toyota-fj-cruiser/06-rear-right.webp",
+        "360/toyota-fj-cruiser/07-right.webp",
+        "360/toyota-fj-cruiser/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 27,
+      "slug": "toyota-land-cruiser-70",
+      "frames": [
+        "360/toyota-land-cruiser-70/01-front.webp",
+        "360/toyota-land-cruiser-70/02-front-left.webp",
+        "360/toyota-land-cruiser-70/03-left.webp",
+        "360/toyota-land-cruiser-70/04-rear-left.webp",
+        "360/toyota-land-cruiser-70/05-rear.webp",
+        "360/toyota-land-cruiser-70/06-rear-right.webp",
+        "360/toyota-land-cruiser-70/07-right.webp",
+        "360/toyota-land-cruiser-70/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 28,
+      "slug": "toyota-highlander",
+      "frames": [
+        "360/toyota-highlander/01-front.webp",
+        "360/toyota-highlander/02-front-left.webp",
+        "360/toyota-highlander/03-left.webp",
+        "360/toyota-highlander/04-rear-left.webp",
+        "360/toyota-highlander/05-rear.webp",
+        "360/toyota-highlander/06-rear-right.webp",
+        "360/toyota-highlander/07-right.webp",
+        "360/toyota-highlander/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 29,
+      "slug": "nissan-altima",
+      "frames": [
+        "360/nissan-altima/01-front.webp",
+        "360/nissan-altima/02-front-left.webp",
+        "360/nissan-altima/03-left.webp",
+        "360/nissan-altima/04-rear-left.webp",
+        "360/nissan-altima/05-rear.webp",
+        "360/nissan-altima/06-rear-right.webp",
+        "360/nissan-altima/07-right.webp",
+        "360/nissan-altima/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 30,
+      "slug": "nissan-maxima",
+      "frames": [
+        "360/nissan-maxima/01-front.webp",
+        "360/nissan-maxima/02-front-left.webp",
+        "360/nissan-maxima/03-left.webp",
+        "360/nissan-maxima/04-rear-left.webp",
+        "360/nissan-maxima/05-rear.webp",
+        "360/nissan-maxima/06-rear-right.webp",
+        "360/nissan-maxima/07-right.webp",
+        "360/nissan-maxima/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 31,
+      "slug": "toyota-tundra",
+      "frames": [
+        "360/toyota-tundra/01-front.webp",
+        "360/toyota-tundra/02-front-left.webp",
+        "360/toyota-tundra/03-left.webp",
+        "360/toyota-tundra/04-rear-left.webp",
+        "360/toyota-tundra/05-rear.webp",
+        "360/toyota-tundra/06-rear-right.webp",
+        "360/toyota-tundra/07-right.webp",
+        "360/toyota-tundra/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 32,
+      "slug": "nissan-pathfinder",
+      "frames": [
+        "360/nissan-pathfinder/01-front.webp",
+        "360/nissan-pathfinder/02-front-left.webp",
+        "360/nissan-pathfinder/03-left.webp",
+        "360/nissan-pathfinder/04-rear-left.webp",
+        "360/nissan-pathfinder/05-rear.webp",
+        "360/nissan-pathfinder/06-rear-right.webp",
+        "360/nissan-pathfinder/07-right.webp",
+        "360/nissan-pathfinder/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 33,
+      "slug": "toyota-supra",
+      "frames": [
+        "360/toyota-supra/01-front.webp",
+        "360/toyota-supra/02-front-left.webp",
+        "360/toyota-supra/03-left.webp",
+        "360/toyota-supra/04-rear-left.webp",
+        "360/toyota-supra/05-rear.webp",
+        "360/toyota-supra/06-rear-right.webp",
+        "360/toyota-supra/07-right.webp",
+        "360/toyota-supra/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 34,
+      "slug": "mitsubishi-pajero",
+      "frames": [
+        "360/mitsubishi-pajero/01-front.webp",
+        "360/mitsubishi-pajero/02-front-left.webp",
+        "360/mitsubishi-pajero/03-left.webp",
+        "360/mitsubishi-pajero/04-rear-left.webp",
+        "360/mitsubishi-pajero/05-rear.webp",
+        "360/mitsubishi-pajero/06-rear-right.webp",
+        "360/mitsubishi-pajero/07-right.webp",
+        "360/mitsubishi-pajero/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 35,
+      "slug": "dodge-charger",
+      "frames": [
+        "360/dodge-charger/01-front.webp",
+        "360/dodge-charger/02-front-left.webp",
+        "360/dodge-charger/03-left.webp",
+        "360/dodge-charger/04-rear-left.webp",
+        "360/dodge-charger/05-rear.webp",
+        "360/dodge-charger/06-rear-right.webp",
+        "360/dodge-charger/07-right.webp",
+        "360/dodge-charger/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 36,
+      "slug": "mitsubishi-pajero-sport",
+      "frames": [
+        "360/mitsubishi-pajero-sport/01-front.webp",
+        "360/mitsubishi-pajero-sport/02-front-left.webp",
+        "360/mitsubishi-pajero-sport/03-left.webp",
+        "360/mitsubishi-pajero-sport/04-rear-left.webp",
+        "360/mitsubishi-pajero-sport/05-rear.webp",
+        "360/mitsubishi-pajero-sport/06-rear-right.webp",
+        "360/mitsubishi-pajero-sport/07-right.webp",
+        "360/mitsubishi-pajero-sport/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 37,
+      "slug": "honda-civic",
+      "frames": [
+        "360/honda-civic/01-front.webp",
+        "360/honda-civic/02-front-left.webp",
+        "360/honda-civic/03-left.webp",
+        "360/honda-civic/04-rear-left.webp",
+        "360/honda-civic/05-rear.webp",
+        "360/honda-civic/06-rear-right.webp",
+        "360/honda-civic/07-right.webp",
+        "360/honda-civic/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 38,
+      "slug": "honda-accord",
+      "frames": [
+        "360/honda-accord/01-front.webp",
+        "360/honda-accord/02-front-left.webp",
+        "360/honda-accord/03-left.webp",
+        "360/honda-accord/04-rear-left.webp",
+        "360/honda-accord/05-rear.webp",
+        "360/honda-accord/06-rear-right.webp",
+        "360/honda-accord/07-right.webp",
+        "360/honda-accord/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 39,
+      "slug": "tesla-model-y",
+      "frames": [
+        "360/tesla-model-y/01-front.webp",
+        "360/tesla-model-y/02-front-left.webp",
+        "360/tesla-model-y/03-left.webp",
+        "360/tesla-model-y/04-rear-left.webp",
+        "360/tesla-model-y/05-rear.webp",
+        "360/tesla-model-y/06-rear-right.webp",
+        "360/tesla-model-y/07-right.webp",
+        "360/tesla-model-y/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 40,
+      "slug": "chevrolet-tahoe",
+      "frames": [
+        "360/chevrolet-tahoe/01-front.webp",
+        "360/chevrolet-tahoe/02-front-left.webp",
+        "360/chevrolet-tahoe/03-left.webp",
+        "360/chevrolet-tahoe/04-rear-left.webp",
+        "360/chevrolet-tahoe/05-rear.webp",
+        "360/chevrolet-tahoe/06-rear-right.webp",
+        "360/chevrolet-tahoe/07-right.webp",
+        "360/chevrolet-tahoe/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 41,
+      "slug": "chevrolet-silverado",
+      "frames": [
+        "360/chevrolet-silverado/01-front.webp",
+        "360/chevrolet-silverado/02-front-left.webp",
+        "360/chevrolet-silverado/03-left.webp",
+        "360/chevrolet-silverado/04-rear-left.webp",
+        "360/chevrolet-silverado/05-rear.webp",
+        "360/chevrolet-silverado/06-rear-right.webp",
+        "360/chevrolet-silverado/07-right.webp",
+        "360/chevrolet-silverado/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 42,
+      "slug": "mercedes-benz-c-class",
+      "frames": [
+        "360/mercedes-benz-c-class/01-front.webp",
+        "360/mercedes-benz-c-class/02-front-left.webp",
+        "360/mercedes-benz-c-class/03-left.webp",
+        "360/mercedes-benz-c-class/04-rear-left.webp",
+        "360/mercedes-benz-c-class/05-rear.webp",
+        "360/mercedes-benz-c-class/06-rear-right.webp",
+        "360/mercedes-benz-c-class/07-right.webp",
+        "360/mercedes-benz-c-class/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 43,
+      "slug": "mercedes-benz-e-class",
+      "frames": [
+        "360/mercedes-benz-e-class/01-front.webp",
+        "360/mercedes-benz-e-class/02-front-left.webp",
+        "360/mercedes-benz-e-class/03-left.webp",
+        "360/mercedes-benz-e-class/04-rear-left.webp",
+        "360/mercedes-benz-e-class/05-rear.webp",
+        "360/mercedes-benz-e-class/06-rear-right.webp",
+        "360/mercedes-benz-e-class/07-right.webp",
+        "360/mercedes-benz-e-class/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 44,
+      "slug": "mercedes-benz-s-class",
+      "frames": [
+        "360/mercedes-benz-s-class/01-front.webp",
+        "360/mercedes-benz-s-class/02-front-left.webp",
+        "360/mercedes-benz-s-class/03-left.webp",
+        "360/mercedes-benz-s-class/04-rear-left.webp",
+        "360/mercedes-benz-s-class/05-rear.webp",
+        "360/mercedes-benz-s-class/06-rear-right.webp",
+        "360/mercedes-benz-s-class/07-right.webp",
+        "360/mercedes-benz-s-class/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 45,
+      "slug": "land-rover-defender",
+      "frames": [
+        "360/land-rover-defender/01-front.webp",
+        "360/land-rover-defender/02-front-left.webp",
+        "360/land-rover-defender/03-left.webp",
+        "360/land-rover-defender/04-rear-left.webp",
+        "360/land-rover-defender/05-rear.webp",
+        "360/land-rover-defender/06-rear-right.webp",
+        "360/land-rover-defender/07-right.webp",
+        "360/land-rover-defender/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 46,
+      "slug": "land-rover-range-rover",
+      "frames": [
+        "360/land-rover-range-rover/01-front.webp",
+        "360/land-rover-range-rover/02-front-left.webp",
+        "360/land-rover-range-rover/03-left.webp",
+        "360/land-rover-range-rover/04-rear-left.webp",
+        "360/land-rover-range-rover/05-rear.webp",
+        "360/land-rover-range-rover/06-rear-right.webp",
+        "360/land-rover-range-rover/07-right.webp",
+        "360/land-rover-range-rover/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 47,
+      "slug": "porsche-cayenne",
+      "frames": [
+        "360/porsche-cayenne/01-front.webp",
+        "360/porsche-cayenne/02-front-left.webp",
+        "360/porsche-cayenne/03-left.webp",
+        "360/porsche-cayenne/04-rear-left.webp",
+        "360/porsche-cayenne/05-rear.webp",
+        "360/porsche-cayenne/06-rear-right.webp",
+        "360/porsche-cayenne/07-right.webp",
+        "360/porsche-cayenne/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 48,
+      "slug": "lexus-rx",
+      "frames": [
+        "360/lexus-rx/01-front.webp",
+        "360/lexus-rx/02-front-left.webp",
+        "360/lexus-rx/03-left.webp",
+        "360/lexus-rx/04-rear-left.webp",
+        "360/lexus-rx/05-rear.webp",
+        "360/lexus-rx/06-rear-right.webp",
+        "360/lexus-rx/07-right.webp",
+        "360/lexus-rx/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 49,
+      "slug": "bmw-3-series",
+      "frames": [
+        "360/bmw-3-series/01-front.webp",
+        "360/bmw-3-series/02-front-left.webp",
+        "360/bmw-3-series/03-left.webp",
+        "360/bmw-3-series/04-rear-left.webp",
+        "360/bmw-3-series/05-rear.webp",
+        "360/bmw-3-series/06-rear-right.webp",
+        "360/bmw-3-series/07-right.webp",
+        "360/bmw-3-series/08-front-right.webp"
+      ],
+      "illustration": true
+    },
+    {
+      "id": 50,
+      "slug": "mg-zs",
+      "frames": [
+        "360/mg-zs/01-front.webp",
+        "360/mg-zs/02-front-left.webp",
+        "360/mg-zs/03-left.webp",
+        "360/mg-zs/04-rear-left.webp",
+        "360/mg-zs/05-rear.webp",
+        "360/mg-zs/06-rear-right.webp",
+        "360/mg-zs/07-right.webp",
+        "360/mg-zs/08-front-right.webp"
+      ],
+      "illustration": true
+    }
+  ]
+}
