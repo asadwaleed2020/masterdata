@@ -4,6 +4,8 @@ const fs=require("node:fs");
 const preview="grocery-test-pack";
 fs.mkdirSync(preview,{recursive:true});
 fs.copyFileSync("grocery-saver/index.html",preview+"/index.html");
+fs.copyFileSync("grocery-saver/product-images.js",preview+"/product-images.js");
+if(fs.existsSync("grocery-saver/images"))fs.cpSync("grocery-saver/images",preview+"/images",{recursive:true});
 (async()=>{
  const browser=await chromium.launch({headless:true});
  try{
@@ -12,6 +14,18 @@ fs.copyFileSync("grocery-saver/index.html",preview+"/index.html");
  page.on("pageerror",e=>errors.push(String(e)));
  await page.goto("file://"+process.cwd()+"/grocery-saver/index.html");
  assert.equal(await page.locator("#catalog article").count(),200);
+ const imageMap=await page.evaluate(()=>window.IONIC_GROCERY_IMAGES);
+ assert.ok(imageMap&&typeof imageMap==="object");
+ const values=[...new Set(Object.values(imageMap))];
+ if(values.length){
+  for(const slug of values){assert.match(slug,/^[a-z0-9]+(?:-[a-z0-9]+)*$/);const path="grocery-saver/images/"+slug+".webp";assert.ok(fs.existsSync(path),"Missing illustration: "+path);assert.ok(fs.statSync(path).size<20000,"Oversize illustration: "+path)}
+  const thumbs=page.locator("#catalog .grocery-thumb");
+  assert.ok(await thumbs.count()>0,"Mapped products must render thumbnails");
+  const expectedThumbs=await thumbs.count();
+  const dimensions=await thumbs.evaluateAll(async imgs=>Promise.all(imgs.map(async img=>{img.loading="eager";await img.decode();return [img.naturalWidth,img.naturalHeight]})));
+  assert.equal(await thumbs.count(),expectedThumbs);
+  assert.ok(dimensions.every(([w,h])=>w===256&&h===256),"Invalid thumbnail dimensions");
+ }else assert.equal(await page.locator("#catalog .grocery-thumb").count(),0);
  assert.equal(await page.locator("#category option").count(),13);
  assert.equal(await page.locator("#moet-product option").count(),18);
  await page.selectOption("#moet-product",{label:"White eggs"});
