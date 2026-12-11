@@ -273,6 +273,8 @@ def run(root,check):
     for p,mode in all_pages.items():
         try:
             old=p.read_text()
+            if 'data-ir-tools-layout="v1"' in old:
+                continue
             new=patch(old,mode,h,f)
             if new!=old:
                 changes.append((p,new))
