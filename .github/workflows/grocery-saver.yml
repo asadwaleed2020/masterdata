@@ -18,6 +18,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install beautifulsoup4
+      - run: python tools/grocery-saver/test_import_prices.py
       - run: python tools/grocery-saver/test_refresh.py
       - uses: actions/setup-node@v4
         with:
