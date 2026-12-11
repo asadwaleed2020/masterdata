@@ -40,7 +40,6 @@ FAMILIES = {
     'ride-finder': ('scooter', ('/uae-laws/e-scooter-laws-dubai-2026-legal-status-rta-rules-explained/',
         '/uae-laws/e-scooter-license-dubai-how-to-apply-cost-requirements-2026/',
         '/reviews/best-electric-scooter-dubai-2026/', '/reviews/best-folding-e-bikes-uae/')),
-    'tools': ('finance', ('/weather/', '/grocery-saver/', '/transport/used-car-value-calculator/', '/prayer/', '/parking/')),
 }
 PAGE_ART = {
     '/prayer/qibla-direction/': 'qibla',
