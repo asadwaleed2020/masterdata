@@ -51,7 +51,8 @@ def convert(catalog_path, input_path, output_path):
                 if r["productId"] in identities and identities[r["productId"]] != identity:
                     raise ValueError("conflicting product identity")
                 identities[r["productId"]] = identity
-                key = tuple(r[k] for k in ("productId","retailer","emirate","branch","channel","observedAt"))
+                key = (r["productId"], " ".join(r["retailer"].split()).casefold(), r["emirate"],
+                       " ".join(r["branch"].split()).casefold(), r["channel"], r["observedAt"])
                 if key in seen:
                     raise ValueError("duplicate observation")
                 seen.add(key)
