@@ -65,5 +65,29 @@ class ImportTests(unittest.TestCase):
             self.run_import(dict(self.row, rights="unknown"))
 
 
+    def test_failed_import_preserves_previous_snapshot(self):
+        self.run_import(self.row)
+        previous = self.output.read_bytes()
+        with self.assertRaisesRegex(ValueError, "duplicate observation"):
+            self.run_import(self.row, self.row)
+        self.assertEqual(self.output.read_bytes(), previous)
+
+    def test_invalid_prices_rejected(self):
+        for price in ("NaN", "Infinity", "-1", "0", "1.234", "100001"):
+            with self.subTest(price=price):
+                with self.assertRaisesRegex(ValueError, "invalid AED price"):
+                    self.run_import(dict(self.row, price=price))
+
+    def test_invalid_dates_rejected(self):
+        for observedAt in ("2999-01-01", "2020-02-30", "20200101"):
+            with self.subTest(observedAt=observedAt):
+                with self.assertRaises(ValueError):
+                    self.run_import(dict(self.row, observedAt=observedAt))
+
+    def test_insecure_source_rejected(self):
+        with self.assertRaisesRegex(ValueError, "HTTPS source required"):
+            self.run_import(dict(self.row, sourceUrl="http://example.invalid/product"))
+
+
 if __name__ == "__main__":
     unittest.main()
