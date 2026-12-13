@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ionicride.com/air-quality/abu-dhabi/</loc>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://ionicride.com/cost-of-living/ajman/</loc>
-  </url>
+  <lastmod>2026-12-13</lastmod></url>
   <url>
     <loc>https://ionicride.com/cost-of-living/dubai/</loc>
   </url>
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://ionicride.com/cost-of-living/salary-affordability/</loc>
-  </url>
+  <lastmod>2026-12-13</lastmod></url>
   <url>
     <loc>https://ionicride.com/cost-of-living/savings-calculator/</loc>
   </url>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://ionicride.com/cost-of-living/umm-al-quwain/</loc>
-  </url>
+  <lastmod>2026-12-13</lastmod></url>
   <url>
     <loc>https://ionicride.com/marine/</loc>
   </url>
@@ -116,10 +116,10 @@
   </url>
   <url>
     <loc>https://ionicride.com/transport/intercity-bus/</loc>
-  </url>
+  <lastmod>2026-12-13</lastmod></url>
   <url>
     <loc>https://ionicride.com/transport/nol-card/</loc>
-  </url>
+  <lastmod>2026-12-13</lastmod></url>
   <url>
     <loc>https://ionicride.com/transport/nol-fare-calculator/</loc>
   </url>
@@ -128,7 +128,7 @@
   </url>
   <url>
     <loc>https://ionicride.com/transport/salik-calculator/</loc>
-  </url>
+  <lastmod>2026-12-13</lastmod></url>
   <url>
     <loc>https://ionicride.com/transport/salik-gates/</loc>
   </url>
@@ -153,7 +153,7 @@
   </url>
   <url>
     <loc>https://ionicride.com/utilities/dewa-bill-calculator/</loc>
-  </url>
+  <lastmod>2026-12-13</lastmod></url>
   <url>
     <loc>https://ionicride.com/utilities/district-cooling/</loc>
   </url>
@@ -174,7 +174,7 @@
   </url>
   <url>
     <loc>https://ionicride.com/utilities/sewa-bill-calculator/</loc>
-  </url>
+  <lastmod>2026-12-13</lastmod></url>
   <url>
     <loc>https://ionicride.com/utilities/water-bill-calculator/</loc>
   </url>
