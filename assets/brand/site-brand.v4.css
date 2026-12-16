@@ -1,0 +1,15 @@
+/* Supplied IonicRide artwork. Scoped to the existing newsroom and compact rails. */
+.ir-brand-mast-band{background:#fbf9f1}
+.ir-news-header .ir-brand-mast-band .ir-news-mast{color:#102335;padding-block:10px}
+.ir-brand-mast-band .ir-news-mast-left{color:#485968}
+.ir-brand-mast-band .ir-news-mast-left b{color:#a63428}
+.ir-brand-mast-band .ir-news-mast-actions>a,.ir-brand-mast-band .ir-news-mast-actions>button{color:#102335;border-color:#142c4247}
+.ir-brand-mast-band .ir-news-mast-actions>a:hover,.ir-brand-mast-band .ir-news-mast-actions>button:hover{background:#142c420c}
+.ir-news-header .ir-brand-mast-band .ir-brand-wordmark{display:block;width:clamp(230px,37vw,420px);max-width:100%;min-width:0;line-height:0}
+.ir-brand-wordmark img{display:block;width:100%;height:auto}
+.ir-news-wordmark.ir-brand-lockup{display:inline-flex;align-items:center;gap:.28em}
+.ir-brand-lockup img{display:block;width:1.04em;height:1.04em;max-width:42px;max-height:42px;object-fit:contain;flex:none}
+.ir-uae-strip .ir-brand-rail-link{display:inline-grid;place-items:center;width:30px;height:30px;flex:none}
+.ir-brand-rail-link img{display:block;width:26px;height:26px}
+@media(max-width:620px){.ir-news-header .ir-brand-mast-band .ir-news-mast{padding-block:8px}
+.ir-news-header .ir-brand-mast-band .ir-brand-wordmark{width:clamp(155px,67vw,260px);max-width:calc(100% - 97px);flex:none}}
