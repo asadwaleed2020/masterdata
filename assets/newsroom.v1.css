@@ -128,3 +128,14 @@ body.ir-news-front{margin:0;background:var(--irn-paper);color:var(--irn-ink);fon
 #ir-search-results article{max-width:760px;border-top:1px solid var(--irn-rule);padding:.8rem 0}#ir-search-results h2{font:750 1.35rem var(--irn-serif);margin:0 0 .25rem}#ir-search-results a{color:var(--irn-ink);text-decoration:underline;text-underline-offset:4px}#ir-search-results p{margin:0;color:var(--irn-slate)}@media(max-width:400px){.ir-two-tools{grid-template-columns:1fr}}
 body:has(>.ir-news-header) main :is(input,select,textarea){font-size:16px!important}
 .ir-news-explainer article a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+
+/* IonicRide arch identity v2: UAE guide, not an official government mark. */
+.ir-news-wordmark{display:inline-flex;align-items:center;gap:.16em;letter-spacing:-.072em}
+.ir-news-wordmark::before{content:"";display:block;flex:0 0 auto;width:.70em;height:.70em;background:url("/assets/brand/ionicride-arch.v2.svg") center/contain no-repeat}
+.ir-news-wordmark > .ir-news-brandname{display:inline-flex;flex-direction:column;gap:.26em;line-height:.89;color:inherit}
+.ir-news-wordmark .ir-news-branddot{color:#ff7a66}
+.ir-news-wordmark .ir-news-brandcaption{display:flex;align-items:center;gap:.62em;color:inherit;opacity:.88;font:700 .16em/1.25 var(--irn-sans);letter-spacing:.13em;text-transform:uppercase;white-space:nowrap}
+.ir-news-wordmark .ir-news-brandcaption bdi{font-size:1.28em;letter-spacing:0}
+.ir-news-footer .ir-news-wordmark{display:inline-flex}
+@media(max-width:620px){.ir-news-wordmark{gap:.16em}.ir-news-mast .ir-news-wordmark{font-size:clamp(1.85rem,7.9vw,3.1rem)}.ir-news-wordmark .ir-news-brandcaption{font-size:.20em}.ir-news-mast .ir-news-wordmark::before{width:.68em;height:.68em}}
+@media(max-width:350px){.ir-news-mast .ir-news-wordmark{font-size:clamp(1.55rem,7.7vw,1.75rem)}}
