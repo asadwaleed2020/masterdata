@@ -1,0 +1,9 @@
+.ir-newsletter{box-sizing:border-box;clear:both;display:grid;grid-template-columns:minmax(0,1fr);gap:.75rem;width:100%;margin-block:2.25rem;padding:clamp(1rem,3.5vw,1.7rem);border:1px solid #d9c9b3;border-block-start:3px solid #a84233;border-radius:.52rem;background:#fbf2e5;color:#142737;font-family:"DM Sans",system-ui,sans-serif}
+.ir-newsletter-home{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.5rem;align-items:center;margin-block:1.45rem 2rem}
+.ir-newsletter .ir-newsletter-kicker{color:#8b392e;font-size:.73rem;font-weight:750;letter-spacing:.12em;margin:0 0 .35rem}
+.ir-newsletter #ionicride-weekly-heading{font:700 clamp(1.35rem,3.3vw,2rem)/1.12 Fraunces,Georgia,serif;letter-spacing:-.018em;margin:0 0 .5rem;color:#142737}
+.ir-newsletter .ir-newsletter-copy p:not(.ir-newsletter-kicker){margin:0;font-size:.97rem;line-height:1.55}
+.ir-newsletter-form{min-width:0}.ir-newsletter-form iframe{max-width:100%}
+.ir-newsletter .ir-newsletter-note{font-size:.8rem;line-height:1.5;margin:.55rem 0 0;color:#4e5258}
+.ir-newsletter .ir-newsletter-note a{color:#753327;text-underline-offset:.16em}
+@media(max-width:44rem){.ir-newsletter-home{grid-template-columns:minmax(0,1fr);gap:.75rem}}
