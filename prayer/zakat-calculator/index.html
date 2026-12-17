@@ -137,10 +137,10 @@ body.zk-page{margin:0;background:#fcfaf5}
 .zk-page #main .zk-tool-links a{display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--zk-line);background:#fff;border-radius:9px;padding:.6rem .75rem;min-height:52px;line-height:1.35}
 .zk-tool-links a:hover{border-color:var(--zk-accent);background:#faf4e8}
 .zk-tool-links a span{font-size:.84rem;color:var(--zk-muted)}
-.zk-page #main #ramadan-giving{margin-block:2rem}
-.zk-page #main #ramadan-giving>p{max-width:78ch}
+.zk-page #main #ramadan-giving{width:min(100%,1080px);margin:clamp(2rem,4vw,3.5rem) auto;text-align:center}
+.zk-page #main #ramadan-giving>p{max-width:72ch;margin-inline:auto}
 .zk-ramadan-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-block:1rem}
-.zk-ramadan-card{display:flex;flex-direction:column}
+.zk-ramadan-card{display:flex;flex-direction:column;text-align:start}
 .zk-page #main .zk-ramadan-card h3{margin:.2rem 0 .75rem}
 .zk-mini-reference{border-inline-start:3px solid #9a6a2c;background:#faf4e8;padding:.55rem .75rem;border-radius:4px;font-size:.9rem}
 .zk-mini{margin-top:auto;padding-top:.75rem;border-top:1px solid var(--zk-line)}
@@ -196,12 +196,12 @@ body.zk-page{margin:0;background:#fcfaf5}
 </form>
 <section class="zk-card zk-result" id="zk-results" aria-labelledby="zk-out-title"><h2 id="zk-out-title">Your zakat estimate<span class="zk-ar" lang="ar" dir="rtl">تقدير زكاة المال</span></h2><div aria-live="polite" aria-atomic="true"><p class="zk-amount" id="zk-due">—</p><p id="zk-explain">Enter your details and calculate.<span class="zk-ar" lang="ar" dir="rtl">أدخل بياناتك ثم اضغط «احسب الزكاة».</span></p><dl><div id="zk-conditional-row" hidden><dt>Illustrative amount only<span class="zk-ar" lang="ar" dir="rtl">مبلغ توضيحي فقط</span></dt><dd id="zk-conditional">—</dd></div><div><dt>Nisab threshold<span class="zk-ar" lang="ar" dir="rtl">قيمة النصاب</span></dt><dd id="zk-nisab">—</dd></div><div><dt>Eligible assets<span class="zk-ar" lang="ar" dir="rtl">الأصول الخاضعة للزكاة</span></dt><dd id="zk-assets">—</dd></div><div><dt>Eligible deductions<span class="zk-ar" lang="ar" dir="rtl">الخصومات المسموح بها</span></dt><dd id="zk-deduct">—</dd></div><div><dt>Net eligible wealth<span class="zk-ar" lang="ar" dir="rtl">صافي المال الخاضع للزكاة</span></dt><dd id="zk-net">—</dd></div><div><dt>Gold / silver value included<span class="zk-ar" lang="ar" dir="rtl">قيمة الذهب / الفضة المحتسبة</span></dt><dd id="zk-metal">—</dd></div></dl></div><p class="zk-small">No sign-in or payment. The calculation stays in your browser; price lookups send only the metal symbol and, when needed, the currency.</p></section>
 </div>
-</section><section id="ramadan-giving" aria-labelledby="zk-ramadan-heading"><h2 id="zk-ramadan-heading">Ramadan Giving: Fitrah and Fidyah</h2><p>These are separate from wealth zakat. Use the confirmed rate for your country and Ramadan year. As of 17 December 2026, we haven’t verified a UAE announcement for Ramadan 1448 AH (2027), so the 2026 rates are examples only and aren’t prefilled.</p><div class="zk-ramadan-grid"><section class="zk-card zk-ramadan-card" id="fitrah" aria-labelledby="zk-fitrah-heading">
+</section><section id="ramadan-giving" aria-labelledby="zk-ramadan-heading"><h2 id="zk-ramadan-heading">Ramadan Giving: Fitrah and Fidyah</h2><p>These are separate from wealth zakat. Use the confirmed rate for your country and Ramadan year. As of 17 December 2026, we haven’t verified a UAE announcement for Ramadan 1448 AH (2027), so the prefilled UAE amounts are 2026 references, not confirmed 2027 rates. You can edit either amount.</p><div class="zk-ramadan-grid"><section class="zk-card zk-ramadan-card" id="fitrah" aria-labelledby="zk-fitrah-heading">
 <p class="zk-tag">PER PERSON · BEFORE EID</p><h3 id="zk-fitrah-heading">Fitrah (Zakat al-Fitr) Calculator<span class="zk-ar" lang="ar" dir="rtl">حاسبة زكاة الفطر</span></h3>
 <p><strong>Fitrah (زكاة الفطر)</strong> is the giving due at the end of Ramadan for financially able Muslims. It supports people in need for Eid. Count yourself and anyone you are responsible for paying for; check dependants rather than paying twice. Arrange it so that it reaches eligible recipients before the Eid prayer.</p><p class="zk-mini-reference"><strong>UAE 2026 reference only:</strong> The <a href="https://www.wam.ae/en/article/bz8e7ao-uae-council-for-fatwa-allows-zakat-fitr-paid-cash">UAE Council for Fatwa announcement</a> gave AED 25 or 2.5 kg of rice per person. Four people at that cash rate would be AED 100. Confirm the current season’s rate before paying.</p><p class="zk-ar" lang="ar" dir="rtl">زكاة الفطر تُحسب عن كل شخص، وتُخرج قبل صلاة العيد. تحقّق من قيمة زكاة الفطر لهذا الموسم.</p><form class="zk-mini" data-zk-mini="fitrah" aria-describedby="zk-fitrah-note">
 <div class="zk-mini-fields">
 <div class="zk-field"><label for="zk-fitrah-count">People you’re paying for<span class="zk-ar" lang="ar" dir="rtl">عدد الأشخاص</span></label><input id="zk-fitrah-count" name="count" type="number" inputmode="numeric" min="1" max="100000" step="1" required aria-describedby="zk-fitrah-count-hint"><small id="zk-fitrah-count-hint">Include yourself and the dependants you pay for.</small></div>
-<div class="zk-field"><label for="zk-fitrah-rate">Cash amount per person (<bdi data-zk-mini-unit>AED</bdi>)<span class="zk-ar" lang="ar" dir="rtl">المبلغ النقدي لكل شخص</span></label><input id="zk-fitrah-rate" name="rate" type="number" inputmode="decimal" min="0.0001" max="1000000" step="any" required aria-describedby="zk-fitrah-rate-hint"><small id="zk-fitrah-rate-hint">Enter the confirmed local rate in the currency shown.</small></div>
+<div class="zk-field"><label for="zk-fitrah-rate">Cash amount per person (<bdi data-zk-mini-unit>AED</bdi>)<span class="zk-ar" lang="ar" dir="rtl">المبلغ النقدي لكل شخص</span></label><input id="zk-fitrah-rate" name="rate" value="25" data-aed-rate="25" type="number" inputmode="decimal" min="0.0001" max="1000000" step="any" required aria-describedby="zk-fitrah-rate-hint"><small id="zk-fitrah-rate-hint" data-zk-mini-rate-hint>Editable UAE reference. Confirm the rate for your Ramadan year.</small></div>
 </div><p class="zk-mini-note" id="zk-fitrah-note">Formula: people × cash amount per person. Use this only if paying the cash equivalent is accepted under the guidance you follow.</p>
 <button type="submit">Calculate Fitrah<span class="zk-ar" lang="ar" dir="rtl">احسب زكاة الفطر</span></button>
 <div class="zk-mini-result"><strong>Estimated total <bdi lang="ar" dir="rtl">المجموع التقديري</bdi></strong><output for="zk-fitrah-count zk-fitrah-rate" aria-live="polite">—</output></div>
@@ -210,7 +210,7 @@ body.zk-page{margin:0;background:#fcfaf5}
 <p><strong>Fidyah (فدية الصيام)</strong> is a way to feed someone in need for each missed Ramadan fast when a person cannot fast and is not expected to be able to make the fast up, such as because of advanced age or a lasting illness. The basis is in Al-Baqarah 2:184. If you can fast later after temporary illness or travel, you generally make up the days (<em>qada</em>) instead. Fidyah is separate from <em>kaffarah</em>, which applies in specified circumstances.</p><p class="zk-mini-reference"><strong>UAE 2026 reference only:</strong> AED 20 per eligible day, also the amount shown by <a href="https://www.emiratesrc.ae/en/donate/expiate-fasting">Emirates Red Crescent’s fasting compensation service</a>. Five eligible days at that rate would be AED 100. Confirm the rate and which days qualify.</p><p class="zk-ar" lang="ar" dir="rtl">فدية الصيام إطعام محتاج عن كل يوم لمن لا يستطيع الصيام ولا يُرجى أن يتمكن من قضائه. العذر المؤقت يُقضى بعد زواله عادةً.</p><form class="zk-mini" data-zk-mini="fidyah" aria-describedby="zk-fidyah-note">
 <div class="zk-mini-fields">
 <div class="zk-field"><label for="zk-fidyah-count">Eligible missed fasting days<span class="zk-ar" lang="ar" dir="rtl">عدد أيام الصيام المؤهلة للفدية</span></label><input id="zk-fidyah-count" name="count" type="number" inputmode="numeric" min="1" max="100000" step="1" required aria-describedby="zk-fidyah-count-hint"><small id="zk-fidyah-count-hint">Count only days for which Fidyah applies.</small></div>
-<div class="zk-field"><label for="zk-fidyah-rate">Cost per eligible day (<bdi data-zk-mini-unit>AED</bdi>)<span class="zk-ar" lang="ar" dir="rtl">المبلغ لكل يوم</span></label><input id="zk-fidyah-rate" name="rate" type="number" inputmode="decimal" min="0.0001" max="1000000" step="any" required aria-describedby="zk-fidyah-rate-hint"><small id="zk-fidyah-rate-hint">Enter the confirmed local rate in the currency shown.</small></div>
+<div class="zk-field"><label for="zk-fidyah-rate">Cost per eligible day (<bdi data-zk-mini-unit>AED</bdi>)<span class="zk-ar" lang="ar" dir="rtl">المبلغ لكل يوم</span></label><input id="zk-fidyah-rate" name="rate" value="20" data-aed-rate="20" type="number" inputmode="decimal" min="0.0001" max="1000000" step="any" required aria-describedby="zk-fidyah-rate-hint"><small id="zk-fidyah-rate-hint" data-zk-mini-rate-hint>Editable UAE reference. Confirm the rate for your Ramadan year.</small></div>
 </div><p class="zk-mini-note" id="zk-fidyah-note">Formula: eligible days × cost per day. Ask a qualified scholar about pregnancy, breastfeeding, delayed make-up fasts or if you’re unsure what applies.</p>
 <button type="submit">Calculate Fidyah<span class="zk-ar" lang="ar" dir="rtl">احسب فدية الصيام</span></button>
 <div class="zk-mini-result"><strong>Estimated total <bdi lang="ar" dir="rtl">المجموع التقديري</bdi></strong><output for="zk-fidyah-count zk-fidyah-rate" aria-live="polite">—</output></div>
@@ -362,7 +362,12 @@ const clear=f=>f.querySelector("output").textContent="—";
 country.addEventListener("change",()=>{
  const next=country.value.split("|")[1];if(code===next)return;code=next;
  for(const unit of document.querySelectorAll("[data-zk-mini-unit]"))unit.textContent=code;
- for(const f of forms){f.elements.rate.value="";clear(f);}
+ for(const f of forms){
+  const rate=f.elements.rate;
+  rate.value=code==="AED"?rate.dataset.aedRate:"";
+  f.querySelector("[data-zk-mini-rate-hint]").textContent=code==="AED"?"Editable UAE reference. Confirm the rate for your Ramadan year.":"Enter the confirmed local rate in "+code+".";
+  clear(f);
+ }
 });
 for(const f of forms){
  f.addEventListener("input",()=>clear(f));
