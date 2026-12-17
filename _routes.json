@@ -1,1 +1,1 @@
-{"version":1,"include":["/api/uae-tools/*","/api/reader/*"],"exclude":[]}
+{"version":1,"include":["/api/uae-tools/*","/api/reader/*","/api/comments"],"exclude":[]}

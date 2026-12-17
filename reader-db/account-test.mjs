@@ -21,6 +21,14 @@ assert.equal((await call('saved',{url:'https://ionicride.com/shopping/kitchen/bl
 assert.deepEqual((await (await call('saved',undefined,auth)).json()).items,[{url:'/shopping/kitchen/blender/',title:'blender'}]);
 assert.equal((await call('saved',{url:'/shopping/kitchen/blender/',title:'blender',saved:false},auth)).status,200);
 assert.deepEqual((await (await call('saved',undefined,auth)).json()).items,[]);
+const arabic='/ar/هل-تحتاج-إلى-رخصة-لقيادة-السكوتر-الكهر/';
+const escaped=new URL(arabic,site).pathname;
+assert.equal((await call('saved',{url:'https://ionicride.com'+escaped,title:'دليل عربي',saved:true},auth)).status,200);
+assert.deepEqual((await (await call('saved',undefined,auth)).json()).items,[{url:escaped,title:'دليل عربي'}]);
+assert.equal((await call('saved',{url:escaped,title:'دليل عربي',saved:false},auth)).status,200);
+assert.equal((await call('saved',{url:'/ar/one%2Ftwo/',title:'encoded slash',saved:true},auth)).status,400);
+assert.equal((await call('saved',{url:'/a%70i/reader/',title:'private route',saved:true},auth)).status,400);
+assert.equal((await call('saved',{url:'/ar/%00test/',title:'control byte',saved:true},auth)).status,400);
 assert.equal((await call('erase',{},auth)).status,200);
 assert.equal((await (await call('session',undefined,auth)).json()).signedIn,false);
 console.log('PASS: disabled, guest, cross-origin rejection, bogus login, secure challenge cookie, relative path normalisation, save/list/remove/delete.');
