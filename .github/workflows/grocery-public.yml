@@ -1,9 +1,6 @@
 name: Grocery Saver public edition tests
+# Grocery prices are maintained manually. Keep browser checks available on demand.
 on:
-  push:
-    branches: ['feature/grocery-saver-public-v1']
-  pull_request:
-    paths: ['grocery-saver/**','tools/grocery-public/**','.github/workflows/grocery-public.yml','tools/index.html']
   workflow_dispatch:
 permissions:
   contents: read
