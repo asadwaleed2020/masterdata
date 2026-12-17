@@ -6,7 +6,7 @@
 <title>Saved Guides and Reader Account | IonicRide</title>
 <link rel="icon" href="/assets/brand/ionicride-icon-32.v4.png">
 <link rel="stylesheet" href="/assets/reader/account.v1.css">
-<script src="/assets/reader/account.v2.js" defer></script>
+<script src="/assets/reader/account.v3.js" defer></script>
 </head>
 <body>
 <header class="mast"><a href="/" aria-label="IonicRide home"><img src="/assets/brand/ionicride-story-wordmark.v4.svg" alt="IonicRide" width="195" height="42"></a><a href="/tools/">Daily tools</a></header>
@@ -22,7 +22,7 @@
 <section aria-labelledby="sync-title">
 <p class="eyebrow">OPTIONAL</p><h2 id="sync-title">Sync across devices</h2>
 <p id="state" role="status">Checking whether sign-in is available…</p>
-<div id="login" hidden><div id="google-button"></div><button id="one-tap" type="button">Use Google One Tap</button></div>
+<div id="login" hidden><div id="google-button"></div><button id="one-tap" type="button">Use Google One Tap</button> <button id="google-retry" type="button" hidden>Restart Google sign-in</button></div>
 <div id="synced" hidden>
 <p>Signed in. Import the guides on this device, then open IonicRide on another device and sign in there with the same Google account.</p>
 <div class="actions"><button id="import" type="button">Sync this device’s guides</button> <button id="logout" type="button">Sign out</button></div>
@@ -30,6 +30,7 @@
 <details id="erase-controls"><summary>Manage account data</summary><p>This deletes your synced reading list and signs you out on all devices. On-device bookmarks stay on this device.</p><button id="erase" type="button">Delete synced data</button></details>
 </div>
 <p class="fine">IonicRide uses your Google account ID to recognise your saved list. It does not ask for access to Gmail, Google Drive or contacts. <a href="/privacy-policy/">Privacy policy</a></p>
+<p class="fine">If sign-in does not open from another app, open this page directly in Chrome or Safari.</p>
 <noscript><p>Turn on JavaScript to use saved guides on this page.</p></noscript>
 </section>
 <section aria-labelledby="read-title"><h2 id="read-title">Find something worth saving</h2><ul class="discover"><li><a href="/shopping/kitchen/best-blenders-uae/">Best blenders for smoothies in the UAE</a></li><li><a href="/getting-around/check-pay-traffic-fines-every-emirate/">How to check and pay UAE traffic fines</a></li></ul></section>
