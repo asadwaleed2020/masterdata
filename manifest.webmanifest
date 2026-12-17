@@ -1,0 +1,44 @@
+{
+  "id": "/",
+  "name": "IonicRide | UAE Daily Tools",
+  "short_name": "IonicRide",
+  "description": "UAE weather, parking, prayer times and practical guides.",
+  "lang": "en-AE",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8f4ec",
+  "theme_color": "#102335",
+  "icons": [
+    {
+      "src": "/assets/brand/ionicride-icon-192.v4.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/brand/ionicride-icon-512.v4.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Weather",
+      "url": "/weather/"
+    },
+    {
+      "name": "Parking",
+      "url": "/parking/"
+    },
+    {
+      "name": "Prayer Times",
+      "url": "/prayer/"
+    },
+    {
+      "name": "Saved Guides",
+      "url": "/account/"
+    }
+  ]
+}
