@@ -38,22 +38,31 @@ async function verifyGoogle(jwt,aud,nonce){
   if(!await crypto.subtle.verify('RSASSA-PKCS1-v1_5',key,bytes(s),encoder.encode(h+'.'+p))) throw Error();
   return claims.sub;
 }
+function readerPath(pathname) {
+  try {
+    const decoded=decodeURIComponent(pathname);
+    if(!/^\/(?:[\p{L}\p{N}][\p{L}\p{M}\p{N}._-]*\/){1,6}$/u.test(decoded) ||
+      /^\/(?:api|account|install|authors)\//i.test(decoded) ||
+      (decoded.match(/\//g)||[]).length!==(pathname.match(/\//g)||[]).length) return null;
+    return decoded.split('/').map(encodeURIComponent).join('/');
+  } catch {return null;}
+}
 function savedItem(item, origin) {
-  if(typeof item?.url!=='string' || item.url.length>400 || typeof item?.title!=='string') return null;
+  if(typeof item?.url!=='string' || item.url.length>1024 || typeof item?.title!=='string') return null;
   try {
     const u=new URL(item.url,origin);
-    if(![origin,'https://ionicride.com'].includes(u.origin) || u.username || u.password ||
-      !/^\/(?:[a-z0-9][a-z0-9._-]*\/){1,6}$/i.test(u.pathname) ||
-      /^\/(api|account|install|authors)\//i.test(u.pathname)) return null;
+    if(![origin,'https://ionicride.com'].includes(u.origin) || u.username || u.password) return null;
+    const pathname=readerPath(u.pathname);
+    if(!pathname) return null;
     const title=item.title.replace(/[\u0000-\u001f\u007f]/g,' ').trim().slice(0,180);
-    return title && {url:u.pathname,title};
+    return title && {url:pathname,title};
   } catch {return null;}
 }
 export async function onRequest({request:r,env,params}){
   const action=params.action, method=r.method, origin=new URL(r.url).origin;
   if(!['GET','POST'].includes(method)) return response({error:'Method not allowed.'},405);
   if(method==='POST' && (r.headers.get('Origin')!==origin || !/^application\/json(?:\s*;|$)/i.test(r.headers.get('Content-Type') || ''))) return response({error:'Request not accepted.'},403);
-  if(!configured(env)) return action==='session' && method==='GET' ? response({available:false,signedIn:false}) : response({error:'This preview has no account service connected.'},503);
+  if(!configured(env)) return action==='session' && method==='GET' ? response({available:false,signedIn:false}) : response({error:'This site has no account service connected.'},503);
   const db=env.READER_DB;
   const token=cookie(r,session);
   try{

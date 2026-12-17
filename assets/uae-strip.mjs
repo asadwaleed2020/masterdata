@@ -11,3 +11,6 @@ function refresh(){
 }
 refresh();
 setInterval(refresh,60000);
+
+// Add the shared article finish only on true editorial articles; leave tools and hubs alone.
+if (document.querySelector('meta[property="og:type"][content="article"]')) void import('./ir-article-rollout.v1.mjs').catch(() => {});
