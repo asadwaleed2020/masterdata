@@ -1,0 +1,47 @@
+/* Shared editorial article layout, scoped to opt-in pages only. */
+.ir-article-shell{--ia-ink:#13283a;--ia-dim:#4f5a60;--ia-line:#dad8d1;--ia-cream:#f5efe4;--ia-paper:#fffdf9;--ia-accent:#a33224;margin:0 auto;padding:clamp(1.5rem,4vw,3.25rem) clamp(1rem,4vw,2rem) 4rem;max-width:74rem;width:100%;color:var(--ia-ink)}
+.ir-article-edition{font-family:"DM Sans",system-ui,sans-serif;min-width:0;line-height:1.66}
+.ir-article-shell .ir-article-crumb{display:flex;flex-wrap:wrap;gap:.3rem .6rem;align-items:center;margin:0 0 .9rem;font-size:.83rem;color:var(--ia-dim);line-height:1.4;background:none;padding:0;border:0}
+.ir-article-shell .ir-article-crumb a,.ir-article-shell .ir-article-account{color:var(--ia-dim);text-underline-offset:.18em}
+.ir-article-shell .ir-article-heading{margin:0 0 1.5rem;padding:0;background:none;border:0;max-width:54rem}
+.ir-article-heading h1{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.09;letter-spacing:-.025em;font-size:clamp(2.1rem,5.3vw,3.85rem);margin:.3rem 0 .75rem;color:var(--ia-ink)}
+.ir-article-heading .dek{font-size:clamp(1.03rem,2vw,1.23rem);color:var(--ia-dim);max-width:42rem;margin:0 0 1rem}
+.ir-article-heading .kicker{font-size:.75rem;color:var(--ia-accent);font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin:0 0 .5rem}
+.ir-article-shell .ir-article-date{margin:.7rem 0;color:var(--ia-dim);font-size:.85rem}
+.ir-article-shell .ir-article-disclosure{color:var(--ia-dim);font-size:.82rem;border-block-end:1px solid var(--ia-line);margin:0 0 1rem;padding:0 0 .65rem;line-height:1.45}
+.ir-article-shell .ir-article-disclosure a{color:var(--ia-accent);white-space:nowrap}
+.ir-article-actions{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.ir-article-actions button:not([hidden]),.ir-article-actions .ir-article-whatsapp{display:inline-flex;min-height:44px;gap:.35rem;align-items:center;font:700 .85rem/1.2 "DM Sans",system-ui,sans-serif;background:var(--ia-paper);color:var(--ia-ink);text-decoration:none;border:1px solid var(--ia-line);border-radius:.45rem;padding:.45rem .7rem;cursor:pointer}
+.ir-article-actions svg{width:1.05rem;height:1.05rem;flex:none}
+.ir-article-actions .ir-article-account{display:inline-flex;align-items:center;min-height:44px;padding:0 .35rem;font-size:.85rem}
+.ir-article-actions button:hover,.ir-article-actions .ir-article-whatsapp:hover,.ir-article-actions button[aria-pressed=true]{background:var(--ia-cream)}
+.ir-article-actions [data-ir-status]{font-size:.82rem;color:var(--ia-dim)}
+.ir-article-shell :focus-visible{outline:2px solid var(--ia-accent);outline-offset:3px}
+.ir-article-shell .ir-article-lead figure{margin:0 0 1.65rem;max-width:59rem;width:100%}
+.ir-article-shell .ir-article-lead img{display:block;width:100%;height:auto;max-height:34rem;object-fit:cover;border-radius:.65rem}
+.ir-article-shell .ir-article-lead figcaption{font:.79rem/1.45 "DM Sans",system-ui,sans-serif;color:var(--ia-dim);text-align:left;margin-top:.45rem}
+.ir-article-layout{display:grid;grid-template-columns:minmax(0,46rem) minmax(12rem,1fr);gap:clamp(2rem,5vw,4rem);align-items:start}
+.ir-article-copy{min-width:0;max-width:46rem;font-size:clamp(1rem,1.2vw,1.1rem)}
+.ir-article-copy .box.accent,.ir-article-shell .ir-article-answer{padding:.9rem 1rem;background:var(--ia-cream);border:0;border-inline-start:3px solid var(--ia-accent);border-radius:.45rem;margin:0 0 1.2rem;max-width:54rem}
+.ir-article-author{display:flex;gap:.8rem;align-items:flex-start;padding:.4rem 0 1rem;margin-bottom:1.2rem;border-bottom:1px solid var(--ia-line);line-height:1.4}
+.ir-article-author p{font-size:.89rem;color:var(--ia-dim);margin:.2rem 0 0}
+.ir-article-shell .ir-article-avatar{font-weight:700;display:inline-grid;place-items:center;flex:0 0 2.85rem;width:2.85rem;height:2.85rem;border-radius:50%;color:#fff;background:#163145;text-decoration:none;line-height:1}
+.ir-article-shell .ir-article-copy h2,.ir-article-shell .ir-article-answer h2,.ir-article-shell .ir-article-rail h2,.ir-article-shell .ir-article-more h2,.ir-article-shell .ir-article-feedback h2{display:block;border:0;padding:0;color:var(--ia-ink);font:700 1.35rem/1.22 Fraunces,Georgia,serif;margin:0 0 .45rem}
+.ir-article-shell .ir-article-sections > h2{border-block-start:1px solid var(--ia-line);margin:2.15rem 0 .8rem;padding-block-start:1.55rem;font-size:clamp(1.42rem,2.4vw,1.85rem)}
+.ir-article-shell .ir-article-sections > h2:first-child{margin-top:1.6rem}
+.ir-article-sections :where(h2,h3,h4,[id]){scroll-margin-top:5rem}
+.ir-article-shell .ir-article-copy p,.ir-article-shell .ir-article-sections p{overflow-wrap:break-word}
+.ir-article-shell .ir-article-toc{background:var(--ia-paper);border:1px solid var(--ia-line);border-radius:.5rem;padding:.8rem 1rem;margin:1rem 0 1.5rem}
+.ir-article-shell .ir-article-toc ul,.ir-article-shell .ir-article-rail ul,.ir-article-shell .ir-article-more ul{list-style:none;margin:.4rem 0 0;padding:0}
+.ir-article-shell .ir-article-toc li+li{margin-top:.16rem}
+.ir-article-shell .ir-article-toc a,.ir-article-shell .ir-article-more a,.ir-article-rail a{color:var(--ia-ink);text-underline-offset:.18em}
+.ir-article-shell .ir-article-rail{font-size:.93rem;min-width:0}
+.ir-article-shell .ir-article-rail section,.ir-article-shell .ir-article-feedback{border-block-start:2px solid var(--ia-ink);background:var(--ia-paper);padding:.85rem 1rem 1.1rem;margin:0 0 1.2rem}
+.ir-article-shell .ir-article-rail li{padding:.55rem 0;border-block-end:1px solid var(--ia-line);margin:0}
+.ir-article-shell .ir-article-more{margin:2.85rem 0 1.7rem;padding-top:1.15rem;border-block-start:1px solid var(--ia-line)}
+.ir-article-more ul{display:grid;gap:.55rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+.ir-article-shell .ir-article-more li{margin:0;border:1px solid var(--ia-line);background:var(--ia-paper);border-radius:.45rem;padding:.7rem .85rem}
+.ir-article-shell .ir-article-feedback{max-width:46rem}
+.ir-article-shell .table-wrap,.ir-article-shell .tablewrap{max-width:100%;overflow-x:auto}
+@media(max-width:53.125rem){.ir-article-layout{grid-template-columns:minmax(0,1fr);gap:1.4rem}.ir-article-shell .ir-article-rail section:first-child{display:none}.ir-article-shell .ir-article-rail{margin-top:1rem}.ir-article-more ul{grid-template-columns:minmax(0,1fr)}}
+@media print{.ir-article-actions,.ir-article-rail,.ir-article-feedback{display:none}}

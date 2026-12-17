@@ -1,3 +1,10 @@
+# Legacy author profile redirects
+/author-alex-rahman /authors/asad-waleed/ 301
+/author-alex-rahman/ /authors/asad-waleed/ 301
+/author-alex-rahman/index.html /authors/asad-waleed/ 301
+/author/ionicwaleed /authors/asad-waleed/ 301
+/author/ionicwaleed/ /authors/asad-waleed/ 301
+/author/ionicwaleed/index.html /authors/asad-waleed/ 301
 # Consolidated Guggenheim visitor and artwork guides
 /things-to-do/guggenheim-abu-dhabi-artworks/ /things-to-do/guggenheim-abu-dhabi/#what-to-see 301
 /things-to-do/guggenheim-abu-dhabi-artworks /things-to-do/guggenheim-abu-dhabi/#what-to-see 301
