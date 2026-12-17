@@ -10,3 +10,7 @@ https://:version.:project.pages.dev/*
 
 /assets/*
   Cache-Control: public, max-age=2592000
+
+/account/
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  X-Robots-Tag: noindex
