@@ -7,6 +7,10 @@
  const button=(text,fn)=>{const b=node('button',text,{type:'button'}); b.addEventListener('click',()=>run(fn,b));return b;};
  const status=node('p','',{role:'status'});
  const run=async(fn,b)=>{if(b)b.disabled=true;try{await fn();}catch(e){status.textContent=e.message||'Comments are temporarily unavailable.';}finally{if(b)b.disabled=false;}};
+ async function reader(action,data){
+  const r=await fetch('/api/reader/'+action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+  const x=await r.json();if(!r.ok)throw Error(x.error||'Account request failed');return x;
+ }
  async function api(action,b){
   const u=base+'?action='+action+(b===undefined?'&article='+encodeURIComponent(article):'');
   const r=await fetch(u,b===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});
@@ -21,11 +25,11 @@
   });
  }
  async function signIn(slot){
-  const ch=await api('challenge',{});
+  const ch=await reader('prepare',{});
   await loadGIS();
   challenge=ch;
   window.google.accounts.id.initialize({client_id:challenge.clientId,nonce:challenge.nonce,auto_select:false,
-    callback:r=>run(async()=>{try{await api('signin',{credential:r.credential});status.textContent='Signed in.';await paint();}
+    callback:r=>run(async()=>{try{await reader('login',{credential:r.credential});status.textContent='Signed in.';await paint();}
     catch(e){slot.replaceChildren(button('Try sign-in again',()=>signIn(slot)));throw e;} })});
   slot.replaceChildren();
   window.google.accounts.id.renderButton(slot,{type:'standard',theme:'outline',text:'signin_with'});
@@ -54,7 +58,7 @@
   const submit=node('button','Send for review',{type:'submit'});
   form.append(label('Display name',name),label('Your comment',body),submit);
   form.addEventListener('submit',e=>{e.preventDefault();run(async()=>{await api('submit',{article,name:name.value,body:body.value});status.textContent='Comment sent for review.';await paint();},submit);});
-  root.append(form,button('Sign out',async()=>{await api('signout',{});window.google?.accounts?.id?.disableAutoSelect();status.textContent='Signed out.';await paint();}));
+  root.append(form,button('Sign out',async()=>{await reader('logout',{});window.google?.accounts?.id?.disableAutoSelect();status.textContent='Signed out.';await paint();}));
   const mine=await api('mine',{article});
   if(mine.comments.length){
    const details=node('details');details.append(node('summary','My submissions'));

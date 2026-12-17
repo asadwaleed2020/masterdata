@@ -1,31 +1,12 @@
 const enc = new TextEncoder();
-const decode=x=>Uint8Array.from(atob(x.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
-const jsonPart=x=>JSON.parse(new TextDecoder().decode(decode(x)));
 const hash=async x=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',enc.encode(x))),b=>b.toString(16).padStart(2,'0')).join('');
 async function principal(env,sub) {
  const key=await crypto.subtle.importKey('raw',enc.encode(env.COMMENTS_KEY),{name:'HMAC',hash:'SHA-256'},false,['sign']);
  return Array.from(new Uint8Array(await crypto.subtle.sign('HMAC',key,enc.encode('google:'+sub))),b=>b.toString(16).padStart(2,'0')).join('');
 }
-export async function identity(token,nonce,audience,fetcher=fetch) {
- const parts=token.split('.'); if(parts.length!==3||parts.some(x=>!(/^[A-Za-z0-9_-]+$/.test(x)))) throw Error('token');
- const [h,p,s]=parts, hd=jsonPart(h), c=jsonPart(p), now=Math.floor(Date.now()/1000);
- if(hd.alg!=='RS256'||typeof hd.kid!=='string'||!['accounts.google.com','https://accounts.google.com'].includes(c.iss)||c.aud!==audience||
- (c.azp!==undefined&&c.azp!==audience)||!Number.isInteger(c.exp)||c.exp<=now||!Number.isInteger(c.iat)||c.iat>now+60||now-c.iat>600||
- c.nonce!==nonce||!(/^\d{1,40}$/.test(c.sub||''))) throw Error('claims');
- const r=await fetcher('https://www.googleapis.com/oauth2/v3/certs',{signal:AbortSignal.timeout(6000),redirect:'error'}); if(!r.ok)throw Error('keys');
- const key=(await r.json()).keys.find(k=>k.kid===hd.kid&&k.kty==='RSA'&&k.alg==='RS256'&&k.use==='sig');
- if(!key)throw Error('key');
- const pub=await crypto.subtle.importKey('jwk',key,{name:'RSASSA-PKCS1-v1_5',hash:'SHA-256'},false,['verify']);
- if(!await crypto.subtle.verify('RSASSA-PKCS1-v1_5',pub,decode(s),enc.encode(h+'.'+p)))throw Error('signature');
- return c.sub;
-}
 const cookie=(req,n)=>req.headers.get('cookie')?.split(';').map(x=>x.trim()).find(x=>x.startsWith(n+'='))?.slice(n.length+1);
-const sid=cookieName=>'__Host-ir-'+cookieName;
-const tokenId=()=>crypto.randomUUID()+crypto.randomUUID();
-const cookieOut=(n,v,max)=>sid(n)+'='+v+'; Path=/; Secure; HttpOnly; SameSite=Strict; Max-Age='+max;
-const response=(status,data,cookies=[])=>{
+const response=(status,data)=>{
  const headers=new Headers({'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Content-Type':'application/json; charset=utf-8'});
- for(const c of cookies)headers.append('Set-Cookie',c);
  return new Response(JSON.stringify(data),{status,headers});
 };
 export const validPath=x=>typeof x==='string' && x.length<=180 && /^\/(?:[a-z0-9]+(?:-[a-z0-9]+)*\/){1,8}$/.test(x);
@@ -41,8 +22,10 @@ async function input(req){
 }
 export async function onRequest({request:req,env}) {
  const url=new URL(req.url), origin=env.COMMENTS_ORIGIN;
- if(env.COMMENTS_ENABLED!=='1'||typeof env.COMMENTS_KEY!=='string'||env.COMMENTS_KEY.length<40||!env.GOOGLE_CLIENT_ID?.endsWith('.apps.googleusercontent.com')||
- !origin||!/^https:\/\/[a-z0-9.-]+$/.test(origin)||url.origin!==origin||!env.COMMENTS_DB)return response(404,{enabled:false});
+ const action=url.searchParams.get('action')||'list';
+ const bootstrap=action==='bootstrap';
+ if((env.COMMENTS_ENABLED!=='1'&&!bootstrap)||typeof env.COMMENTS_KEY!=='string'||env.COMMENTS_KEY.length<40||
+ !origin||!/^https:\/\/[a-z0-9.-]+$/.test(origin)||url.origin!==origin||!env.COMMENTS_DB||!env.READER_DB)return response(404,{enabled:false});
  const db=env.COMMENTS_DB, q=(s,...v)=>db.prepare(s).bind(...v), now=Math.floor(Date.now()/1000);
  const ip=req.headers.get('CF-Connecting-IP')||'unknown';
  async function rate(name,key,period,max) {
@@ -50,9 +33,12 @@ export async function onRequest({request:req,env}) {
   const hit=await q('INSERT INTO ir_comment_limits(k,slot,n) VALUES(?,?,1) ON CONFLICT(k,slot) DO UPDATE SET n=n+1 WHERE n<? RETURNING n',name+':'+key,slot,max).first();
   return !!hit;
  }
- const action=url.searchParams.get('action')||'list';
  const path=url.searchParams.get('article');
  try {
+  let moderator=null;
+  if(env.COMMENTS_OWNER_GOOGLE_SUB&&/^\d{1,40}$/.test(env.COMMENTS_OWNER_GOOGLE_SUB)) moderator=await principal(env,env.COMMENTS_OWNER_GOOGLE_SUB);
+  else moderator=(await q('SELECT owner FROM ir_comment_moderator WHERE singleton=1').first())?.owner||null;
+  if(!bootstrap&&!moderator)return response(404,{enabled:false});
   if(req.method==='GET'&&action==='list'){
    if(!validPath(path))return response(400,{error:'Invalid article'});
    const {results}=await q("SELECT id,display_name AS name,body,created_at AS created FROM ir_comments WHERE article=? AND state='approved' ORDER BY created_at DESC,id DESC LIMIT 100",path).all();
@@ -63,29 +49,23 @@ export async function onRequest({request:req,env}) {
   let b;try{b=await input(req);}catch{return response(400,{error:'Invalid request'});}
   if(!b||typeof b!=='object'||Array.isArray(b))return response(400,{error:'Invalid request'});
   const bucket=await principal(env,'ip:'+ip);
-  if(action==='challenge'){
-   if(!await rate(action,bucket,600,20))return response(429,{error:'Try again later'});
-   const id=tokenId(), nonce=tokenId();
-   await db.batch([q('DELETE FROM ir_comment_nonce WHERE expires<?',now),q('DELETE FROM ir_comment_sessions WHERE expires<?',now),q('DELETE FROM ir_comment_limits WHERE slot<?',now-172800),q('INSERT INTO ir_comment_nonce(id,nonce,expires) VALUES(?,?,?)',await hash(id),nonce,now+300)]);
-   return response(200,{nonce,clientId:env.GOOGLE_CLIENT_ID},[cookieOut('nonce',id,300)]);
+  const token=cookie(req,'__Host-ir_reader');
+  const reader=/^[a-f\d]{64}$/.test(token||'')?await env.READER_DB.prepare('SELECT google_sub FROM reader_sessions WHERE token_hash=? AND expires_at>?').bind(await hash(token),now).first():null;
+  const who=reader&&/^[\w-]{1,128}$/.test(reader.google_sub||'')?await principal(env,reader.google_sub):null;
+  if(action==='status')return response(200,{signedIn:!!who,moderator:!!who&&who===moderator});
+  if(bootstrap){
+   const expires=Number(env.COMMENTS_BOOTSTRAP_EXPIRES), verifier=env.COMMENTS_BOOTSTRAP_SHA256||'';
+   if(env.COMMENTS_BOOTSTRAP_ENABLED!=='1'||moderator||!/^[a-f\d]{64}$/.test(verifier)||!Number.isInteger(expires)||expires<now||expires>now+86400)
+    return response(404,{error:'Enrollment unavailable'});
+   if(!who)return response(401,{error:'Sign in to your IonicRide reader account first'});
+   if(!await rate('bootstrap',bucket,3600,8)||!await rate('bootstrap',who,3600,5))return response(429,{error:'Try again later'});
+   const submitted=typeof b.code==='string'&&/^[a-f\d]{64}$/.test(b.code)?await hash(b.code):'0'.repeat(64);
+   let mismatch=0;for(let i=0;i<64;i++)mismatch|=submitted.charCodeAt(i)^verifier.charCodeAt(i);
+   if(mismatch)return response(403,{error:'Enrollment code not accepted'});
+   const r=await q('INSERT OR IGNORE INTO ir_comment_moderator(singleton,owner,created_at) VALUES(1,?,?)',who,now).run();
+   return r.meta?.changes===1?response(200,{enrolled:true}):response(409,{error:'Enrollment unavailable'});
   }
-  if(action==='signin'){
-   if(!await rate(action,bucket,600,20))return response(429,{error:'Try again later'});
-   const n=cookie(req,sid('nonce'));if(!n||!b.credential||typeof b.credential!=='string'||b.credential.length>12000)return response(401,{error:'Start sign-in again'});
-   const proof=await q('DELETE FROM ir_comment_nonce WHERE id=? AND expires>=? RETURNING nonce',await hash(n),now).first();
-   if(!proof)return response(401,{error:'Start sign-in again'});
-   let sub;try{sub=await identity(b.credential,proof.nonce,env.GOOGLE_CLIENT_ID);}catch{return response(401,{error:'Google sign-in could not be verified'});}
-   const owner=await principal(env,sub), id=tokenId();
-   await q('INSERT INTO ir_comment_sessions(id,owner,expires) VALUES(?,?,?)',await hash(id),owner,now+43200).run();
-   return response(200,{signedIn:true},[cookieOut('session',id,43200),cookieOut('nonce','',0)]);
-  }
-  const s=cookie(req,sid('session'));
-  const key=s?await hash(s):null;
-  const session=key?await q('SELECT owner FROM ir_comment_sessions WHERE id=? AND expires>=?',key,now).first():null;
-  if(action==='status')return response(200,{signedIn:!!session,moderator:!!session&&!!env.COMMENTS_OWNER_GOOGLE_SUB&&session.owner===await principal(env,env.COMMENTS_OWNER_GOOGLE_SUB)});
-  if(!session)return response(401,{error:'Sign in to continue'});
-  const who=session.owner;
-  if(action==='signout'){await q('DELETE FROM ir_comment_sessions WHERE id=?',key).run();return response(200,{signedIn:false},[cookieOut('session','',0)]);}
+  if(!who)return response(401,{error:'Sign in to continue'});
   if(action==='mine'){
    if(!validPath(b.article))return response(400,{error:'Invalid article'});
    const {results}=await q('SELECT id,display_name AS name,body,state FROM ir_comments WHERE owner=? AND article=? ORDER BY created_at DESC LIMIT 100',who,b.article).all();
@@ -106,7 +86,7 @@ export async function onRequest({request:req,env}) {
    return response(200,{reported:true});
   }
   if(action==='queue'||action==='moderate'){
-   if(!env.COMMENTS_OWNER_GOOGLE_SUB||who!==await principal(env,env.COMMENTS_OWNER_GOOGLE_SUB))return response(403,{error:'Not authorized'});
+   if(who!==moderator)return response(403,{error:'Not authorized'});
    if(action==='queue'){
     const {results}=await q("SELECT c.id,c.article,c.display_name AS name,c.body,c.state,(SELECT count(*) FROM ir_comment_reports r WHERE r.id=c.id) AS reports FROM ir_comments c WHERE c.state='pending' OR EXISTS(SELECT 1 FROM ir_comment_reports r WHERE r.id=c.id) ORDER BY (c.state='pending') DESC,c.created_at LIMIT 100").all();
     return response(200,{comments:results});
