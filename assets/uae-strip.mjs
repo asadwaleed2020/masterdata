@@ -9,8 +9,10 @@ function refresh(){
  if(lunar.resolvedOptions().calendar==='islamic-umalqura')
   strip.querySelector(':scope > span').textContent=lunar.format(now);
 }
-refresh();
-setInterval(refresh,60000);
+if (strip) { refresh(); setInterval(refresh,60000); }
 
 // Add the shared article finish only on true editorial articles; leave tools and hubs alone.
 if (document.querySelector('meta[property="og:type"][content="article"]')) void import('./ir-article-rollout.v1.mjs').catch(() => {});
+
+// Shared reader navigation for newsroom, legacy and compact headers.
+void import('./ir-account-nav.v1.mjs').catch(() => {});
