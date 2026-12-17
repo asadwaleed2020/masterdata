@@ -1,8 +1,9 @@
 (() => {
   "use strict";
+  if (window.__ionicrideArticleActions) return;
   const key = "ionicride.saved-guides.v1";
   const actions = document.querySelector(".ir-article-actions");
-  const title = document.querySelector(".ir-article-heading h1")?.textContent.trim();
+  const title = document.querySelector(".ir-article-heading h1, h1.ir-article-rollout-title")?.textContent.trim();
   const raw = document.querySelector('link[rel="canonical"]')?.href;
   if (!actions || !title || !raw) return;
   let url;
@@ -11,6 +12,9 @@
     if (canonical.origin !== "https://ionicride.com") return;
     url = canonical.origin + canonical.pathname;
   } catch { return; }
+  window.__ionicrideArticleActions = true;
+  const rtl = /^ar(?:-|$)/i.test(document.documentElement.lang) || document.documentElement.dir === 'rtl';
+  function say(en, ar) { return rtl ? ar : en; }
   const save = actions.querySelector("[data-ir-save]");
   const copy = actions.querySelector("[data-ir-copy]");
   const status = actions.querySelector("[data-ir-status]");
@@ -36,7 +40,7 @@
   function update(isSaved) {
     if (!save) return;
     save.setAttribute("aria-pressed", String(isSaved));
-    save.textContent = isSaved ? (remoteSaved ? "Saved to your account" : "Saved on this device") : "Save";
+    save.textContent = isSaved ? (remoteSaved ? say("Saved to your account", "محفوظ في حسابك") : say("Saved on this device", "محفوظ على هذا الجهاز")) : say("Save", "حفظ");
   }
   if (save) {
     try { update(read().some(x => x.url === url)); save.hidden = false; }
@@ -56,11 +60,11 @@
             const latest = await fetch('/api/reader/saved',{cache:'no-store'});
             if (!latest.ok) throw Error();
             remoteSaved = (await latest.json()).items.some(i=>i.url===path);
-            show(!exists && !remoteSaved ? "Saved here. Your synced list may be full." : exists ? "Removed from saved guides." : "Saved to your account.");
-          } catch { show("Updated on this device. Account sync did not finish."); }
-        } else show(exists ? "Removed from saved guides." : "Saved on this device.");
+            show(!exists && !remoteSaved ? say("Saved here. Your synced list may be full.", "تم الحفظ هنا. قد تكون قائمة حسابك ممتلئة.") : exists ? say("Removed from saved guides.", "أُزيل الدليل من المحفوظات.") : say("Saved to your account.", "تم الحفظ في حسابك."));
+          } catch { show(say("Updated on this device. Account sync did not finish.", "تم التحديث على هذا الجهاز، وتعذّرت المزامنة مع الحساب.")); }
+        } else show(exists ? say("Removed from saved guides.", "أُزيل الدليل من المحفوظات.") : say("Saved on this device.", "تم الحفظ على هذا الجهاز."));
         update(remoteSaved || !exists);
-      } catch { show("This browser could not save the guide."); }
+      } catch { show(say("This browser could not save the guide.", "تعذّر حفظ الدليل على هذا المتصفح.")); }
       finally { save.disabled = false; }
     });
     window.addEventListener("storage", (event) => {
@@ -71,8 +75,8 @@
   if (copy && navigator.clipboard?.writeText) {
     copy.hidden = false;
     copy.addEventListener("click", async () => {
-      try { await navigator.clipboard.writeText(url); show("Link copied."); }
-      catch { show("Could not copy. You can copy the link from the address bar."); }
+      try { await navigator.clipboard.writeText(url); show(say("Link copied.", "تم نسخ الرابط.")); }
+      catch { show(say("Could not copy. You can copy the link from the address bar.", "تعذّر النسخ. يمكنك نسخ الرابط من شريط العناوين.")); }
     });
   }
 })();
