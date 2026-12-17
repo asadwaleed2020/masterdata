@@ -15,8 +15,8 @@ function asset(tag,attr,path){
   const x=node(tag);x.setAttribute(attr,path);if(tag==='link')x.rel='stylesheet';d.head.append(x);
 }
 function escAnchor(x){try{return '#'+encodeURIComponent(x)}catch{return ''}}
-function getTranslation(){
- return /^ar(?:-|$)/i.test(d.documentElement.lang)||d.documentElement.dir==='rtl'
+function getTranslation(arabic){
+ return arabic
    ? {home:'الرئيسية',contents:'في هذه الصفحة',share:'واتساب',copy:'نسخ الرابط',save:'حفظ',account:'الحساب',correct:'اقتراح تصحيح',keep:'اقرأ أيضاً',latest:'أدلة وأدوات من آيونيك رايد',services:['أدلة المواصلات','الأدوات اليومية','أدلة التسوق'],updated:'آخر تحديث',published:'تاريخ النشر',disclosure:'قد نحصل على عمولة عند الشراء من خلال بعض الروابط في هذه الصفحة.',learn:'الإفصاح عن الروابط',author:'بقلم',bio:'يعمل أسعد وليد في الإمارات منذ نحو عشر سنوات. كتب لعدة مواقع بصفته كاتباً مستقلاً، ويبحث ويكتب أدلة عملية لموقع آيونيك رايد.'}
    : {home:'Home',contents:'On this page',share:'WhatsApp',copy:'Copy link',save:'Save',account:'Account',correct:'Suggest a correction',keep:'Keep reading',latest:'IonicRide guides and tools',services:['Getting Around','UAE tools','Shopping guides'],updated:'Updated',published:'Published',disclosure:'We may earn a commission from qualifying purchases through links on this page.',learn:'Affiliate disclosure',author:'By',bio:'Asad Waleed has worked in the UAE for about 10 years and has written freelance for several websites. At IonicRide, he researches and writes practical guides to everyday life in the UAE.'}
 }
@@ -37,14 +37,28 @@ function addCommentsHook(parent){
  if(parent.querySelector('[data-ir-comments]')||d.querySelector('[data-ir-comments]'))return;
  const comments=node('section');comments.hidden=true;comments.setAttribute('data-ir-comments','');parent.append(comments);
 }
+function addNewsletter(parent,arabic){
+ if(d.querySelector('#ionicride-weekly,[data-beehiiv-form]'))return;
+ const card=node('section','ir-newsletter'); card.id='ionicride-weekly'; card.setAttribute('aria-labelledby','ir-rollout-newsletter-heading');
+ const kicker=node('p','ir-newsletter-kicker',arabic?'نشرة آيونيك رايد الأسبوعية':'IONICRIDE WEEKLY');
+ const h=node('h2','',arabic?'أخبار الإمارات وأدلتها وعروضها في بريدك':'Get UAE news, guides and deals in your inbox');h.id='ir-rollout-newsletter-heading';
+ const copy=node('p','',arabic?'اشترك لتصلك آخر أخبار الإمارات وأفكار لعطلة نهاية الأسبوع وعروض تستحق الاطلاع. لا تحتاج إلى حساب.':'Subscribe to IonicRide Weekly for the latest UAE updates, weekend ideas, and discounts worth checking. One email a week, no account needed.');
+ const mount=node('div','ir-newsletter-form');
+ const foot=node('p','ir-newsletter-note',arabic?'الاشتراك مجاني ويمكنك الإلغاء في أي وقت.':'Free to subscribe. Unsubscribe anytime.');
+ card.append(kicker,h,copy,mount,foot);parent.append(card);
+ asset('link','href','/assets/ir-newsletter.v1.css');
+ const form=node('script'); form.async=true;form.setAttribute('data-beehiiv-form','a4fc4005-f567-41f3-8e08-1470932ab046');form.src='https://subscribe-forms.beehiiv.com/v3/loader.js';mount.append(form);
+}
 function articleScope(title){
  const post=title.closest('article');
  if(post&&!post.classList.contains('loop-entry'))return post;
  return title.closest('main,[role="main"]');
 }
 function enhance(home){
- const t=getTranslation();const lang=d.documentElement.lang||'en-AE';
+ const arabic=home.pathname.startsWith('/ar/') || /^ar(?:-|$)/i.test(d.documentElement.lang) || d.documentElement.dir==='rtl';
+ const t=getTranslation(arabic);const lang=arabic?'ar-AE':d.documentElement.lang||'en-AE';
  const root=articleScope(h1); if(!root||root.classList.contains('ir-article-rollout'))return;
+ if(arabic){root.setAttribute('dir','rtl');root.setAttribute('lang','ar-AE');}
  const core=root.querySelector('.entry-content,.ir-decision-guide,[itemprop="articleBody"]')||root;
  const hero=root.querySelector('figure.ir-lead,figure.ir-guide-cover,figure.post-thumbnail,figure.featured-figure')||
    [...core.querySelectorAll('figure')].find(f=>f.querySelector('img')&&!f.closest('aside,.related,.related-posts,.loop-entry'));
@@ -133,6 +147,7 @@ function enhance(home){
  more.append(list);(related||core).after?.(more);
  if(!root.contains(more))root.append(more);
  if(!root.querySelector('a[href*="/contact-us/"]'))addFeedback(root,t);
+ addNewsletter(root,arabic);
  addCommentsHook(root);
  root.classList.add('ir-article-rollout');
 }
