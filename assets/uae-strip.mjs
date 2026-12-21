@@ -16,3 +16,6 @@ if (document.querySelector('meta[property="og:type"][content="article"]')) void 
 
 // Shared reader navigation for newsroom, legacy and compact headers.
 void import('./ir-account-nav.v1.mjs').catch(() => {});
+
+// Brand follow links, separate from per-article share buttons.
+void import('./ir-follow.v1.mjs').catch(() => {});
