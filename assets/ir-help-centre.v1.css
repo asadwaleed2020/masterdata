@@ -1,0 +1,58 @@
+/* IonicRide Help Centre: scoped article components */
+.ir-help-main{max-width:980px;margin:0 auto;padding:clamp(1rem,4vw,2.5rem) clamp(.8rem,3vw,2rem) 4rem}
+.ir-help-article{--navy:#173345;--gold:#b38b45;--teal:#12616d;--ink:#223541;--light:#edf6f5;background:#fffdf9;padding:clamp(1rem,4vw,2.5rem);border:1px solid #ddd9cf;border-radius:12px;font:17px/1.72 "DM Sans",system-ui,sans-serif;color:var(--ink);min-width:0;overflow-wrap:anywhere}
+.ir-help-article h1,.ir-help-article h2,.ir-help-article h3,.ir-help-article h4{font-family:Fraunces,Georgia,serif;color:var(--navy);line-height:1.23;scroll-margin-top:5rem}
+.ir-help-article h1{font-size:clamp(2rem,5vw,3.3rem);letter-spacing:-.03em;margin:.4em 0}
+.ir-help-article h2{font-size:clamp(1.5rem,3vw,1.95rem);margin:1.7em 0 .6em;padding-top:.5em;border-top:1px solid #e1e4df}
+.ir-help-article h3{font-size:1.3rem;margin:1.2em 0 .45em}
+.ir-help-article h4{font-size:1.12rem;margin:1em 0 .4em}
+.ir-help-article p,.ir-help-article ul,.ir-help-article ol{margin:0 0 1em}
+.ir-help-article a{color:#12616d;text-underline-offset:3px}
+.ir-help-article a:focus-visible,.ir-help-article button:focus-visible,.ir-help-article select:focus-visible,.ir-help-article input:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.ir-help-article .ir-help-heading{background:transparent;padding:0;margin:0 0 1.5rem;color:inherit}
+.ir-help-article .crumb,.ir-help-article .byline,.ir-help-article .caption,.ir-help-article .small{font-size:.84rem;color:#56636b}
+.ir-help-article .label,.ir-help-article .eyebrow{font-size:.75rem;letter-spacing:.09em;font-weight:700;color:#12616d;text-transform:uppercase}
+.ir-help-article .dek{font-size:1.19rem;line-height:1.5;color:#52616b}
+.ir-help-share{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0}
+.ir-help-share a{font-size:.82rem;padding:.3rem .7rem;border:1px solid #d6dbd5;border-radius:99px;text-decoration:none}
+.ir-help-article .cover{background:linear-gradient(125deg,#173345,#146c69);color:#fff;border-radius:14px;padding:clamp(1rem,4vw,2rem);margin:1.4rem 0}
+.ir-help-article .cover span{font-size:.76rem;color:#f4cb8c;letter-spacing:.06em}
+.ir-help-article .cover strong{display:block;font:700 clamp(1.85rem,5vw,3rem)/1.13 Fraunces,Georgia,serif;margin:.4em 0;color:white}
+.ir-help-article .cover div{background:#ffffff16;padding:.75rem;border-left:4px solid #e5b87e}
+.ir-help-article .cover p{font-size:.92rem;margin:.8rem 0 0}
+.ir-help-article .quick,.ir-help-article .answer,.ir-help-article .toc,.ir-help-article .checklist,.ir-help-article .quote,.ir-help-article .tool,.ir-help-article .callout,.ir-help-article .related,.ir-help-article .author{background:#edf6f5;padding:clamp(1rem,3vw,1.5rem);border-radius:10px;margin:1.4rem 0}
+.ir-help-article .quick,.ir-help-article .answer{border-left:5px solid var(--teal)}
+.ir-help-article .quote,.ir-help-article .callout{border-left:4px solid var(--gold);background:#fbf2e0}
+.ir-help-article :is(.quick,.answer,.toc,.tool,.related) h2{font-size:1.35rem;margin:0 0 .6rem;padding:0;border:0}
+.ir-help-article .toc ol{columns:2;column-gap:1.5rem;padding-left:1.3rem}
+.ir-help-article .toc li{break-inside:avoid}
+.ir-help-article li{margin-bottom:.4rem}
+.ir-help-article .metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;margin:1.2rem 0}
+.ir-help-article .metrics div{background:#f3efe7;padding:.85rem;border-radius:9px}
+.ir-help-article .metrics strong{display:block;font-size:1.3rem;color:var(--navy)}
+.ir-help-article .metrics small{display:block;line-height:1.4;font-size:.8rem}
+.ir-help-article figure{margin:1.5rem 0;border:1px solid #d9ddd8;background:#fff;border-radius:10px;overflow:hidden}
+.ir-help-article figure a{display:block}
+.ir-help-article figure img{display:block;width:100%;height:auto;object-fit:contain}
+.ir-help-article figcaption{padding:.65rem .8rem;background:#f4f6f4;font-size:.84rem;color:#52636b;line-height:1.5}
+.ir-help-article .tablewrap{overflow-x:auto;margin:1.3rem 0;border:1px solid #dce4e6;border-radius:8px}
+.ir-help-article table{width:100%;border-collapse:collapse;font-size:.89rem;line-height:1.5}
+.ir-help-article td,.ir-help-article th{padding:.66rem .7rem;border:1px solid #dce4e6;text-align:left;vertical-align:top}
+.ir-help-article thead th{background:var(--navy);color:#fff}
+.ir-help-article tbody tr:nth-child(even){background:#f2f7f6}
+.ir-help-article .checklist label,.ir-help-article .checks label{display:flex;gap:.6rem;align-items:flex-start;margin:.6rem 0}
+.ir-help-article .checks input{flex:none;margin-top:.4rem}
+.ir-help-article .inputs{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:.75rem 0}
+.ir-help-article .inputs label{display:grid;gap:.4rem;font-size:.9rem;font-weight:700}
+.ir-help-article .inputs select{font:inherit;padding:.65rem;width:100%;border:1px solid #aebdc1;border-radius:6px;background:white;color:var(--navy)}
+.ir-help-article #tool-result{background:white;padding:1rem;border-radius:8px;margin:1rem 0}
+.ir-help-article button,.ir-help-article .button{background:var(--navy);color:#fff;font:inherit;padding:.65rem .9rem;border:0;border-radius:6px;cursor:pointer}
+.ir-help-article .flow{display:flex;align-items:center;gap:.6rem;justify-content:center}
+.ir-help-article .flow div{flex:1;min-width:0;text-align:center;background:var(--navy);color:white;padding:1rem .5rem;border-radius:8px}
+.ir-help-article .flow small{display:block;color:#f2d7a4}
+.ir-help-article .author{background:#f4f0e8;font-size:.92rem}
+.ir-help-anchor{display:block;scroll-margin-top:5rem}
+.ir-help-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.ir-help-cards a{display:block;background:#f2f5f3;border:1px solid #d5ded9;border-radius:10px;text-decoration:none;padding:1rem}
+.ir-help-cards span{display:block;color:#4f626a;font-size:.9rem;margin-top:.35rem}
+@media(max-width:600px){.ir-help-article{font-size:16px}.ir-help-article .metrics,.ir-help-article .inputs,.ir-help-cards{grid-template-columns:1fr}.ir-help-article .toc ol{columns:1}.ir-help-article table{min-width:420px}.ir-help-article .flow{flex-direction:column}.ir-help-article .flow div{width:100%}}
