@@ -7,7 +7,7 @@
   status.textContent = 'Searching…';
   const load = async path => {const r = await fetch(path);return r.ok ? r.json() : [];};
   const normalize = value => String(value || '').normalize('NFKC').toLocaleLowerCase().replace(/[\u064b-\u065f\u0670\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/[’']/g,'').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-  Promise.allSettled([load('/assets/newsroom-search.v2.json?rev=20261222'),load('/search-index.json')]).then(raw => {
+  Promise.allSettled([load('/assets/newsroom-search.v2.json?rev=20261224'),load('/search-index.json')]).then(raw => {
     const items = raw.flatMap(x => x.status === 'fulfilled' && Array.isArray(x.value) ? x.value : []);
     if (!items.length) {status.textContent='Search is unavailable. Browse UAE Tools from the menu.';return;}
     const phrase = normalize(q);
