@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Sharjah waterfront and government service illustrations">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#eaf4ef"/><stop offset="1" stop-color="#b8d9d2"/></linearGradient><linearGradient id="water"><stop stop-color="#174b56"/><stop offset="1" stop-color="#2b7b79"/></linearGradient><pattern id="lines" width="50" height="17" patternUnits="userSpaceOnUse"><path d="M3 8h29" stroke="#a3d3c7" stroke-opacity=".22" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="675" rx="24" fill="url(#sky)"/>
+<circle cx="920" cy="126" r="64" fill="#f4dca1"/>
+<path d="M0 415Q200 363 420 420T810 402T1200 411V675H0Z" fill="url(#water)"/><path d="M0 460Q200 410 400 465T800 451T1200 475V675H0Z" fill="url(#lines)"/>
+<g fill="#e8eddf" stroke="#28606a" stroke-width="3">
+<path d="M580 417V248h57v169Z"/><path d="M649 417V206h79v211Z"/><path d="M742 417V270h62v147Z"/><path d="M820 417V224h49v193Z"/><path d="M883 417V301h77v116Z"/><path d="M977 417V256h49v161Z"/><path d="M1040 417V301h62v116Z"/><path d="M1117 417V329h57v88Z"/>
+</g>
+<g stroke="#6a9290" stroke-width="4" opacity=".65"><path d="M596 270v127m19-127v127M664 231v154m25-154v154m24-154v154M758 299v98m29-98v98M835 250v135m19-135v135M900 320v79m23-79v79m22-79v79M991 277v122m20-122v122M1056 320v80m28-80v80"/></g>
+<!-- Sharjah-inspired waterfront skyline mosque geometry; not a geographic map -->
+<g fill="#f2e6c6" stroke="#28545e" stroke-width="3"><path d="M328 419V349h156v70z"/><path d="M343 349Q406 278 469 349Z"/><path d="M351 350Q406 307 461 350" fill="none"/><path d="M307 419V290h14v129zM491 419V290h14v129z"/><path d="M303 290l11-26 11 26Z M487 290l11-26 11 26Z"/><path d="M391 419v-54h29v54" fill="#376e73"/></g>
+<path d="M500 416h700" stroke="#d7be8a" stroke-width="13"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#123a4a">
+<text x="62" y="70" font-size="20" font-weight="bold" letter-spacing="4">IONICRIDE • SERVICE DESK</text>
+<text x="58" y="146" font-size="69" font-weight="bold">Sharjah</text>
+<text x="62" y="195" font-size="27">Government services &amp; everyday tasks</text>
+</g>
+<g transform="translate(62 240)" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="17" text-anchor="middle">
+<g><rect width="233" height="76" rx="12" fill="#fff" stroke="#a4c6bb"/><path d="M51 15l-16 22h12l-6 20 23-29H51Z" fill="#c59348"/><text x="139" y="43" fill="#123a4a">SEWA &amp; rent</text></g>
+<g transform="translate(0 88)"><rect width="233" height="76" rx="12" fill="#fff" stroke="#a4c6bb"/><path d="M37 47h34V30l-5-10H42l-5 10zM43 47v8m24-8v8M40 35h28" fill="none" stroke="#327b77" stroke-width="4"/><text x="144" y="43" fill="#123a4a">Fines &amp; buses</text></g>
+<g transform="translate(0 176)"><rect width="233" height="76" rx="12" fill="#fff" stroke="#a4c6bb"/><path d="M43 18h28v41H43zM48 28h17m-17 8h17m-17 8h14" fill="none" stroke="#327b77" stroke-width="4"/><text x="144" y="43" fill="#123a4a">Local services</text></g>
+</g><g fill="#f6e7bd" font-family="DejaVu Sans,sans-serif"><text x="62" y="619" font-size="21" font-weight="bold">One guide. The right authority. Clear next steps.</text><text x="62" y="647" font-size="15">Sharjah city · Khorfakkan · Kalba · Al Dhaid · Dibba Al Hisn</text></g>
+</svg>
