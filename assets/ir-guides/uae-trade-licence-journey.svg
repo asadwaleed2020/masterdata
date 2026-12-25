@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 788" width="1200" height="788">
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ecdbb9"/><stop offset="1" stop-color="#bcb79c"/></linearGradient><linearGradient id="paper" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fffdf4"/><stop offset="1" stop-color="#f2ebd7"/></linearGradient></defs>
+<rect width="1200" height="788" rx="38" fill="url(#bg)"/>
+<path d="M0 567Q210 503 483 572T1200 478V788H0Z" fill="#b2a486" opacity=".6"/>
+<g fill="#b2b5a1" opacity=".5"><rect x="39" y="246" width="70" height="240"/><rect x="119" y="185" width="80" height="300"/><path d="M175 185h22v-44h-22z"/><rect x="204" y="290" width="56" height="194"/><rect x="925" y="175" width="69" height="360"/><rect x="1005" y="116" width="68" height="420"/><path d="M1036 116h8V67h-8z"/><rect x="1090" y="235" width="56" height="294"/></g>
+<ellipse cx="630" cy="677" rx="470" ry="44" fill="#72694e" opacity=".18"/>
+<g transform="translate(78 358)"><path d="M0 49L149 0l151 49v43H0z" fill="#153e48"/><path d="M18 92h263v191H18z" fill="#f1e6ca" stroke="#645c48" stroke-width="3"/><path d="M0 92h300l-18 54H18z" fill="#246d69"/><path d="M30 95h25l-4 50H27zm60 0h28l-1 50H85zm65 0h28l3 50h-32zm65 0h27l7 50h-30z" fill="#e3b365"/>
+<rect x="43" y="168" width="78" height="79" rx="3" fill="#2b6768" stroke="#b5803d" stroke-width="4"/><path d="M82 169v77m-39-40h78" stroke="#d7c28e" stroke-width="3"/><rect x="170" y="158" width="72" height="125" fill="#193e49" stroke="#af925c" stroke-width="4"/><circle cx="226" cy="225" r="5" fill="#d7aa59"/><rect x="70" y="53" width="160" height="27" rx="7" fill="#c5a36e"/><text x="150" y="72" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="13" fill="#173e48">YOUR BUSINESS</text></g>
+<g transform="translate(357 81) rotate(-5 270 300)">
+<rect x="17" y="20" width="500" height="610" rx="19" fill="#716d54" opacity=".24"/><rect width="500" height="610" rx="18" fill="url(#paper)" stroke="#c2aa78" stroke-width="3"/>
+<rect x="30" y="30" width="440" height="548" rx="8" fill="none" stroke="#c2ae85" stroke-width="2"/><path d="M40 136h420" stroke="#bcaa81" stroke-width="3"/>
+<path d="M48 78l47-28 47 28v6H48zM58 87v27m18-27v27m18-27v27m18-27v27m18-27v27m-77 0h88" fill="#17655f" stroke="#17655f" stroke-width="3"/>
+<text x="166" y="77" font-family="sans-serif" font-weight="bold" font-size="31" fill="#193e49">TRADE LICENCE</text><text x="166" y="109" font-family="sans-serif" font-size="16" letter-spacing="3" fill="#735e40">UAE BUSINESS GUIDE</text>
+<text x="50" y="173" font-family="sans-serif" font-size="15" font-weight="bold" letter-spacing="1.5" fill="#286b65">LICENCE DETAILS</text>
+<g fill="#a3a18c"><rect x="50" y="202" width="210" height="11" rx="5"/><rect x="50" y="229" width="295" height="11" rx="5"/><rect x="50" y="256" width="260" height="11" rx="5"/></g>
+<path d="M50 292h400" stroke="#d7c9a4" stroke-width="2"/>
+<text x="50" y="324" font-family="sans-serif" font-size="15" font-weight="bold" letter-spacing="1.5" fill="#286b65">BUSINESS ACTIVITIES</text><g fill="#b3afa0"><rect x="50" y="344" width="316" height="11" rx="5"/><rect x="50" y="371" width="244" height="11" rx="5"/><rect x="50" y="398" width="290" height="11" rx="5"/></g>
+<path d="M50 440h400" stroke="#d7c9a4" stroke-width="2"/>
+<g transform="translate(349 485)"><circle r="43" fill="#e7d9b4" stroke="#ae8550" stroke-width="3"/><circle r="33" fill="none" stroke="#b18b58" stroke-width="2"/><path d="m-15 0 10 10 20-21" stroke="#206f66" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="52" y="487" font-family="sans-serif" font-size="13" font-weight="bold" letter-spacing="1" fill="#7d6e50">ILLUSTRATION ONLY</text><text x="52" y="510" font-family="sans-serif" font-size="12" fill="#7d6e50">NOT A GOVERNMENT DOCUMENT</text>
+</g>
+<g transform="translate(840 384) rotate(9 140 156)"><rect x="11" y="12" width="282" height="294" rx="17" fill="#746c51" opacity=".28"/><rect width="282" height="294" rx="17" fill="#143f4b"/><rect x="90" y="-16" width="102" height="35" rx="13" fill="#be935b"/><text x="23" y="53" font-family="sans-serif" font-weight="bold" font-size="24" fill="#f2d7a4">NEXT STEPS</text>
+<g stroke="#f1d099" stroke-width="3" fill="none"><rect x="25" y="76" width="22" height="22" rx="4"/><rect x="25" y="117" width="22" height="22" rx="4"/><rect x="25" y="158" width="22" height="22" rx="4"/><rect x="25" y="199" width="22" height="22" rx="4"/><rect x="25" y="240" width="22" height="22" rx="4"/></g>
+<path d="M29 86l6 6 13-15m-19 50 6 6 13-15" stroke="#9de2c7" stroke-width="4" fill="none" stroke-linecap="round"/>
+<g font-family="sans-serif" font-size="18" font-weight="bold" fill="#f5eee0"><text x="60" y="94">Issue</text><text x="60" y="135">Renew</text><text x="60" y="176">Amend activity</text><text x="60" y="217">Change partner</text><text x="60" y="258">Cancel</text></g></g>
+<g transform="translate(749 642) rotate(14)"><rect width="209" height="20" rx="9" fill="#285c5c"/><path d="M209 0l32 10-32 10z" fill="#b88d51"/><rect x="8" width="36" height="20" rx="7" fill="#d5b276"/><rect x="170" width="12" height="20" fill="#c1a275"/></g>
+</svg>
