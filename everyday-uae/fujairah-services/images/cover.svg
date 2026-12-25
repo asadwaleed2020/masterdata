@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#153949"/><stop offset="1" stop-color="#177978"/></linearGradient><linearGradient id="b" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#e2ba82"/><stop offset="1" stop-color="#b68c68"/></linearGradient></defs>
+<rect width="1200" height="675" rx="36" fill="url(#a)"/>
+<circle cx="1010" cy="132" r="79" fill="#f2cb85"/>
+<path d="M570 430L690 273 750 333 852 176 919 248 983 174 1104 308 1200 247V534H570Z" fill="#a08a72"/>
+<path d="M570 430L690 273 662 390 750 333 852 176 856 370 919 248 983 174 1039 382 1104 308 1200 247V534H570Z" fill="url(#b)"/>
+<path d="M0 504Q280 471 565 515T1200 470V675H0Z" fill="#0a6670"/>
+<path d="M0 551Q286 520 573 552T1200 526M0 601Q265 573 540 608T1200 584" fill="none" stroke="#a4d7c9" stroke-width="6" opacity=".6"/>
+<g fill="#f1d9ad" stroke="#b88f62" stroke-width="3"><path d="M814 491V391h28v-36h10v36h28v100Z"/><path d="M880 491V422h20q20-45 43 0h24q20-48 43 0h20v69Z"/><path d="M1030 491V391h27v-36h10v36h27v100Z"/><path d="M803 491h303v15H803Z"/></g>
+<g font-family="DejaVu Sans,sans-serif"><text x="58" y="89" fill="#efc17b" font-size="23" font-weight="bold" letter-spacing="4">IONICRIDE / LOCAL SERVICE DESK</text><text x="57" y="191" fill="#fff" font-size="66" font-weight="bold">FUJAIRAH</text><text x="58" y="266" fill="#fff" font-size="66" font-weight="bold">&amp; DIBBA</text><text x="60" y="336" fill="#e7eee9" font-size="39" font-weight="bold">Government services</text><text x="60" y="379" fill="#d3ece7" font-size="23">Municipality · Rent · Roads · Business</text></g>
+<g transform="translate(60 411)" fill="#f6f2e4"><rect width="118" height="91" rx="13"/><rect x="132" width="118" height="91" rx="13"/><rect x="264" width="118" height="91" rx="13"/><rect x="396" width="118" height="91" rx="13"/></g>
+<g fill="none" stroke="#146b69" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M82 455l37-29 37 29v32h-25v-23h-24v23H82Z"/><rect x="220" y="428" width="61" height="45" rx="6"/><path d="M220 449h61m-44 24v12m29-12v12"/><rect x="350" y="426" width="62" height="61" rx="7"/><path d="M365 444h31m-31 13h32m-32 13h19"/><path d="M482 486v-50h65v50m-49-50v-12h32v12m-34 50h39m-29-27h15"/></g>
+<text x="60" y="631" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#cceee3">Independent practical guides · Fujairah city and Dibba Al-Fujairah</text></svg>
