@@ -1,8 +1,21 @@
-# START YOAST BLOCK
-# ---------------------------
+# IonicRide public content is open to crawling. Private utility routes use page-level noindex.
+# Googlebot Smartphone uses the Googlebot token; ad crawlers are allowed independently.
 User-agent: *
 Disallow:
 
+User-agent: Googlebot
+Disallow:
+
+User-agent: Mediapartners-Google
+Disallow:
+
+User-agent: Google-Display-Ads-Bot
+Disallow:
+
+User-agent: AdsBot-Google
+Disallow:
+
+User-agent: AdsBot-Google-Mobile
+Disallow:
+
 Sitemap: https://ionicride.com/sitemap_index.xml
-# ---------------------------
-# END YOAST BLOCK
