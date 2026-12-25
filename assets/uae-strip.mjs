@@ -1,3 +1,5 @@
+// Optional analytics; failure must never prevent the site shell or tools from loading.
+void import('./ir-analytics-consent.v1.mjs').catch(() => {});
 import './uae-tools/home-weather.v2.mjs';
 const strip=document.querySelector('.ir-uae-strip');
 const fmt={timeZone:'Asia/Dubai',day:'numeric',month:'short',year:'numeric'};
