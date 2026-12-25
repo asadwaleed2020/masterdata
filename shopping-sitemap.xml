@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ionicride.com/shopping/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://ionicride.com/shopping/how-we-choose/</loc>
@@ -110,7 +110,7 @@
   </url>
   <url>
     <loc>https://ionicride.com/shopping/travel/best-suitcases-uae/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://ionicride.com/shopping/car/best-tyre-inflators-uae/</loc>
@@ -351,5 +351,9 @@
   <url>
     <loc>https://ionicride.com/scooter/xiaomi-electric-scooter-elite/</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://ionicride.com/shopping/travel/travel-backpacks-uae/</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
 </urlset>
