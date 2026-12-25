@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+<title id="title">Emirates ID card and digital identity illustration</title><desc id="desc">A stylised non-functional Emirates ID sample card labelled illustration, beside a phone with a check mark. No personal details.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#092b3b"/><stop offset="1" stop-color="#167973"/></linearGradient>
+ <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fdfcf6"/><stop offset=".44" stop-color="#e7edf1"/><stop offset="1" stop-color="#f2dbd7"/></linearGradient>
+ <linearGradient id="phone" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#244e5a"/><stop offset="1" stop-color="#0c2632"/></linearGradient>
+ <linearGradient id="chip" x2="1" y2="1"><stop stop-color="#ecd49a"/><stop offset="1" stop-color="#b78a45"/></linearGradient>
+ <filter id="shadow" x="-40%" y="-40%" width="180%" height="185%"><feDropShadow dx="8" dy="22" stdDeviation="20" flood-color="#001c28" flood-opacity=".36"/></filter>
+ <clipPath id="clip"><rect width="565" height="350" rx="23"/></clipPath>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#f4dbac" opacity=".2"/></pattern>
+</defs>
+<rect width="960" height="630" rx="36" fill="url(#bg)"/>
+<rect width="960" height="630" rx="36" fill="url(#dots)"/>
+<circle cx="774" cy="90" r="254" fill="none" stroke="#b0d6cb" opacity=".19" stroke-width="2"/>
+<circle cx="774" cy="90" r="204" fill="none" stroke="#b0d6cb" opacity=".13" stroke-width="2"/>
+<circle cx="774" cy="90" r="154" fill="none" stroke="#b0d6cb" opacity=".13" stroke-width="2"/>
+<g transform="translate(651 130) rotate(12 101 185)">
+ <rect x="7" y="14" width="205" height="374" rx="30" fill="#001b25" opacity=".27"/><rect width="205" height="374" rx="30" fill="url(#phone)" stroke="#a9c8c6" stroke-width="2"/>
+ <rect x="10" y="12" width="185" height="350" rx="22" fill="#edf7f4"/>
+ <rect x="66" y="22" width="73" height="10" rx="5" fill="#244e5a"/>
+ <circle cx="102" cy="148" r="48" fill="#d7ece4"/>
+ <circle cx="102" cy="148" r="33" fill="#12756a"/>
+ <path d="m86 148 11 11 21-22" stroke="white" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="102" y="222" text-anchor="middle" fill="#16464a" font-family="Arial,sans-serif" font-size="19" font-weight="700">DIGITAL ID</text>
+ <rect x="39" y="247" width="127" height="7" rx="3.5" fill="#b9d5cc"/><rect x="60" y="266" width="85" height="7" rx="3.5" fill="#d2e4df"/>
+ <rect x="69" y="341" width="67" height="4" rx="2" fill="#446563"/>
+</g>
+<g transform="translate(122 133) rotate(-8 282 175)">
+ <rect x="9" y="16" rx="25" width="565" height="350" fill="#001b25" opacity=".30"/><rect x="0" y="0" rx="23" width="565" height="350" fill="url(#card)" stroke="#f7f4e9" stroke-width="3"/>
+ <g clip-path="url(#clip)" fill="none" opacity=".46">
+ <path d="M-35 220Q120 55 323 179T610 106 M-30 244Q120 79 323 203T610 130 M-25 268Q120 103 323 227T610 154 M-20 292Q120 127 323 251T610 178 M-15 316Q120 151 323 275T610 202 M-10 340Q120 175 323 299T610 226" stroke="#b2d1de" stroke-width="3"/>
+ <path d="M210 -25Q239 108 446 97T608 252 M239 -25Q268 108 475 97T637 252 M268 -25Q297 108 504 97T666 252" stroke="#e0a6a4" stroke-width="3"/>
+ </g>
+ <rect x="25" y="23" width="6" height="53" rx="3" fill="#b72e30"/>
+ <text x="45" y="45" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#153b48">UNITED ARAB EMIRATES</text>
+ <text x="45" y="70" font-family="Arial,sans-serif" font-size="16" font-weight="600" fill="#486775">EMIRATES ID</text>
+ <text x="528" y="46" text-anchor="end" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#153b48">الهوية الإماراتية</text>
+ <g transform="translate(472 64)"><rect width="67" height="42" rx="3" fill="#fff"/><rect width="67" height="14" fill="#1c8053"/><rect y="28" width="67" height="14" fill="#242b2e"/><rect width="19" height="42" fill="#d63c40"/></g>
+ <rect x="35" y="114" width="137" height="160" rx="10" fill="#c5d7db" stroke="#f7f9f7" stroke-width="2"/>
+ <circle cx="103" cy="167" r="33" fill="#7795a1"/><path d="M50 263c3-40 24-64 53-64s49 24 54 64z" fill="#7795a1"/>
+ <rect x="202" y="120" width="205" height="8" rx="4" fill="#738f9a" opacity=".7"/>
+ <rect x="202" y="143" width="150" height="12" rx="6" fill="#9ab0b9"/><rect x="202" y="180" width="235" height="10" rx="5" fill="#738f9a" opacity=".6"/><rect x="202" y="204" width="188" height="10" rx="5" fill="#a2b9c1"/>
+ <g transform="translate(201 231)"><rect width="53" height="44" rx="7" fill="url(#chip)" stroke="#a18049"/><path d="M0 13h53M0 29h53M15 0v44m23-44v44" fill="none" stroke="#9d7945" stroke-width="1.7"/></g>
+ <rect x="20" y="299" width="525" height="30" rx="8" fill="#133d48" opacity=".92"/>
+ <text x="283" y="319" fill="white" font-family="Arial,sans-serif" font-weight="700" font-size="15" letter-spacing="3" text-anchor="middle">ILLUSTRATION · NOT VALID ID</text>
+</g>
+<g transform="translate(45 559)"><rect width="333" height="40" rx="20" fill="#0c3440" stroke="#8ec0b3" stroke-opacity=".5"/><circle cx="22" cy="20" r="5" fill="#e9c98f"/><text x="37" y="25" fill="#ebf5f2" font-family="Arial,sans-serif" font-size="14" letter-spacing="1" font-weight="700">PHYSICAL CARD + DIGITAL ID</text></g>
+</svg>
