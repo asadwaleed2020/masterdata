@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#153945"/><stop offset="1" stop-color="#126b68"/></linearGradient><linearGradient id="b" x2="0" y2="1"><stop stop-color="#e0b87d"/><stop offset="1" stop-color="#c18a65"/></linearGradient></defs>
+<rect width="1200" height="675" rx="30" fill="url(#a)"/>
+<circle cx="986" cy="138" r="73" fill="#f3c884"/>
+<path d="M570 418L720 226 778 278 841 145 937 289 1014 204 1200 392V524H570Z" fill="#9c795f"/>
+<path d="M570 418L720 226 778 278 841 145 814 308 867 375 937 289 1014 204 1023 369 1200 392V524H570Z" fill="url(#b)"/>
+<path d="M620 470l95-103 80 39 126-139 109 108 170 58v150H620Z" fill="#bb986e"/>
+<path d="M0 503Q242 466 527 513T1200 469V675H0Z" fill="#0d5664"/>
+<path d="M0 550Q260 521 548 555T1200 527M0 602Q282 571 561 604T1200 580" fill="none" stroke="#8dc3bc" stroke-width="5" opacity=".5"/>
+<g transform="translate(844 398)" fill="#edd2a0" stroke="#b88959" stroke-width="3"><path d="M0 103V26h32V4h24v22h51v77Z"/><path d="M107 103V-15h25v-18h18v18h25v118Z"/><path d="M175 103V49h35v54Z"/><path d="M-24 103h260v16H-24Z"/></g>
+<g font-family="DejaVu Sans,sans-serif"><text x="58" y="89" fill="#efc17b" font-size="23" font-weight="bold" letter-spacing="4">IONICRIDE / LOCAL SERVICE DESK</text><text x="58" y="182" fill="#fff" font-size="66" font-weight="bold">RAS AL</text><text x="58" y="253" fill="#fff" font-size="66" font-weight="bold">KHAIMAH</text><text x="60" y="326" fill="#e7eee9" font-size="38" font-weight="bold">Government services</text><text x="60" y="370" fill="#d3ece7" font-size="24">Fines · Rent · Courts · Transport</text></g>
+<g transform="translate(60 405)" fill="#f6f2e4"><rect width="119" height="96" rx="13"/><rect x="132" width="119" height="96" rx="13"/><rect x="264" width="119" height="96" rx="13"/><rect x="396" width="119" height="96" rx="13"/></g>
+<g fill="none" stroke="#126a65" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M83 450l36-29 36 29v36h-25v-24h-22v24H83Z"/><rect x="221" y="423" width="61" height="47" rx="6"/><path d="M223 445h57m-43 25v14m29-14v14"/><path d="M345 437l39-16 39 16-39 17-39-17zm6 26h66m-60 0v20m25-20v20m25-20v20m-60 0h72"/><rect x="478" y="424" width="65" height="57" rx="7"/><path d="M489 441h40m-40 14h33m-33 13h21"/></g>
+<text x="60" y="631" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#cceee3">Independent practical guides · RAK city, Al Hamra and Al Ghail</text></svg>
