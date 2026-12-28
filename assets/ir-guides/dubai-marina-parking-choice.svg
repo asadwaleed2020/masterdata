@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" width="760" height="620" role="img" aria-labelledby="title desc"><title id="title">Choose your Dubai Marina parking</title><desc id="desc">Three parking options: Marina Mall, Marina Walk and public bays with different fees and payment rules.</desc>
+<rect width="760" height="620" rx="22" fill="#102335"/><path d="M0 145H760" stroke="#27485c"/>
+<text font-family="Arial,sans-serif" x="36" y="48" font-size="18" font-weight="700" fill="#d6b378" letter-spacing="2">IONICRIDE  /  PARKING DESK</text>
+<text font-family="Arial,sans-serif" x="36" y="93" font-size="38" font-weight="700" fill="#fff">Dubai Marina parking</text>
+<text font-family="Arial,sans-serif" x="36" y="125" font-size="24" fill="#c9dfe3">Three places. Three different rules.</text>
+<g font-family="Arial,sans-serif">
+<rect x="30" y="163" width="700" height="124" rx="14" fill="#f7f4ee"/><rect x="47" y="180" width="88" height="89" rx="12" fill="#176e66"/>
+<text x="91" y="234" font-size="45" font-weight="700" text-anchor="middle" fill="#fff">P</text>
+<text x="158" y="199" font-size="27" fill="#102335" font-weight="700">Dubai Marina Mall</text><text x="158" y="233" font-size="25" fill="#176e66" font-weight="700">3h free weekdays  /  4h weekends</text><text x="158" y="264" font-size="22" fill="#3a5159">Then AED 20 per extra hour</text>
+<rect x="30" y="299" width="700" height="124" rx="14" fill="#f7f4ee"/><rect x="47" y="316" width="88" height="89" rx="12" fill="#176e66"/>
+<path d="M62 361l19 17 37-40" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="158" y="335" font-size="27" fill="#102335" font-weight="700">Marina Walk</text><text x="158" y="369" font-size="25" fill="#176e66" font-weight="700">AED 15 per hour or part-hour</text><text x="158" y="400" font-size="22" fill="#3a5159">2h free with retailer validation</text>
+<rect x="30" y="435" width="700" height="124" rx="14" fill="#f7f4ee"/><rect x="47" y="452" width="88" height="89" rx="12" fill="#176e66"/>
+<path d="M71 524v-52h40v52M71 493h40" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><text x="91" y="488" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">ZONE</text>
+<text x="158" y="471" font-size="27" fill="#102335" font-weight="700">Signed public bays</text><text x="158" y="505" font-size="25" fill="#176e66" font-weight="700">Check the zone code &amp; paid hours</text><text x="158" y="536" font-size="22" fill="#3a5159">Pay the operator shown on the sign</text>
+<text x="36" y="600" font-size="17" fill="#d6b378">Source: operator terms • 28 Dec 2026 • For planning, not a parking map</text>
+</g></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
+<title id="title">Used-car valuation changes your down payment</title><desc id="desc">At an asking price of 80,000 AED, an accepted valuation of AED 80,000 implies AED 64,000 financing and AED 16,000 cash. At AED 70,000 valuation, financing falls to AED 56,000 and cash rises to AED 24,000. Before fees.</desc>
+<rect width="900" height="420" rx="18" fill="#f5f0e7"/><rect x="0" y="0" width="900" height="82" rx="18" fill="#13283a"/><rect x="0" y="56" width="900" height="26" fill="#13283a"/>
+<g font-family="Arial,sans-serif"><text x="40" y="34" font-size="15" letter-spacing="2" font-weight="700" fill="#e1c48d">IONICRIDE • FINANCE</text><text x="40" y="62" font-size="27" fill="#fff" font-weight="700">Same car price, different upfront cash</text>
+<text x="40" y="118" font-size="19" fill="#13283a" font-weight="700">Asking price: AED 80,000</text><text x="860" y="118" font-size="17" text-anchor="end" fill="#435968">80% valuation financing illustration</text>
+<text x="40" y="158" font-size="18" font-weight="700" fill="#13283a">A  •  Bank values car at AED 80,000</text>
+<rect x="40" y="175" width="820" height="50" rx="7" fill="#a63c2a"/><path d="M47 175H696V225H47Q40 225 40 218V182Q40 175 47 175Z" fill="#135d66"/>
+<text x="56" y="207" font-size="21" font-weight="700" fill="#fff">Financed AED 64,000</text><text x="778" y="207" text-anchor="middle" font-weight="700" font-size="17" fill="#fff">16,000 cash</text>
+<text x="40" y="260" font-size="18" font-weight="700" fill="#13283a">B  •  Bank values car at AED 70,000</text>
+<rect x="40" y="277" width="820" height="50" rx="7" fill="#a63c2a"/><path d="M47 277H614V327H47Q40 327 40 320V284Q40 277 47 277Z" fill="#135d66"/>
+<text x="56" y="309" font-size="21" font-weight="700" fill="#fff">Financed AED 56,000</text><text x="737" y="309" text-anchor="middle" font-weight="700" font-size="19" fill="#fff">24,000 cash</text>
+<rect x="40" y="348" width="820" height="42" rx="7" fill="#f3dfbd"/><text x="52" y="375" font-weight="700" font-size="20" fill="#682b1d">AED 8,000 extra cash needed • before fees</text>
+<text x="40" y="410" font-size="12" fill="#435968">Illustrative calculations, not a lender approval or valuation. • ionicride.com</text></g></svg>
