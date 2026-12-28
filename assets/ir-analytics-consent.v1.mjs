@@ -8,6 +8,7 @@ const SOURCE = new Set(['google','bing','instagram','facebook','threads','tiktok
 const MEDIUM = new Set(['organic','social','referral','email','newsletter','reel','short','story','carousel','bio','post']);
 const CONTENT = new Set(['reel','short','story','carousel','bio','post','video','link']);
 let loaded = false;
+let calculatorCounted = false;
 let loader = null;
 let panel, preferenceButton, status;
 let choice = readChoice();
@@ -134,6 +135,61 @@ function startAnalytics() {
   document.head.append(loader);
 }
 
+// Only count genuine link activation for IonicRide's sponsored merchant links.
+function affiliateMerchant(link) {
+  if (!link || !String(link.rel || '').toLowerCase().split(/\s+/).includes('sponsored')) return null;
+  let url;
+  try { url = new URL(link.href); } catch { return null; }
+  if (url.protocol !== 'https:' || url.username || url.password || url.port) return null;
+  if (['amzn.to','link.amazon'].includes(url.hostname)) return 'amazon';
+  if (['amazon.ae','www.amazon.ae'].includes(url.hostname) &&
+      url.searchParams.get('tag') === 'ionicride-21') return 'amazon';
+  if (url.hostname === 's.noon.com') return 'noon';
+  return null;
+}
+const CALCULATORS = new Set([
+  '/finance/car-loan/',
+  '/transport/dubai-taxi-calculator/',
+  '/transport/abu-dhabi-taxi-calculator/',
+  '/transport/nol-fare-calculator/',
+  '/transport/nol-monthly-pass/',
+  '/transport/dubai-bus/',
+  '/transport/dubai-tram/',
+  '/transport/dubai-metro/',
+  '/transport/abu-dhabi-bus/',
+  '/transport/intercity-bus/',
+  '/transport/commute-calculator/',
+  '/transport/dubai-to-abu-dhabi/'
+]);
+// The only event dimensions beyond the existing sanitized page data are fixed
+// names chosen in code. Never serialize link URLs, form values or event detail.
+function measurementEvent(name, params = {}) {
+  if (!loaded || choice !== 'allowed' || readChoice() !== 'allowed' ||
+      window[DISABLE_KEY] || typeof window.gtag !== 'function') return false;
+  const page = publicPage();
+  if (!page) return false;
+  window.gtag('event',name,{...page,...params,send_to:MEASUREMENT_ID});
+  return true;
+}
+function affiliateClick(event) {
+  if (!event.isTrusted || event.defaultPrevented ||
+      (event.type === 'auxclick' ? event.button !== 1 : event.button !== 0)) return;
+  const link = event.target?.closest?.('a[href]');
+  const merchant = affiliateMerchant(link);
+  if (merchant) measurementEvent('ir_affiliate_click',{merchant});
+}
+document.addEventListener('click',affiliateClick);
+document.addEventListener('auxclick',affiliateClick);
+// Calculators explicitly dispatch this event only after a successful calculation
+// initiated by a trusted input/change/submit. No default/preset/invalid runs.
+// One per page visit: avoid treating every keystroke as a new conversion.
+window.addEventListener('ir:calculator-complete',() => {
+  if (calculatorCounted) return;
+  const page = publicPage();
+  if (!page || !CALCULATORS.has(new URL(page.page_location).pathname)) return;
+  calculatorCounted = measurementEvent('ir_calculator_complete');
+});
+
 function stopAnalytics(reloadIfRunning) {
   // Google's per-property opt-out flag stops new hits, even if gtag was loaded.
   window[DISABLE_KEY] = true;
@@ -150,12 +206,12 @@ function stopAnalytics(reloadIfRunning) {
 
 const isArabic = /^ar(?:-|$)/i.test(document.documentElement.lang || '');
 const t = isArabic ? {
-  title:'خيارات التحليلات', text:'هل تسمح لنا بقياس زيارات الصفحات وكيفية استخدامها للمساعدة في تحسين IonicRide؟ التحليلات اختيارية. لا إعلانات مخصصة ولا نرسل البيانات التي تدخلها في الأدوات أو النماذج.',
+  title:'خيارات التحليلات', text:'هل تسمح لنا بقياس استخدام الصفحات والنقر على الروابط التسويقية وإتمام استخدام الحاسبات لتحسين IonicRide؟ التحليلات اختيارية. لا إعلانات مخصصة، ولا نرسل عناوين الروابط أو البيانات التي تدخلها في الأدوات أو النماذج.',
   allow:'السماح بالتحليلات', deny:'رفض التحليلات', privacy:'سياسة الخصوصية',
   settings:'إعدادات التحليلات', allowed:'التحليلات مسموح بها', denied:'التحليلات متوقفة', none:'لم يتم تحديد خيار التحليلات',
   unavailable:'التخزين غير متاح؛ التحليلات متوقفة.', reload:'عند إيقاف التحليلات بعد السماح بها، قد يتم تحديث الصفحة.'
 } : {
-  title:'Your analytics choice', text:'May we use Google Analytics to understand which pages are useful and improve IonicRide? It’s optional. No personalized advertising or data entered in forms and calculators.',
+  title:'Your analytics choice', text:'May we use Google Analytics to measure page use, affiliate-link clicks and completed calculations to improve IonicRide? It’s optional. We do not send the destination links or the data entered in forms and calculators, and we do not personalize advertising.',
   allow:'Allow analytics', deny:'Decline analytics', privacy:'Privacy policy',
   settings:'Analytics settings', allowed:'Analytics allowed', denied:'Analytics off', none:'No analytics choice yet',
   unavailable:'Browser storage is unavailable; analytics is off.', reload:'Turning analytics off after allowing it may refresh this page.'

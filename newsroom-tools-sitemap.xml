@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ionicride.com/air-quality/abu-dhabi/</loc>
   </url>
@@ -72,6 +72,10 @@
   </url>
   <url>
     <loc>https://ionicride.com/parking/dubai-marina/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://ionicride.com/assets/ir-guides/dubai-marina-parking-choice.svg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://ionicride.com/parking/jbr/</loc>
@@ -108,7 +112,11 @@
   </url>
   <url>
     <loc>https://ionicride.com/transport/dubai-taxi-calculator/</loc>
-  <lastmod>2026-12-25</lastmod></url>
+  <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://ionicride.com/assets/ir-guides/dubai-taxi-fare-comparison-dec28.svg</image:loc>
+    </image:image>
+  </url>
   <url>
     <loc>https://ionicride.com/transport/dubai-to-abu-dhabi/</loc>
   </url>

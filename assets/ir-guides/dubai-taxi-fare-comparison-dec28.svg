@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480" role="img" aria-labelledby="title desc">
+<title id="title">Illustrative 15-kilometre Dubai taxi fare comparison</title><desc id="desc">Street daytime fare AED 41.75, e-hail off-peak AED 45.75, normal airport pickup AED 59.30; excludes waiting and tolls. Published Dubai Taxi Company example rates.</desc>
+<rect width="900" height="480" rx="18" fill="#f5f0e7"/><rect width="900" height="90" rx="18" fill="#13283a"/><rect y="62" width="900" height="28" fill="#13283a"/>
+<g font-family="Arial,sans-serif"><text x="40" y="32" font-size="15" letter-spacing="2" font-weight="700" fill="#e1c48d">IONICRIDE • TRANSPORT</text><text x="40" y="65" font-size="30" font-weight="700" fill="#fff">15 km in Dubai: what changes the fare?</text>
+<text x="40" y="120" font-size="17" fill="#405562">Same road distance, regular metered service examples • no extras</text>
+<g font-weight="700" font-size="19" fill="#13283a"><text x="40" y="163">Day street taxi  |  AED 5 start</text><text x="40" y="253">Off-peak app taxi  |  AED 9 start</text><text x="40" y="343">Normal airport taxi  |  AED 20 start</text></g>
+<g fill="#dcd7cf"><rect x="40" y="178" width="820" height="38" rx="6"/><rect x="40" y="268" width="820" height="38" rx="6"/><rect x="40" y="358" width="820" height="38" rx="6"/></g>
+<rect x="40" y="178" width="68.33" height="38" rx="6" fill="#a63c2a"/><rect x="108.33" y="178" width="502.25" height="38" fill="#135d66" rx="6"/>
+<rect x="40" y="268" width="123" height="38" rx="6" fill="#a63c2a"/><rect x="163" y="268" width="502.25" height="38" fill="#135d66" rx="6"/>
+<rect x="40" y="358" width="273.33" height="38" rx="6" fill="#a63c2a"/><rect x="313.33" y="358" width="537.1" height="38" fill="#135d66" rx="6"/>
+<g fill="#fff" font-weight="700" font-size="21"><text x="594" y="204" text-anchor="end">AED 41.75</text><text x="650" y="294" text-anchor="end">AED 45.75</text><text x="833" y="384" text-anchor="end">AED 59.30</text></g>
+<rect x="40" y="418" width="18" height="18" rx="3" fill="#a63c2a"/><text x="65" y="433" font-size="15" fill="#13283a">Starting fee</text><rect x="200" y="418" width="18" height="18" rx="3" fill="#135d66"/><text x="225" y="433" font-size="15" fill="#13283a">Distance charge</text>
+<text x="40" y="463" font-size="12" fill="#405562">DTC public rates used: AED 2.45/km city, AED 2.62/km airport. Reviewed 28 Dec 2026. • ionicride.com</text></g></svg>
