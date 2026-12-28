@@ -37,4 +37,16 @@
     .filter(e => location.pathname.startsWith(e.getAttribute('href')))
     .sort((a,b)=>b.pathname.length-a.pathname.length)[0];
   if (preferred) preferred.setAttribute('aria-current',preferred.pathname===location.pathname?'page':'location');
+
+  // A voluntary navigational link, not a Google embed or tracking request.
+  const footerIntro = document.querySelector('.ir-news-footer .ir-news-footgrid > div:first-child');
+  if (footerIntro && !footerIntro.querySelector('.ir-google-favorite')) {
+    const favorite = document.createElement('a');
+    favorite.className = 'ir-google-favorite';
+    favorite.href = 'https://www.google.com/preferences/favorites?q=ionicride.com';
+    favorite.target = '_blank';
+    favorite.rel = 'noopener noreferrer';
+    favorite.textContent = 'Add IonicRide to favorites on Google ↗';
+    footerIntro.append(favorite);
+  }
 })();
