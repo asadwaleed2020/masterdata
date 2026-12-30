@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ionicride.com/shopping/</loc>
     <lastmod>2026-12-27</lastmod>
@@ -262,11 +262,21 @@
   </url>
   <url>
     <loc>https://ionicride.com/scooter/kugoo-g2-max-2024/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://ionicride.com/assets/editorial/discover-20261230-b5/g2-max-2024-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://ionicride.com/assets/editorial/discover-20261230-b5/g2-max-2024-d1.svg</image:loc></image:image>
+    <image:image><image:loc>https://ionicride.com/assets/editorial/discover-20261230-b5/g2-max-2024-a.webp</image:loc></image:image>
+    <image:image><image:loc>https://ionicride.com/wp-content/uploads/2026/11/ionicride-5455-external-model-label-private-serial.webp</image:loc></image:image>
+    <image:image><image:loc>https://ionicride.com/assets/editorial/discover-20261230-b5/g2-max-2024-d2.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://ionicride.com/scooter/kugoo-m5-pro/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://ionicride.com/assets/editorial/discover-20261230-b5/m5-pro-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://ionicride.com/assets/editorial/discover-20261230-b5/m5-pro-d1.svg</image:loc></image:image>
+    <image:image><image:loc>https://ionicride.com/assets/editorial/discover-20261230-b5/m5-pro-d2.svg</image:loc></image:image>
+    <image:image><image:loc>https://ionicride.com/assets/editorial/discover-20261230-b5/m5-pro-a.webp</image:loc></image:image>
+    <image:image><image:loc>https://ionicride.com/wp-content/uploads/2026/10/electric-scooter-noise-wheel-illustration.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://ionicride.com/scooter/kugookirin-hx/</loc>
@@ -278,7 +288,12 @@
   </url>
   <url>
     <loc>https://ionicride.com/scooter/lucky-liang-l5/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://ionicride.com/assets/editorial/discover-20261230-b5/lucky-liang-l5-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://ionicride.com/assets/editorial/discover-20261230-b5/lucky-liang-l5-d1.svg</image:loc></image:image>
+    <image:image><image:loc>https://ionicride.com/assets/editorial/discover-20261230-b5/lucky-liang-l5-d2.svg</image:loc></image:image>
+    <image:image><image:loc>https://ionicride.com/assets/editorial/discover-20261230-b5/lucky-liang-l5-a.webp</image:loc></image:image>
+    <image:image><image:loc>https://ionicride.com/wp-content/uploads/2026/11/ionicride-5409-closed-deck-charger-check.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://ionicride.com/scooter/navee-gt3/</loc>
@@ -318,7 +333,12 @@
   </url>
   <url>
     <loc>https://ionicride.com/scooter/wind-horse-h3/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://ionicride.com/assets/editorial/discover-20261230-b5/wind-horse-h3-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://ionicride.com/assets/editorial/discover-20261230-b5/wind-horse-h3-d1.svg</image:loc></image:image>
+    <image:image><image:loc>https://ionicride.com/assets/editorial/discover-20261230-b5/wind-horse-h3-d2.svg</image:loc></image:image>
+    <image:image><image:loc>https://ionicride.com/wp-content/uploads/2026/10/electric-scooter-noise-wheel-illustration.webp</image:loc></image:image>
+    <image:image><image:loc>https://ionicride.com/assets/editorial/discover-20261230-b5/wind-horse-h3-a.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://ionicride.com/scooter/wind-horse-m1-delivery-bike/</loc>
