@@ -11,3 +11,24 @@ if(mode==='adbus'){const v=Math.min(5,2+.05*n('km'));cash('total',v);cash('daily
 if(mode==='intercity'){cash('total',n('fare')*n('people')*n('legs'));cash('person',n('fare')*n('legs'));complete();return}
 if(mode==='trip'){const fuel=n('km')/n('eff')*n('fuel'),d=fuel+n('toll')+n('parking'),k=n('trips')*n('days'),transit=n('fare')*k;cash('total',d*k);cash('driveday',d*n('trips'));cash('transit',transit);cash('difference',d*k-transit);cash('fuelcost',fuel*k);complete()}}
 if(f){f.addEventListener('submit',e=>{e.preventDefault();calc(e)});f.addEventListener('input',calc);f.addEventListener('change',calc);calc()}
+// Optional dated UAE fuel reference. Manual inputs remain editable.
+const fuelGrade=document.querySelector('[data-fuel-grade]'),fuelInput=document.getElementById('fuel');
+if(fuelGrade&&fuelInput){
+  const dubaiMonth=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Dubai',year:'numeric',month:'2-digit'}).formatToParts(new Date());
+  const part=type=>dubaiMonth.find(p=>p.type===type)?.value;
+  if(part('year')!=='2027'||part('month')!=='01'){
+    fuelGrade.value='custom';fuelInput.value='';
+    const refLabel=fuelGrade.closest('label');
+    if(refLabel)refLabel.append(' · reference is for January 2027; enter a current price');
+    calc();
+  }
+  fuelGrade.addEventListener('change',()=>{
+    const rate=fuelGrade.selectedOptions[0]?.dataset.rate;
+    if(rate){fuelInput.value=rate;fuelInput.dispatchEvent(new Event('input',{bubbles:true}));}
+    else fuelInput.focus();
+  });
+  fuelInput.addEventListener('input',()=>{
+    const rate=fuelGrade.selectedOptions[0]?.dataset.rate;
+    if(!rate||Number(rate)!==Number(fuelInput.value))fuelGrade.value='custom';
+  });
+}
