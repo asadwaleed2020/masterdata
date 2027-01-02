@@ -23,7 +23,7 @@
 .ir-share-toolbar .ir-share-facebook {background:#1769cf}
 .ir-share-toolbar .ir-share-x {background:#19242e}
 .ir-share-toolbar .ir-share-linkedin {background:#08669b}
-.ir-share-toolbar .ir-share-more {position:relative}
+#main .ir-share-toolbar details.ir-share-more, .ir-share-toolbar details.ir-share-more {position:relative; border:0; border-radius:0; background:transparent; padding:0; margin:0; box-shadow:none}
 .ir-share-toolbar .ir-share-more summary {
  display:flex; align-items:center; justify-content:center; min-height:44px; padding:.4rem .65rem;
  background:#fff; color:#26313c; border:1px solid #cbd1d8; border-radius:10px;
