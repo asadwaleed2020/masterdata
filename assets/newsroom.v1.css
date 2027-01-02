@@ -132,3 +132,43 @@ body:has(>.ir-news-header) main :is(input,select,textarea){font-size:16px!import
 /* Voluntary Google Favorites navigation; no embedded Google resources. */
 .ir-news-footer a.ir-google-favorite,.ir-news-home a.ir-google-favorite{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;max-width:100%;padding:.5rem .8rem;border:1px solid currentColor;border-radius:.5rem;font:700 .84rem/1.35 var(--irn-sans);text-decoration:none;white-space:normal}
 .ir-news-footer a.ir-google-favorite{margin-top:.8rem;color:#e8eef4}.ir-news-home a.ir-google-favorite{color:#173d47;border-color:#527471}.ir-news-footer a.ir-google-favorite:hover,.ir-news-home a.ir-google-favorite:hover{text-decoration:underline;text-underline-offset:.2em}
+
+/* Google Search favorites: local, opt-in link with a locally served mark. */
+a.ir-google-favorite,
+.ir-news-footer a.ir-google-favorite,
+.ir-news-home a.ir-google-favorite,
+#main .share a.ir-google-favorite {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .6rem;
+  min-height: 44px;
+  max-width: 100%;
+  padding: .5rem .9rem;
+  border: 1px solid #cbd1d8;
+  border-radius: 999px;
+  background: #fff;
+  color: #26313c;
+  font: 700 .875rem/1.3 var(--irn-sans, system-ui, sans-serif);
+  letter-spacing: normal;
+  text-decoration: none;
+  vertical-align: middle;
+  white-space: normal;
+  box-sizing: border-box;
+}
+a.ir-google-favorite::before {
+  content: "";
+  display: block;
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
+  background: url("/assets/google-g-mark.svg") center / contain no-repeat;
+}
+a.ir-google-favorite:hover { background: #f3f6fa; border-color: #7b8794; color: #17212b; text-decoration: none; }
+a.ir-google-favorite:focus-visible { outline: 3px solid #1a73e8; outline-offset: 3px; }
+a.ir-google-article-favorite { margin: .55rem 0; }
+.ir-google-share-row { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; }
+.ir-news-footer a.ir-google-favorite { color: #26313c; }
+@media (forced-colors: active) {
+  a.ir-google-favorite { border: 1px solid LinkText; }
+}
