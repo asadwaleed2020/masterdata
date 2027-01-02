@@ -37,4 +37,33 @@
     .filter(e => location.pathname.startsWith(e.getAttribute('href')))
     .sort((a,b)=>b.pathname.length-a.pathname.length)[0];
   if (preferred) preferred.setAttribute('aria-current',preferred.pathname===location.pathname?'page':'location');
+  // Google Search favorites is an opt-in link, not an embedded Google service.
+  const favoriteUrl = 'https://www.google.com/preferences/favorites?q=ionicride.com';
+  const decorateFavorite = link => {
+    link.classList.add('ir-google-favorite');
+    link.href = favoriteUrl;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.setAttribute('aria-label', 'Add IonicRide to your Google Search favorites (opens in a new tab)');
+    link.textContent = 'Add to favorites on Google';
+    return link;
+  };
+  document.querySelectorAll('a.ir-google-favorite').forEach(decorateFavorite);
+  const main = document.querySelector('main, #main');
+  const byline = main?.querySelector('.byline');
+  if (byline && main.querySelector('h1') && !main.querySelector('.ir-google-article-favorite')) {
+    const link = decorateFavorite(document.createElement('a'));
+    link.classList.add('ir-google-article-favorite');
+    const share = byline.nextElementSibling;
+    if (share?.matches('.share')) {
+      share.classList.add('ir-google-share-row');
+      share.prepend(link);
+    } else {
+      byline.insertAdjacentElement('afterend', link);
+    }
+  }
+  const footerIntro = document.querySelector('.ir-news-footer .ir-news-footgrid > div:first-child');
+  if (footerIntro && !footerIntro.querySelector('.ir-google-favorite')) {
+    footerIntro.append(decorateFavorite(document.createElement('a')));
+  }
 })();
